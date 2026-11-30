@@ -1,0 +1,5 @@
+issue,example,action,status
+Duplicate attendance key,LA-01 / 2026-08-03 duplicate,Quarantine duplicate; retain verified record,Seeded example only
+Unmatched market key,ZZZ,Reject pending source verification,Seeded example only
+Negative attendance,-4,Quarantine and validate source,Seeded example only
+Missing lease expiry,blank,Exclude from exit eligibility until confirmed,Seeded example only

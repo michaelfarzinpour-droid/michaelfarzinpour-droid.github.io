@@ -1,0 +1,7 @@
+id,name,rent,growth,transit,affordability,x,y
+LA,Los Angeles,58,2.1,72,39,19,23
+SLC,Salt Lake City,29,4.2,52,69,35,42
+DEN,Denver,38,3.1,65,58,44,30
+DAL,Dallas,31,4.5,40,72,58,49
+CHI,Chicago,40,1.4,83,57,71,27
+ATL,Atlanta,32,3.8,57,70,78,51

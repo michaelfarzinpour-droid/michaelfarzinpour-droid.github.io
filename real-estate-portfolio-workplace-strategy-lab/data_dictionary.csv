@@ -1,0 +1,18 @@
+field,definition
+id,Unique synthetic property or market identifier
+market,Foreign key to markets.id
+sf,Rentable square feet
+desks,Available workpoints
+employees,Assigned employees
+rent,Annual base rent USD per SF
+opex,Annual operating expense USD per SF
+expiry,Lease expiration calendar year
+peak,Maximum daily attendance over simulated panel
+avg,Mean daily attendance
+property_id,Foreign key to properties.id
+date,Simulated business day
+attendance,Simulated unique daily attendees
+growth,Illustrative labor growth percent
+transit,Synthetic transit access score 0–100
+affordability,Synthetic affordability score 0–100
+"x,y","Schematic plotting coordinates, not geographic data"

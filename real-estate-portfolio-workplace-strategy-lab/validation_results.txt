@@ -1,0 +1,8 @@
+12 properties, 720 unique attendance rows, 240 synthetic survey responses, 6 public evidence rows: reconciled.
+64 combinations evaluated; optimum: CHI-02, LA-02, SLC-02 annual run-rate savings 3076417.5
+2027 net cash flow -496000.0
+2028 net cash flow 397460.44
+2029 net cash flow 3361684.47
+2030 net cash flow 3462535.0
+2031 net cash flow 3566411.05
+Five-year incremental NPV at 8%: 7522418.54

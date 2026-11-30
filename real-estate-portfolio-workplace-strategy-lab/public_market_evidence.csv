@@ -1,0 +1,7 @@
+market_id,city,city_median_household_income_2020_2024,city_mean_commute_minutes_2020_2024,metro_unemployment_2024,metro_unemployment_2025,acs_source,bls_source
+LA,Los Angeles,81939,30.7,5.3,5.3,https://www.census.gov/quickfacts/fact/csv/losangelescitycalifornia/LFE305224,https://www.bls.gov/lau/metro-annual-unemployment-rates.htm
+SLC,Salt Lake City,75090,19.5,3.3,3.6,https://www.census.gov/quickfacts/fact/table/saltlakecitycityutah/INC110223,https://www.bls.gov/lau/metro-annual-unemployment-rates.htm
+DEN,Denver,94718,24.9,4.1,4.0,https://www.census.gov/quickfacts/fact/table/denvercitycolorado/RTN131222,https://www.bls.gov/lau/metro-annual-unemployment-rates.htm
+DAL,Dallas,70518,25.7,3.9,3.9,https://www.census.gov/quickfacts/fact/table/dallascitytexas/POP815224,https://www.bls.gov/lau/metro-annual-unemployment-rates.htm
+CHI,Chicago,77902,33.1,5.1,4.7,https://www.census.gov/quickfacts/fact/table/chicagocityillinois/COM100223,https://www.bls.gov/lau/metro-annual-unemployment-rates.htm
+ATL,Atlanta,85652,26.5,3.4,3.4,https://www.census.gov/quickfacts/fact/table/atlantacitygeorgia/BZA110222,https://www.bls.gov/lau/metro-annual-unemployment-rates.htm
