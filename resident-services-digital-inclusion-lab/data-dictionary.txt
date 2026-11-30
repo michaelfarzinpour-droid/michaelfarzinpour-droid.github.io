@@ -1,0 +1,12 @@
+SYNTHETIC RESIDENT SERVICES LAB — data dictionary
+id: fictional participant identifier, no linkage to real people
+site: fictional housing site, 120 records per site
+age: synthetic age category (Youth, Adult, Senior)
+barrier: simulated device/access barrier (boolean)
+visits: synthetic number of visits (1–8)
+completed: simulated course completion
+assessed: completed and assessed; false also includes non-completers
+passed: assessed and skill task passed; false includes unassessed records
+Completion denominator: all participants. Assessment coverage: completers.
+Observed pass denominator: assessed completers. Bounds: passed/completers to (passed + unassessed completers)/completers.
+No real-world outcomes, probability sampling, causal identification, or actual resident data.
