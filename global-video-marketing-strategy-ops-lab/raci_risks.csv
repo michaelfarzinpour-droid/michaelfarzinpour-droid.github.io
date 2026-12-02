@@ -1,0 +1,8 @@
+workstream,Responsible,Accountable,Consulted,Informed,dependency,risk,mitigation
+Metric baseline,Analytics,Product,Marketing,Finance,Event dictionary,Inconsistent events,Reconcile and test before launch
+Annual plan,Strategy,Marketing lead,Finance; Product; People Ops,Regional leads,Validated baseline,Unaligned goals,Document approval gates
+Budget gating,Finance,Finance lead,Strategy; Marketing,Product,Executive approval,Premature spend,Cap pilot and gate release
+Localized campaign,Regional Marketing,Marketing lead,Product; Research,Finance,Instrumentation,Unreliable attribution,Verified geographies only
+Creator onboarding,Creator Marketing,Marketing lead,Product; Research,Strategy,Creator interviews,Low activation,Diagnose and test friction
+Capacity,People Operations,People Ops lead,Regional leads,Strategy,Staff plan,Overcommitted teams,Rescope and sequence
+Quarterly review,Strategy,Executive sponsor,All functions,Regional teams,Reconciled spend and KPIs,Missed targets,Assign recovery owner and review date
