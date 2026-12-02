@@ -1,0 +1,9 @@
+stage,seeded_risk,check,reference_decision,status
+Questionnaire,Leading wording,Review neutrality,Replace persuasive wording with neutral wording,Illustrative
+Questionnaire,Nonexclusive answer options,Check overlap,Add explicit other option and mutually exclusive ranges,Illustrative
+Fielding,Duplicate IDs,Unique key check,Investigate source before exclusion,Illustrative
+Pricing,Threshold order,Cheap <= bargain <= expensive <= too expensive,Flag inconsistent ordering,Illustrative
+Integration,Unmatched customer IDs,Left join audit,Retain survey base; do not impute CRM activity,Executed on synthetic records
+Integration,Consent absent,Eligibility flag,Exclude from linkage only,Executed on synthetic records
+AI coding,Shipping fee ambiguous,Human reference review,Price primary and delivery optional secondary,Illustrative
+Readout,Causal language,Claim review,Replace causes with associations and test hypotheses,Illustrative
