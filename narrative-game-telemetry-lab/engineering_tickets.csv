@@ -1,0 +1,7 @@
+ticket,owner,priority,description,acceptance_test,status
+TEL-101,Gameplay Engineering,P1,Add route cue impression event,Exactly one impression per rendered cue and session,Proposed
+TEL-102,Analytics Engineering,P1,Add build version required field,Missing version rejected and documented,Proposed
+TEL-103,Gameplay Engineering,P1,Emit checkpoint start and completion,Replay confirms balanced starts and terminal events,Proposed
+TEL-104,User Research,P2,Add dialogue skip and completion event,Skip opportunity denominator reconciles,Proposed
+TEL-105,Analytics Engineering,P1,Validate event deduplication,Repeated replay preserves unique event IDs,Proposed
+TEL-106,Accessibility Design,P2,Verify remap and assist opt-in events,No medical or sensitive attributes collected,Proposed

@@ -1,0 +1,5 @@
+signal,hypothesis,evidence_limit,ticket,validation,guardrail
+Signal Tower completion dip,Route cues ambiguous,Synthetic association only,TEL-101,Randomized cue A/B,Intended challenge
+Repeated deaths,Encounter readability,Deaths and exit within same session,TEL-103,Moderated recovery tasks,Encounter intent
+Dialogue skips,Narrative interruption,Synthetic extension,TEL-104,Compare dialogue completion and comprehension,Narrative quality
+Assist use,Feature discoverability,Randomly generated subgroup,TEL-106,Usability sessions with consent,Accessibility

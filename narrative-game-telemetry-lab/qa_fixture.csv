@@ -1,0 +1,6 @@
+event_id,player_id,session_id,chapter,platform,difficulty,experience,event,elapsed_seconds,checkpoint
+E000001,P0001,P0001-1,Arrival,Console,Story,New,chapter_start,0,
+E000001,P0001,P0001-1,Arrival,Console,Story,New,chapter_start,0,
+QA001,P0001,P0001-1,Unknown,Console,Story,New,exploration_interaction,142,
+QA002,P0001,P0001-1,Arrival,Console,Story,New,exploration_interaction,-1,
+QA003,,P0001-1,Arrival,Console,Story,New,exploration_interaction,142,

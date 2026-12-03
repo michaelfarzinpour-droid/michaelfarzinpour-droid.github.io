@@ -1,0 +1,13 @@
+field,type,required,description
+event_id,string,yes,Unique idempotency key
+player_id,string,yes,Pseudonymous generated player
+session_id,string,yes,Unique chapter session identifier
+chapter,enum,yes,One of five chapters
+platform,enum,yes,Console or PC
+difficulty,enum,yes,Story Standard Hard
+experience,enum,yes,New or Returning
+event,enum,yes,Chapter start or complete death retry hint exploration or exit
+elapsed_seconds,integer,yes,Nonnegative relative seconds
+checkpoint,string,conditional,Required for death or retry
+build_version,string,proposed,Versioned deployment identifier
+route_cue_id,string,proposed,Nonidentifying route cue identifier

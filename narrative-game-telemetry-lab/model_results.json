@@ -1,0 +1,49 @@
+{
+  "coeff": [
+    {
+      "term": "Intercept",
+      "odds_ratio": 3.543,
+      "low": 2.75,
+      "high": 4.565
+    },
+    {
+      "term": "Hard vs Standard",
+      "odds_ratio": 0.571,
+      "low": 0.416,
+      "high": 0.784
+    },
+    {
+      "term": "Story vs Standard",
+      "odds_ratio": 2.044,
+      "low": 1.427,
+      "high": 2.929
+    },
+    {
+      "term": "New vs Returning",
+      "odds_ratio": 0.602,
+      "low": 0.464,
+      "high": 0.78
+    },
+    {
+      "term": "PC vs Console",
+      "odds_ratio": 1.001,
+      "low": 0.773,
+      "high": 1.296
+    }
+  ],
+  "adjusted": [
+    {
+      "difficulty": "Story",
+      "probability": 0.8465310186428857
+    },
+    {
+      "difficulty": "Standard",
+      "probability": 0.7310886249266297
+    },
+    {
+      "difficulty": "Hard",
+      "probability": 0.6102047395429683
+    }
+  ],
+  "n": 1240
+}
