@@ -1,0 +1,5 @@
+# Observed grocery data provenance
+Arules Groceries dataset, 9,835 observed transactions from a typical local grocery outlet over one month; 169 aggregated product categories. Documentation: https://michael.hahsler.net/arules/reference/Groceries.html
+Source matrix and column labels retrieved from https://github.com/mhahsler/arules/tree/master/data_src/Groceries on 2026-12-05. The upstream Groceries.R maps labels from column 2 and converts counts to basket presence; this project follows that procedure, calculating support, directional confidence and lift for all pairs with at least 100 co-purchase baskets. The observed baskets contain no shopper identifiers, advertising, sales or actual Instacart records.
+Citation: Hahsler, Michael, Kurt Hornik, and Thomas Reutterer. 2006. “Implications of probabilistic data modeling for mining association rules.” In From Data and Information Analysis to Knowledge Engineering, 598–605. Springer-Verlag.
+Source raw files are retained for local reproducibility; consult the original source terms before redistributing them publicly.
