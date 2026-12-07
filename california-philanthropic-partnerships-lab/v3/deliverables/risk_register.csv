@@ -1,0 +1,7 @@
+Risk,Likelihood 1-5,Impact 1-5,Rating,Mitigation,Owner,Trigger
+Unconfirmed funding,4,5,20,Gated spend and executed agreements,Funder liaison,No agreement by month 3
+Tokenistic engagement,3,5,15,"Honoraria, alternatives, co-chair decision rights",Community co-chair,Participation concerns
+Data breach,2,5,10,"Minimize, aggregate, escalate",Data steward,Unauthorized data request
+Weak job quality,3,4,12,Minimum standards and worker feedback,Workforce lead,Employer disputes
+Attrition bias,4,3,12,Missingness audits and sensitivity tests,Evaluator,Follow-up under 80%
+Schedule drift,3,3,9,Dependency tracking and scope control,Consultant,Gate missed
