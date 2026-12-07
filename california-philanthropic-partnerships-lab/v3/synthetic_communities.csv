@@ -1,0 +1,241 @@
+id,region,burden,access_gap,readiness,households,priority
+C001,Los Angeles,29,66,25,682,41.1
+C002,Bay Area,95,44,86,235,75.3
+C003,Central San Joaquin,94,83,24,111,76.1
+C004,Inland SoCal,28,55,26,111,37.1
+C005,North State,37,85,57,620,57.8
+C006,Southern Border,62,26,70,802,51.0
+C007,Los Angeles,81,61,39,562,65.6
+C008,Bay Area,79,24,78,846,59.6
+C009,Central San Joaquin,89,29,75,311,65.2
+C010,Inland SoCal,63,79,76,877,71.2
+C011,North State,55,34,33,689,43.2
+C012,Southern Border,65,23,62,551,49.7
+C013,Los Angeles,71,38,69,388,59.0
+C014,Bay Area,65,41,34,677,50.4
+C015,Central San Joaquin,51,55,28,854,47.8
+C016,Inland SoCal,56,29,67,653,48.7
+C017,North State,43,61,87,849,58.1
+C018,Southern Border,92,89,41,817,80.8
+C019,Los Angeles,89,39,28,483,59.3
+C020,Bay Area,32,58,42,665,43.1
+C021,Central San Joaquin,20,38,58,493,33.9
+C022,Inland SoCal,93,17,86,745,65.0
+C023,North State,24,40,50,454,34.8
+C024,Southern Border,30,24,70,531,35.9
+C025,Los Angeles,42,32,68,635,43.7
+C026,Bay Area,55,75,68,801,64.6
+C027,Central San Joaquin,39,64,59,468,51.8
+C028,Inland SoCal,36,63,25,191,43.2
+C029,North State,26,40,35,466,32.7
+C030,Southern Border,60,50,85,402,61.5
+C031,Los Angeles,27,66,51,358,45.5
+C032,Bay Area,69,78,59,380,70.1
+C033,Central San Joaquin,91,20,50,83,58.0
+C034,Inland SoCal,98,57,70,358,78.0
+C035,North State,27,82,82,142,57.2
+C036,Southern Border,62,52,75,640,61.1
+C037,Los Angeles,21,24,38,748,25.5
+C038,Bay Area,97,41,22,461,62.4
+C039,Central San Joaquin,57,36,20,98,42.2
+C040,Inland SoCal,90,65,31,702,69.5
+C041,North State,49,84,35,699,58.5
+C042,Southern Border,67,16,72,749,50.1
+C043,Los Angeles,38,42,27,429,37.2
+C044,Bay Area,98,34,83,341,72.6
+C045,Central San Joaquin,69,35,56,201,54.5
+C046,Inland SoCal,43,57,49,384,49.1
+C047,North State,57,57,65,685,58.6
+C048,Southern Border,96,25,82,705,68.4
+C049,Los Angeles,80,84,54,685,76.2
+C050,Bay Area,50,68,81,887,62.5
+C051,Central San Joaquin,74,82,75,264,77.0
+C052,Inland SoCal,92,26,50,522,60.5
+C053,North State,39,31,28,887,34.0
+C054,Southern Border,74,20,61,693,52.5
+C055,Los Angeles,28,39,61,188,38.5
+C056,Bay Area,86,20,36,881,52.9
+C057,Central San Joaquin,93,41,55,456,67.2
+C058,Inland SoCal,82,51,75,881,69.8
+C059,North State,79,33,48,418,56.7
+C060,Southern Border,58,68,60,429,61.9
+C061,Los Angeles,64,41,41,437,51.4
+C062,Bay Area,20,46,80,726,41.1
+C063,Central San Joaquin,26,34,63,169,36.2
+C064,Inland SoCal,37,51,31,650,40.7
+C065,North State,77,45,22,239,54.8
+C066,Southern Border,48,35,42,292,42.2
+C067,Los Angeles,66,30,20,323,44.2
+C068,Bay Area,62,75,52,272,64.6
+C069,Central San Joaquin,94,64,84,738,81.5
+C070,Inland SoCal,56,65,95,456,67.0
+C071,North State,61,28,61,729,49.5
+C072,Southern Border,66,24,50,511,48.1
+C073,Los Angeles,41,28,30,783,34.2
+C074,Bay Area,43,42,24,852,38.8
+C075,Central San Joaquin,57,59,69,446,60.1
+C076,Inland SoCal,56,23,27,847,38.6
+C077,North State,36,58,54,473,47.3
+C078,Southern Border,22,19,69,869,30.4
+C079,Los Angeles,88,39,52,604,63.6
+C080,Bay Area,68,65,85,602,70.3
+C081,Central San Joaquin,73,53,81,718,67.6
+C082,Inland SoCal,56,47,25,479,46.6
+C083,North State,53,19,33,871,37.1
+C084,Southern Border,39,56,27,261,42.5
+C085,Los Angeles,59,53,25,697,50.1
+C086,Bay Area,24,62,75,274,47.5
+C087,Central San Joaquin,96,19,60,774,61.9
+C088,Inland SoCal,61,61,94,223,67.6
+C089,North State,75,61,71,260,69.3
+C090,Southern Border,93,86,67,636,85.4
+C091,Los Angeles,85,36,50,841,60.9
+C092,Bay Area,33,57,62,614,47.2
+C093,Central San Joaquin,43,56,72,828,53.4
+C094,Inland SoCal,98,37,39,409,64.8
+C095,North State,39,59,65,884,51.2
+C096,Southern Border,88,85,80,849,85.3
+C097,Los Angeles,85,68,44,626,70.8
+C098,Bay Area,84,33,51,670,59.6
+C099,Central San Joaquin,26,69,82,702,52.2
+C100,Inland SoCal,66,66,91,366,71.0
+C101,North State,34,54,92,569,52.6
+C102,Southern Border,31,90,77,444,60.8
+C103,Los Angeles,97,68,33,664,74.0
+C104,Bay Area,73,75,35,661,66.1
+C105,Central San Joaquin,37,44,75,566,47.0
+C106,Inland SoCal,92,79,73,136,83.7
+C107,North State,48,81,83,848,66.6
+C108,Southern Border,42,43,43,674,42.6
+C109,Los Angeles,66,42,70,284,58.4
+C110,Bay Area,57,35,77,192,53.3
+C111,Central San Joaquin,91,79,83,788,85.2
+C112,Inland SoCal,62,65,42,666,59.1
+C113,North State,75,50,45,789,60.2
+C114,Southern Border,62,56,32,310,53.9
+C115,Los Angeles,56,80,51,859,63.4
+C116,Bay Area,37,34,83,578,45.2
+C117,Central San Joaquin,45,78,23,602,52.1
+C118,Inland SoCal,79,55,23,771,59.4
+C119,North State,73,59,23,428,58.1
+C120,Southern Border,45,22,36,260,35.1
+C121,Los Angeles,80,75,95,119,81.2
+C122,Bay Area,40,75,73,388,58.9
+C123,Central San Joaquin,29,53,83,263,48.2
+C124,Inland SoCal,44,18,70,190,40.1
+C125,North State,75,27,66,877,56.4
+C126,Southern Border,55,30,86,829,52.5
+C127,Los Angeles,66,52,57,844,59.3
+C128,Bay Area,89,47,72,141,70.9
+C129,Central San Joaquin,36,78,79,219,59.3
+C130,Inland SoCal,48,78,90,297,66.9
+C131,North State,70,82,72,458,74.6
+C132,Southern Border,85,18,34,598,51.3
+C133,Los Angeles,59,31,50,793,47.4
+C134,Bay Area,54,29,35,756,41.5
+C135,Central San Joaquin,95,24,40,116,59.1
+C136,Inland SoCal,99,20,75,604,66.6
+C137,North State,33,71,84,510,56.5
+C138,Southern Border,85,42,30,702,59.0
+C139,Los Angeles,60,44,71,312,56.6
+C140,Bay Area,32,26,80,98,39.5
+C141,Central San Joaquin,50,21,31,150,36.1
+C142,Inland SoCal,88,65,80,279,78.3
+C143,North State,65,22,66,296,50.2
+C144,Southern Border,23,31,75,208,36.2
+C145,Los Angeles,31,15,57,805,30.6
+C146,Bay Area,25,52,39,515,37.2
+C147,Central San Joaquin,87,37,68,595,65.7
+C148,Inland SoCal,53,41,62,743,50.6
+C149,North State,72,37,82,749,61.8
+C150,Southern Border,67,63,72,442,66.6
+C151,Los Angeles,43,65,52,751,52.5
+C152,Bay Area,46,27,73,890,44.8
+C153,Central San Joaquin,41,32,34,507,36.5
+C154,Inland SoCal,58,32,86,161,54.5
+C155,North State,55,68,63,650,61.1
+C156,Southern Border,37,21,45,745,33.0
+C157,Los Angeles,20,41,32,730,29.8
+C158,Bay Area,71,56,65,191,64.5
+C159,Central San Joaquin,46,39,54,140,45.1
+C160,Inland SoCal,76,19,64,802,53.7
+C161,North State,24,75,85,399,54.0
+C162,Southern Border,60,87,53,129,68.1
+C163,Los Angeles,47,33,61,778,44.9
+C164,Bay Area,76,56,23,672,58.4
+C165,Central San Joaquin,69,57,33,591,57.6
+C166,Inland SoCal,74,36,60,555,57.9
+C167,North State,51,73,52,560,58.9
+C168,Southern Border,36,40,61,569,42.4
+C169,Los Angeles,35,19,84,577,39.2
+C170,Bay Area,59,22,68,856,47.9
+C171,Central San Joaquin,30,89,36,277,51.9
+C172,Inland SoCal,84,48,69,435,68.4
+C173,North State,36,82,90,843,62.9
+C174,Southern Border,99,61,49,870,75.7
+C175,Los Angeles,52,34,94,443,54.1
+C176,Bay Area,54,36,57,646,48.3
+C177,Central San Joaquin,69,45,61,265,59.0
+C178,Inland SoCal,43,52,25,483,42.5
+C179,North State,89,32,59,644,63.0
+C180,Southern Border,21,39,49,604,32.9
+C181,Los Angeles,51,63,55,141,56.0
+C182,Bay Area,64,83,61,320,70.0
+C183,Central San Joaquin,77,27,72,174,58.5
+C184,Inland SoCal,44,55,32,181,45.4
+C185,North State,59,42,67,559,54.6
+C186,Southern Border,89,31,49,570,60.7
+C187,Los Angeles,43,40,66,93,46.6
+C188,Bay Area,69,33,62,468,55.0
+C189,Central San Joaquin,92,46,25,414,62.5
+C190,Inland SoCal,38,28,76,535,42.1
+C191,North State,43,41,69,617,47.5
+C192,Southern Border,37,51,36,641,41.7
+C193,Los Angeles,33,23,70,109,36.9
+C194,Bay Area,37,40,68,549,44.2
+C195,Central San Joaquin,62,55,53,566,57.8
+C196,Inland SoCal,39,19,38,171,31.8
+C197,North State,33,42,68,313,43.1
+C198,Southern Border,52,32,22,404,39.0
+C199,Los Angeles,88,76,66,740,79.4
+C200,Bay Area,22,27,41,111,27.6
+C201,Central San Joaquin,31,40,26,883,33.2
+C202,Inland SoCal,79,56,29,539,61.0
+C203,North State,20,51,60,121,38.8
+C204,Southern Border,53,83,23,786,57.5
+C205,Los Angeles,47,54,84,704,56.8
+C206,Bay Area,73,64,80,563,71.2
+C207,Central San Joaquin,80,34,53,522,58.5
+C208,Inland SoCal,22,22,70,557,31.6
+C209,North State,29,76,78,488,55.2
+C210,Southern Border,82,67,85,698,77.3
+C211,Los Angeles,70,68,74,792,70.1
+C212,Bay Area,98,74,58,899,81.6
+C213,Central San Joaquin,91,47,63,480,70.0
+C214,Inland SoCal,26,25,92,871,38.9
+C215,North State,63,73,80,311,69.9
+C216,Southern Border,74,31,33,178,50.8
+C217,Los Angeles,71,44,44,237,56.1
+C218,Bay Area,69,36,72,250,58.0
+C219,Central San Joaquin,54,24,73,319,47.3
+C220,Inland SoCal,35,48,64,280,45.3
+C221,North State,87,75,75,726,80.4
+C222,Southern Border,26,76,73,333,52.9
+C223,Los Angeles,45,25,49,699,38.8
+C224,Bay Area,86,38,53,787,62.6
+C225,Central San Joaquin,40,28,66,844,41.0
+C226,Inland SoCal,40,24,36,188,33.6
+C227,North State,64,67,68,438,65.8
+C228,Southern Border,38,43,92,550,50.5
+C229,Los Angeles,61,30,94,326,56.8
+C230,Bay Area,56,47,84,84,58.5
+C231,Central San Joaquin,20,58,91,698,47.5
+C232,Inland SoCal,79,65,21,721,62.5
+C233,North State,81,35,73,884,63.3
+C234,Southern Border,89,37,41,616,61.2
+C235,Los Angeles,85,56,37,319,65.2
+C236,Bay Area,67,28,69,500,53.8
+C237,Central San Joaquin,98,72,67,871,82.7
+C238,Inland SoCal,64,38,84,467,58.9
+C239,North State,47,29,20,694,35.3
+C240,Southern Border,98,67,83,381,84.2
