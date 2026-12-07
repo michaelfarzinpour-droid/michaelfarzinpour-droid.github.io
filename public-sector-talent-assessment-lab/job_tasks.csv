@@ -1,0 +1,31 @@
+id,task,competency,entry_need,method
+T01,Clarify requested analysis,Analytical reasoning,Review required,Work sample
+T02,Identify decision owner,Analytical reasoning,Review required,Structured interview
+T03,Document intake requirements,Analytical reasoning,Review required,Knowledge test
+T04,Design study protocol,Research design,Review required,Work sample
+T05,Specify sampling frame,Research design,Review required,Structured interview
+T06,Prespecify analysis,Quantitative data quality,Review required,Knowledge test
+T07,Reconcile duplicate IDs,Quantitative data quality,Review required,Work sample
+T08,Check missingness,Quantitative data quality,Review required,Structured interview
+T09,Version data dictionary,Measurement concepts,Review required,Knowledge test
+T10,Define constructs,Measurement concepts,Review required,Work sample
+T11,Select reliability metric,Job analysis,Review required,Structured interview
+T12,Map validity evidence,Job analysis,Review required,Knowledge test
+T13,Interview incumbents,Job analysis,Review required,Work sample
+T14,Observe critical behaviors,Test construction,Review required,Structured interview
+T15,Rate job tasks,Test construction,Review required,Knowledge test
+T16,Build test blueprint,Psychometrics,Review required,Work sample
+T17,Write item stems,Psychometrics,Review required,Structured interview
+T18,Review distractors,Psychometrics,Review required,Knowledge test
+T19,Estimate item quality,Validity and evaluation,Review required,Work sample
+T20,Fit item response model,Validity and evaluation,Review required,Structured interview
+T21,Assess score precision,Fairness and accessibility,Review required,Knowledge test
+T22,Review construct evidence,Fairness and accessibility,Review required,Work sample
+T23,Check criterion relevance,Fairness and accessibility,Review required,Structured interview
+T24,Evaluate group-rate differences,Standard setting,Review required,Knowledge test
+T25,Screen item DIF,Standard setting,Review required,Work sample
+T26,Review accessibility,Rater calibration,Review required,Structured interview
+T27,Facilitate standard setting,Rater calibration,Review required,Knowledge test
+T28,Calibrate raters,Rater calibration,Review required,Work sample
+T29,Document appeals and security,Governance and communication,Review required,Structured interview
+T30,Present release recommendation,Governance and communication,Review required,Knowledge test
