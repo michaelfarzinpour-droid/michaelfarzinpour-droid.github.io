@@ -1,0 +1,11 @@
+ID,Milestone,Owner,Start month,End month,Dependency,Status
+M1,Confirm scope,Consultant,1,1,None,Draft
+M2,Issue landscape,Research lead,1,2,M1,Not started
+M3,Engagement protocol,Co-chairs,1,3,M1,Not started
+M4,Working group launch,Consultant,2,3,"M2,M3",Not started
+M5,Funding and agreements,Funder liaison,2,3,M4,Not started
+M6,Readiness gate,Steering group,3,3,M5,Not started
+M7,Pilot mobilization,Local leads,4,5,M6,Not started
+M8,Pilot delivery,Local leads,5,10,M7,Not started
+M9,Midpoint review,Evaluation lead,6,6,M7,Not started
+M10,Scale decision,Steering group,11,12,"M8,M9",Not started
