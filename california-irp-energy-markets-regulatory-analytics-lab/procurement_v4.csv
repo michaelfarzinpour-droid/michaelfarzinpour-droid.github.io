@@ -1,0 +1,241 @@
+filing,lse,resource_id,technology,obligation_mw,contracted_mw,verified_mw,due,expected,evidence,duplicate_review,schedule_risk,evidence_gap,contract_gap,eligible_verified_mw,review_status
+F-0001,LSE-01,RES-0001,Solar,334.9,354.0,0.0,2030-12-31,2031-04-30,Missing,False,True,True,False,0.0,Evidence gap
+F-0002,LSE-02,RES-0002,Wind,61.6,66.6,0.0,2031-12-31,2031-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0003,LSE-03,RES-0003,Storage,300.2,267.2,0.0,2032-12-30,2032-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0004,LSE-04,RES-0004,Geothermal,188.8,187.1,187.1,2033-12-30,2033-11-15,Verified,False,False,False,True,187.1,Contract gap
+F-0005,LSE-05,RES-0005,Solar,131.8,131.6,0.0,2030-12-31,2030-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0006,LSE-06,RES-0006,Wind,261.7,286.4,0.0,2031-12-31,2031-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0007,LSE-07,RES-0007,Storage,131.5,121.2,121.2,2032-12-30,2032-11-15,Verified,False,False,False,True,121.2,Contract gap
+F-0008,LSE-08,RES-0008,Geothermal,216.1,246.4,0.0,2033-12-30,2034-04-29,Pending,False,True,False,False,0.0,Schedule risk
+F-0009,LSE-09,RES-0009,Solar,326.2,252.3,0.0,2030-12-31,2030-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0010,LSE-10,RES-0010,Wind,272.5,221.5,221.5,2031-12-31,2031-11-16,Verified,False,False,False,True,221.5,Contract gap
+F-0011,LSE-11,RES-0011,Storage,111.6,109.8,0.0,2032-12-30,2032-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0012,LSE-12,RES-0012,Geothermal,277.2,227.1,0.0,2033-12-30,2033-11-15,Missing,False,False,True,True,0.0,Evidence gap
+F-0013,LSE-01,RES-0013,Solar,325.8,289.8,289.8,2030-12-31,2030-11-16,Verified,False,False,False,True,289.8,Contract gap
+F-0014,LSE-02,RES-0014,Wind,296.4,328.6,0.0,2031-12-31,2031-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0015,LSE-03,RES-0015,Storage,95.2,77.6,0.0,2032-12-30,2033-04-29,Pending,False,True,False,True,0.0,Schedule risk
+F-0016,LSE-04,RES-0016,Geothermal,309.9,250.6,250.6,2033-12-30,2033-11-15,Verified,False,False,False,True,250.6,Contract gap
+F-0017,LSE-05,RES-0017,Solar,280.6,322.0,0.0,2030-12-31,2030-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0018,LSE-06,RES-0018,Wind,46.9,45.8,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0019,LSE-07,RES-0019,Storage,136.1,140.7,140.7,2032-12-30,2032-11-15,Verified,False,False,False,False,140.7,Monitor
+F-0020,LSE-08,RES-0020,Geothermal,310.4,272.8,0.0,2033-12-30,2033-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0021,LSE-09,RES-0021,Solar,128.2,109.0,0.0,2030-12-31,2030-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0022,LSE-10,RES-0022,Wind,300.8,317.6,0.0,2031-12-31,2032-04-29,Verified,False,True,False,False,0.0,Schedule risk
+F-0023,LSE-11,RES-0023,Storage,304.4,296.1,0.0,2032-12-30,2032-11-15,Missing,True,False,True,True,0.0,Duplicate review
+F-0024,LSE-12,RES-0023,Geothermal,313.2,251.2,0.0,2033-12-30,2033-11-15,Pending,True,False,False,True,0.0,Duplicate review
+F-0025,LSE-01,RES-0025,Solar,311.2,279.6,279.6,2030-12-31,2030-11-16,Verified,False,False,False,True,279.6,Contract gap
+F-0026,LSE-02,RES-0026,Wind,156.7,169.7,0.0,2031-12-31,2031-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0027,LSE-03,RES-0027,Storage,260.0,200.5,0.0,2032-12-30,2032-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0028,LSE-04,RES-0028,Geothermal,103.4,115.7,115.7,2033-12-30,2033-11-15,Verified,False,False,False,False,115.7,Monitor
+F-0029,LSE-05,RES-0029,Solar,54.7,56.8,0.0,2030-12-31,2031-04-30,Pending,False,True,False,False,0.0,Schedule risk
+F-0030,LSE-06,RES-0030,Wind,115.7,105.0,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0031,LSE-07,RES-0031,Storage,294.6,316.2,316.2,2032-12-30,2032-11-15,Verified,False,False,False,False,316.2,Monitor
+F-0032,LSE-08,RES-0032,Geothermal,35.1,38.8,0.0,2033-12-30,2033-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0033,LSE-09,RES-0033,Solar,31.2,31.2,0.0,2030-12-31,2030-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0034,LSE-10,RES-0034,Wind,202.0,159.3,0.0,2031-12-31,2031-11-16,Missing,False,False,True,True,0.0,Evidence gap
+F-0035,LSE-11,RES-0035,Storage,342.1,344.9,0.0,2032-12-30,2032-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0036,LSE-12,RES-0036,Geothermal,334.3,343.8,0.0,2033-12-30,2034-04-29,Pending,False,True,False,False,0.0,Schedule risk
+F-0037,LSE-01,RES-0037,Solar,237.3,190.7,190.7,2030-12-31,2030-11-16,Verified,False,False,False,True,190.7,Contract gap
+F-0038,LSE-02,RES-0038,Wind,153.3,150.6,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0039,LSE-03,RES-0039,Storage,43.2,34.6,0.0,2032-12-30,2032-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0040,LSE-04,RES-0040,Geothermal,235.5,232.2,232.2,2033-12-30,2033-11-15,Verified,False,False,False,True,232.2,Contract gap
+F-0041,LSE-05,RES-0041,Solar,174.5,191.4,0.0,2030-12-31,2030-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0042,LSE-06,RES-0042,Wind,189.8,196.4,0.0,2031-12-31,2031-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0043,LSE-07,RES-0043,Storage,76.0,79.9,0.0,2032-12-30,2033-04-29,Verified,False,True,False,False,0.0,Schedule risk
+F-0044,LSE-08,RES-0044,Geothermal,338.9,341.1,0.0,2033-12-30,2033-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0045,LSE-09,RES-0045,Solar,169.1,175.1,0.0,2030-12-31,2030-11-16,Missing,False,False,True,False,0.0,Evidence gap
+F-0046,LSE-10,RES-0046,Wind,42.7,46.1,46.1,2031-12-31,2031-11-16,Verified,True,False,False,False,0.0,Duplicate review
+F-0047,LSE-11,RES-0046,Storage,184.1,164.8,0.0,2032-12-30,2032-11-15,Pending,True,False,False,True,0.0,Duplicate review
+F-0048,LSE-12,RES-0048,Geothermal,190.8,159.8,0.0,2033-12-30,2033-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0049,LSE-01,RES-0049,Solar,95.9,102.1,102.1,2030-12-31,2030-11-16,Verified,False,False,False,False,102.1,Monitor
+F-0050,LSE-02,RES-0050,Wind,159.2,171.9,0.0,2031-12-31,2032-04-29,Pending,False,True,False,False,0.0,Schedule risk
+F-0051,LSE-03,RES-0051,Storage,343.7,360.3,0.0,2032-12-30,2032-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0052,LSE-04,RES-0052,Geothermal,81.5,88.9,88.9,2033-12-30,2033-11-15,Verified,False,False,False,False,88.9,Monitor
+F-0053,LSE-05,RES-0053,Solar,171.2,180.1,0.0,2030-12-31,2030-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0054,LSE-06,RES-0054,Wind,65.8,56.1,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0055,LSE-07,RES-0055,Storage,234.1,235.8,235.8,2032-12-30,2032-11-15,Verified,False,False,False,False,235.8,Monitor
+F-0056,LSE-08,RES-0056,Geothermal,50.1,53.4,0.0,2033-12-30,2033-11-15,Missing,False,False,True,False,0.0,Evidence gap
+F-0057,LSE-09,RES-0057,Solar,335.3,309.9,0.0,2030-12-31,2031-04-30,Pending,False,True,False,True,0.0,Schedule risk
+F-0058,LSE-10,RES-0058,Wind,170.7,167.8,167.8,2031-12-31,2031-11-16,Verified,False,False,False,True,167.8,Contract gap
+F-0059,LSE-11,RES-0059,Storage,113.1,103.5,0.0,2032-12-30,2032-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0060,LSE-12,RES-0060,Geothermal,264.9,219.1,0.0,2033-12-30,2033-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0061,LSE-01,RES-0061,Solar,136.9,155.0,155.0,2030-12-31,2030-11-16,Verified,False,False,False,False,155.0,Monitor
+F-0062,LSE-02,RES-0062,Wind,345.0,280.7,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0063,LSE-03,RES-0063,Storage,331.2,263.0,0.0,2032-12-30,2032-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0064,LSE-04,RES-0064,Geothermal,170.6,142.9,0.0,2033-12-30,2034-04-29,Verified,False,True,False,True,0.0,Schedule risk
+F-0065,LSE-05,RES-0065,Solar,76.7,74.8,0.0,2030-12-31,2030-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0066,LSE-06,RES-0066,Wind,116.9,119.7,0.0,2031-12-31,2031-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0067,LSE-07,RES-0067,Storage,84.9,88.4,0.0,2032-12-30,2032-11-15,Missing,False,False,True,False,0.0,Evidence gap
+F-0068,LSE-08,RES-0068,Geothermal,304.5,291.9,0.0,2033-12-30,2033-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0069,LSE-09,RES-0069,Solar,227.6,241.8,0.0,2030-12-31,2030-11-16,Pending,True,False,False,False,0.0,Duplicate review
+F-0070,LSE-10,RES-0069,Wind,291.2,251.4,251.4,2031-12-31,2031-11-16,Verified,True,False,False,True,0.0,Duplicate review
+F-0071,LSE-11,RES-0071,Storage,277.6,254.2,0.0,2032-12-30,2033-04-29,Pending,False,True,False,True,0.0,Schedule risk
+F-0072,LSE-12,RES-0072,Geothermal,214.7,234.1,0.0,2033-12-30,2033-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0073,LSE-01,RES-0073,Solar,274.1,233.5,233.5,2030-12-31,2030-11-16,Verified,False,False,False,True,233.5,Contract gap
+F-0074,LSE-02,RES-0074,Wind,129.6,102.0,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0075,LSE-03,RES-0075,Storage,108.9,119.8,0.0,2032-12-30,2032-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0076,LSE-04,RES-0076,Geothermal,282.0,286.0,286.0,2033-12-30,2033-11-15,Verified,False,False,False,False,286.0,Monitor
+F-0077,LSE-05,RES-0077,Solar,309.6,333.9,0.0,2030-12-31,2030-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0078,LSE-06,RES-0078,Wind,117.3,94.8,0.0,2031-12-31,2032-04-29,Missing,False,True,True,True,0.0,Evidence gap
+F-0079,LSE-07,RES-0079,Storage,291.8,223.1,223.1,2032-12-30,2032-11-15,Verified,False,False,False,True,223.1,Contract gap
+F-0080,LSE-08,RES-0080,Geothermal,122.5,107.4,0.0,2033-12-30,2033-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0081,LSE-09,RES-0081,Solar,102.2,84.4,0.0,2030-12-31,2030-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0082,LSE-10,RES-0082,Wind,285.0,279.3,279.3,2031-12-31,2031-11-16,Verified,False,False,False,True,279.3,Contract gap
+F-0083,LSE-11,RES-0083,Storage,299.9,271.8,0.0,2032-12-30,2032-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0084,LSE-12,RES-0084,Geothermal,217.5,195.9,0.0,2033-12-30,2033-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0085,LSE-01,RES-0085,Solar,162.3,171.4,0.0,2030-12-31,2031-04-30,Verified,False,True,False,False,0.0,Schedule risk
+F-0086,LSE-02,RES-0086,Wind,224.4,187.7,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0087,LSE-03,RES-0087,Storage,240.6,260.0,0.0,2032-12-30,2032-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0088,LSE-04,RES-0088,Geothermal,181.2,206.0,206.0,2033-12-30,2033-11-15,Verified,False,False,False,False,206.0,Monitor
+F-0089,LSE-05,RES-0089,Solar,298.6,251.5,0.0,2030-12-31,2030-11-16,Missing,False,False,True,True,0.0,Evidence gap
+F-0090,LSE-06,RES-0090,Wind,268.9,272.1,0.0,2031-12-31,2031-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0091,LSE-07,RES-0091,Storage,240.2,202.8,202.8,2032-12-30,2032-11-15,Verified,False,False,False,True,202.8,Contract gap
+F-0092,LSE-08,RES-0092,Geothermal,48.3,39.7,0.0,2033-12-30,2034-04-29,Pending,True,True,False,True,0.0,Duplicate review
+F-0093,LSE-09,RES-0092,Solar,321.7,312.0,0.0,2030-12-31,2030-11-16,Pending,True,False,False,True,0.0,Duplicate review
+F-0094,LSE-10,RES-0094,Wind,204.1,233.0,233.0,2031-12-31,2031-11-16,Verified,False,False,False,False,233.0,Monitor
+F-0095,LSE-11,RES-0095,Storage,186.6,186.4,0.0,2032-12-30,2032-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0096,LSE-12,RES-0096,Geothermal,96.4,72.9,0.0,2033-12-30,2033-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0097,LSE-01,RES-0097,Solar,199.6,185.5,185.5,2030-12-31,2030-11-16,Verified,False,False,False,True,185.5,Contract gap
+F-0098,LSE-02,RES-0098,Wind,111.1,86.0,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0099,LSE-03,RES-0099,Storage,89.4,75.9,0.0,2032-12-30,2033-04-29,Pending,False,True,False,True,0.0,Schedule risk
+F-0100,LSE-04,RES-0100,Geothermal,164.0,171.5,0.0,2033-12-30,2033-11-15,Missing,False,False,True,False,0.0,Evidence gap
+F-0101,LSE-05,RES-0101,Solar,33.4,33.6,0.0,2030-12-31,2030-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0102,LSE-06,RES-0102,Wind,104.6,106.1,0.0,2031-12-31,2031-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0103,LSE-07,RES-0103,Storage,159.9,120.1,120.1,2032-12-30,2032-11-15,Verified,False,False,False,True,120.1,Contract gap
+F-0104,LSE-08,RES-0104,Geothermal,98.3,94.0,0.0,2033-12-30,2033-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0105,LSE-09,RES-0105,Solar,129.2,116.8,0.0,2030-12-31,2030-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0106,LSE-10,RES-0106,Wind,201.9,185.7,0.0,2031-12-31,2032-04-29,Verified,False,True,False,True,0.0,Schedule risk
+F-0107,LSE-11,RES-0107,Storage,161.9,143.7,0.0,2032-12-30,2032-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0108,LSE-12,RES-0108,Geothermal,226.2,236.3,0.0,2033-12-30,2033-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0109,LSE-01,RES-0109,Solar,112.2,117.5,117.5,2030-12-31,2030-11-16,Verified,False,False,False,False,117.5,Monitor
+F-0110,LSE-02,RES-0110,Wind,189.5,198.7,0.0,2031-12-31,2031-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0111,LSE-03,RES-0111,Storage,251.2,213.6,0.0,2032-12-30,2032-11-15,Missing,False,False,True,True,0.0,Evidence gap
+F-0112,LSE-04,RES-0112,Geothermal,191.8,159.7,159.7,2033-12-30,2033-11-15,Verified,False,False,False,True,159.7,Contract gap
+F-0113,LSE-05,RES-0113,Solar,47.4,49.4,0.0,2030-12-31,2031-04-30,Pending,False,True,False,False,0.0,Schedule risk
+F-0114,LSE-06,RES-0114,Wind,306.4,314.1,0.0,2031-12-31,2031-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0115,LSE-07,RES-0115,Storage,215.6,227.1,227.1,2032-12-30,2032-11-15,Verified,True,False,False,False,0.0,Duplicate review
+F-0116,LSE-08,RES-0115,Geothermal,180.2,183.1,0.0,2033-12-30,2033-11-15,Pending,True,False,False,False,0.0,Duplicate review
+F-0117,LSE-09,RES-0117,Solar,249.5,213.0,0.0,2030-12-31,2030-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0118,LSE-10,RES-0118,Wind,165.4,130.4,130.4,2031-12-31,2031-11-16,Verified,False,False,False,True,130.4,Contract gap
+F-0119,LSE-11,RES-0119,Storage,315.9,353.6,0.0,2032-12-30,2032-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0120,LSE-12,RES-0120,Geothermal,221.8,177.3,0.0,2033-12-30,2034-04-29,Pending,False,True,False,True,0.0,Schedule risk
+F-0121,LSE-01,RES-0121,Solar,36.0,33.3,33.3,2030-12-31,2030-11-16,Verified,False,False,False,True,33.3,Contract gap
+F-0122,LSE-02,RES-0122,Wind,248.0,236.6,0.0,2031-12-31,2031-11-16,Missing,False,False,True,True,0.0,Evidence gap
+F-0123,LSE-03,RES-0123,Storage,77.2,63.2,0.0,2032-12-30,2032-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0124,LSE-04,RES-0124,Geothermal,182.3,203.2,203.2,2033-12-30,2033-11-15,Verified,False,False,False,False,203.2,Monitor
+F-0125,LSE-05,RES-0125,Solar,93.0,101.7,0.0,2030-12-31,2030-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0126,LSE-06,RES-0126,Wind,160.6,141.4,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0127,LSE-07,RES-0127,Storage,159.8,142.5,0.0,2032-12-30,2033-04-29,Verified,False,True,False,True,0.0,Schedule risk
+F-0128,LSE-08,RES-0128,Geothermal,89.3,86.8,0.0,2033-12-30,2033-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0129,LSE-09,RES-0129,Solar,167.5,158.4,0.0,2030-12-31,2030-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0130,LSE-10,RES-0130,Wind,131.3,132.4,132.4,2031-12-31,2031-11-16,Verified,False,False,False,False,132.4,Monitor
+F-0131,LSE-11,RES-0131,Storage,38.5,43.6,0.0,2032-12-30,2032-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0132,LSE-12,RES-0132,Geothermal,91.9,85.4,0.0,2033-12-30,2033-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0133,LSE-01,RES-0133,Solar,202.3,205.3,0.0,2030-12-31,2030-11-16,Missing,False,False,True,False,0.0,Evidence gap
+F-0134,LSE-02,RES-0134,Wind,179.2,182.8,0.0,2031-12-31,2032-04-29,Pending,False,True,False,False,0.0,Schedule risk
+F-0135,LSE-03,RES-0135,Storage,84.9,73.6,0.0,2032-12-30,2032-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0136,LSE-04,RES-0136,Geothermal,45.8,49.6,49.6,2033-12-30,2033-11-15,Verified,False,False,False,False,49.6,Monitor
+F-0137,LSE-05,RES-0137,Solar,219.5,219.1,0.0,2030-12-31,2030-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0138,LSE-06,RES-0138,Wind,89.4,95.0,0.0,2031-12-31,2031-11-16,Pending,True,False,False,False,0.0,Duplicate review
+F-0139,LSE-07,RES-0138,Storage,60.4,62.7,62.7,2032-12-30,2032-11-15,Verified,True,False,False,False,0.0,Duplicate review
+F-0140,LSE-08,RES-0140,Geothermal,33.1,37.0,0.0,2033-12-30,2033-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0141,LSE-09,RES-0141,Solar,306.4,351.5,0.0,2030-12-31,2031-04-30,Pending,False,True,False,False,0.0,Schedule risk
+F-0142,LSE-10,RES-0142,Wind,175.4,173.5,173.5,2031-12-31,2031-11-16,Verified,False,False,False,True,173.5,Contract gap
+F-0143,LSE-11,RES-0143,Storage,267.4,215.0,0.0,2032-12-30,2032-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0144,LSE-12,RES-0144,Geothermal,53.0,48.8,0.0,2033-12-30,2033-11-15,Missing,False,False,True,True,0.0,Evidence gap
+F-0145,LSE-01,RES-0145,Solar,36.6,36.8,36.8,2030-12-31,2030-11-16,Verified,False,False,False,False,36.8,Monitor
+F-0146,LSE-02,RES-0146,Wind,249.4,281.3,0.0,2031-12-31,2031-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0147,LSE-03,RES-0147,Storage,323.5,263.4,0.0,2032-12-30,2032-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0148,LSE-04,RES-0148,Geothermal,252.0,283.1,0.0,2033-12-30,2034-04-29,Verified,False,True,False,False,0.0,Schedule risk
+F-0149,LSE-05,RES-0149,Solar,329.0,285.7,0.0,2030-12-31,2030-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0150,LSE-06,RES-0150,Wind,208.7,158.9,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0151,LSE-07,RES-0151,Storage,103.1,117.6,117.6,2032-12-30,2032-11-15,Verified,False,False,False,False,117.6,Monitor
+F-0152,LSE-08,RES-0152,Geothermal,120.7,123.2,0.0,2033-12-30,2033-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0153,LSE-09,RES-0153,Solar,231.3,255.7,0.0,2030-12-31,2030-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0154,LSE-10,RES-0154,Wind,131.7,112.2,112.2,2031-12-31,2031-11-16,Verified,False,False,False,True,112.2,Contract gap
+F-0155,LSE-11,RES-0155,Storage,262.5,271.1,0.0,2032-12-30,2033-04-29,Missing,False,True,True,False,0.0,Evidence gap
+F-0156,LSE-12,RES-0156,Geothermal,201.7,158.3,0.0,2033-12-30,2033-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0157,LSE-01,RES-0157,Solar,273.1,250.0,250.0,2030-12-31,2030-11-16,Verified,False,False,False,True,250.0,Contract gap
+F-0158,LSE-02,RES-0158,Wind,102.3,103.4,0.0,2031-12-31,2031-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0159,LSE-03,RES-0159,Storage,148.6,126.7,0.0,2032-12-30,2032-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0160,LSE-04,RES-0160,Geothermal,251.7,191.8,191.8,2033-12-30,2033-11-15,Verified,False,False,False,True,191.8,Contract gap
+F-0161,LSE-05,RES-0161,Solar,256.6,233.2,0.0,2030-12-31,2030-11-16,Pending,True,False,False,True,0.0,Duplicate review
+F-0162,LSE-06,RES-0161,Wind,133.2,108.2,0.0,2031-12-31,2032-04-29,Pending,True,True,False,True,0.0,Duplicate review
+F-0163,LSE-07,RES-0163,Storage,233.2,257.7,257.7,2032-12-30,2032-11-15,Verified,False,False,False,False,257.7,Monitor
+F-0164,LSE-08,RES-0164,Geothermal,258.1,278.5,0.0,2033-12-30,2033-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0165,LSE-09,RES-0165,Solar,25.6,27.0,0.0,2030-12-31,2030-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0166,LSE-10,RES-0166,Wind,344.7,387.6,0.0,2031-12-31,2031-11-16,Missing,False,False,True,False,0.0,Evidence gap
+F-0167,LSE-11,RES-0167,Storage,152.7,157.0,0.0,2032-12-30,2032-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0168,LSE-12,RES-0168,Geothermal,209.0,170.0,0.0,2033-12-30,2033-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0169,LSE-01,RES-0169,Solar,222.3,174.6,0.0,2030-12-31,2031-04-30,Verified,False,True,False,True,0.0,Schedule risk
+F-0170,LSE-02,RES-0170,Wind,86.6,73.7,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0171,LSE-03,RES-0171,Storage,186.9,192.7,0.0,2032-12-30,2032-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0172,LSE-04,RES-0172,Geothermal,291.6,225.0,225.0,2033-12-30,2033-11-15,Verified,False,False,False,True,225.0,Contract gap
+F-0173,LSE-05,RES-0173,Solar,341.1,368.9,0.0,2030-12-31,2030-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0174,LSE-06,RES-0174,Wind,155.9,125.2,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0175,LSE-07,RES-0175,Storage,86.2,73.9,73.9,2032-12-30,2032-11-15,Verified,False,False,False,True,73.9,Contract gap
+F-0176,LSE-08,RES-0176,Geothermal,212.7,211.1,0.0,2033-12-30,2034-04-29,Pending,False,True,False,True,0.0,Schedule risk
+F-0177,LSE-09,RES-0177,Solar,174.0,131.9,0.0,2030-12-31,2030-11-16,Missing,False,False,True,True,0.0,Evidence gap
+F-0178,LSE-10,RES-0178,Wind,245.6,225.3,225.3,2031-12-31,2031-11-16,Verified,False,False,False,True,225.3,Contract gap
+F-0179,LSE-11,RES-0179,Storage,342.9,318.9,0.0,2032-12-30,2032-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0180,LSE-12,RES-0180,Geothermal,297.1,318.9,0.0,2033-12-30,2033-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0181,LSE-01,RES-0181,Solar,83.4,83.3,83.3,2030-12-31,2030-11-16,Verified,False,False,False,True,83.3,Contract gap
+F-0182,LSE-02,RES-0182,Wind,20.0,18.2,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0183,LSE-03,RES-0183,Storage,346.8,284.6,0.0,2032-12-30,2033-04-29,Pending,False,True,False,True,0.0,Schedule risk
+F-0184,LSE-04,RES-0184,Geothermal,208.4,230.4,230.4,2033-12-30,2033-11-15,Verified,True,False,False,False,0.0,Duplicate review
+F-0185,LSE-05,RES-0184,Solar,319.3,344.7,0.0,2030-12-31,2030-11-16,Pending,True,False,False,False,0.0,Duplicate review
+F-0186,LSE-06,RES-0186,Wind,168.6,180.2,0.0,2031-12-31,2031-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0187,LSE-07,RES-0187,Storage,81.4,64.8,64.8,2032-12-30,2032-11-15,Verified,False,False,False,True,64.8,Contract gap
+F-0188,LSE-08,RES-0188,Geothermal,313.2,332.7,0.0,2033-12-30,2033-11-15,Missing,False,False,True,False,0.0,Evidence gap
+F-0189,LSE-09,RES-0189,Solar,80.5,77.1,0.0,2030-12-31,2030-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0190,LSE-10,RES-0190,Wind,349.0,350.0,0.0,2031-12-31,2032-04-29,Verified,False,True,False,False,0.0,Schedule risk
+F-0191,LSE-11,RES-0191,Storage,327.7,366.6,0.0,2032-12-30,2032-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0192,LSE-12,RES-0192,Geothermal,82.8,88.9,0.0,2033-12-30,2033-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0193,LSE-01,RES-0193,Solar,68.4,68.1,68.1,2030-12-31,2030-11-16,Verified,False,False,False,True,68.1,Contract gap
+F-0194,LSE-02,RES-0194,Wind,204.2,209.2,0.0,2031-12-31,2031-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0195,LSE-03,RES-0195,Storage,217.5,236.8,0.0,2032-12-30,2032-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0196,LSE-04,RES-0196,Geothermal,245.8,203.7,203.7,2033-12-30,2033-11-15,Verified,False,False,False,True,203.7,Contract gap
+F-0197,LSE-05,RES-0197,Solar,294.7,251.6,0.0,2030-12-31,2031-04-30,Pending,False,True,False,True,0.0,Schedule risk
+F-0198,LSE-06,RES-0198,Wind,118.1,116.1,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0199,LSE-07,RES-0199,Storage,344.1,390.5,0.0,2032-12-30,2032-11-15,Missing,False,False,True,False,0.0,Evidence gap
+F-0200,LSE-08,RES-0200,Geothermal,250.8,274.1,0.0,2033-12-30,2033-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0201,LSE-09,RES-0201,Solar,51.5,52.9,0.0,2030-12-31,2030-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0202,LSE-10,RES-0202,Wind,347.3,311.6,311.6,2031-12-31,2031-11-16,Verified,False,False,False,True,311.6,Contract gap
+F-0203,LSE-11,RES-0203,Storage,91.3,93.9,0.0,2032-12-30,2032-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0204,LSE-12,RES-0204,Geothermal,336.5,378.1,0.0,2033-12-30,2034-04-29,Pending,False,True,False,False,0.0,Schedule risk
+F-0205,LSE-01,RES-0205,Solar,194.1,207.8,207.8,2030-12-31,2030-11-16,Verified,False,False,False,False,207.8,Monitor
+F-0206,LSE-02,RES-0206,Wind,290.3,236.3,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0207,LSE-03,RES-0207,Storage,194.6,210.3,0.0,2032-12-30,2032-11-15,Pending,True,False,False,False,0.0,Duplicate review
+F-0208,LSE-04,RES-0207,Geothermal,164.0,137.2,137.2,2033-12-30,2033-11-15,Verified,True,False,False,True,0.0,Duplicate review
+F-0209,LSE-05,RES-0209,Solar,270.2,215.7,0.0,2030-12-31,2030-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0210,LSE-06,RES-0210,Wind,89.2,81.3,0.0,2031-12-31,2031-11-16,Missing,False,False,True,True,0.0,Evidence gap
+F-0211,LSE-07,RES-0211,Storage,233.2,203.0,0.0,2032-12-30,2033-04-29,Verified,False,True,False,True,0.0,Schedule risk
+F-0212,LSE-08,RES-0212,Geothermal,99.9,76.6,0.0,2033-12-30,2033-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0213,LSE-09,RES-0213,Solar,246.1,280.8,0.0,2030-12-31,2030-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0214,LSE-10,RES-0214,Wind,268.7,230.1,230.1,2031-12-31,2031-11-16,Verified,False,False,False,True,230.1,Contract gap
+F-0215,LSE-11,RES-0215,Storage,132.6,152.5,0.0,2032-12-30,2032-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0216,LSE-12,RES-0216,Geothermal,262.6,250.5,0.0,2033-12-30,2033-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0217,LSE-01,RES-0217,Solar,93.3,93.2,93.2,2030-12-31,2030-11-16,Verified,False,False,False,True,93.2,Contract gap
+F-0218,LSE-02,RES-0218,Wind,319.3,306.6,0.0,2031-12-31,2032-04-29,Pending,False,True,False,True,0.0,Schedule risk
+F-0219,LSE-03,RES-0219,Storage,77.1,88.3,0.0,2032-12-30,2032-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0220,LSE-04,RES-0220,Geothermal,264.4,265.7,265.7,2033-12-30,2033-11-15,Verified,False,False,False,False,265.7,Monitor
+F-0221,LSE-05,RES-0221,Solar,318.4,303.3,0.0,2030-12-31,2030-11-16,Missing,False,False,True,True,0.0,Evidence gap
+F-0222,LSE-06,RES-0222,Wind,198.0,160.4,0.0,2031-12-31,2031-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0223,LSE-07,RES-0223,Storage,345.9,391.5,391.5,2032-12-30,2032-11-15,Verified,False,False,False,False,391.5,Monitor
+F-0224,LSE-08,RES-0224,Geothermal,46.0,37.2,0.0,2033-12-30,2033-11-15,Pending,False,False,False,True,0.0,Contract gap
+F-0225,LSE-09,RES-0225,Solar,38.7,29.8,0.0,2030-12-31,2031-04-30,Pending,False,True,False,True,0.0,Schedule risk
+F-0226,LSE-10,RES-0226,Wind,298.3,253.8,253.8,2031-12-31,2031-11-16,Verified,False,False,False,True,253.8,Contract gap
+F-0227,LSE-11,RES-0227,Storage,35.4,39.7,0.0,2032-12-30,2032-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0228,LSE-12,RES-0228,Geothermal,100.0,113.3,0.0,2033-12-30,2033-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0229,LSE-01,RES-0229,Solar,252.2,193.4,193.4,2030-12-31,2030-11-16,Verified,False,False,False,True,193.4,Contract gap
+F-0230,LSE-02,RES-0230,Wind,165.3,131.9,0.0,2031-12-31,2031-11-16,Pending,True,False,False,True,0.0,Duplicate review
+F-0231,LSE-03,RES-0230,Storage,74.3,58.3,0.0,2032-12-30,2032-11-15,Pending,True,False,False,True,0.0,Duplicate review
+F-0232,LSE-04,RES-0232,Geothermal,298.8,265.4,0.0,2033-12-30,2034-04-29,Missing,False,True,True,True,0.0,Evidence gap
+F-0233,LSE-05,RES-0233,Solar,178.0,154.3,0.0,2030-12-31,2030-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0234,LSE-06,RES-0234,Wind,141.1,160.0,0.0,2031-12-31,2031-11-16,Pending,False,False,False,False,0.0,Monitor
+F-0235,LSE-07,RES-0235,Storage,87.5,85.8,85.8,2032-12-30,2032-11-15,Verified,False,False,False,True,85.8,Contract gap
+F-0236,LSE-08,RES-0236,Geothermal,246.4,278.5,0.0,2033-12-30,2033-11-15,Pending,False,False,False,False,0.0,Monitor
+F-0237,LSE-09,RES-0237,Solar,172.1,159.8,0.0,2030-12-31,2030-11-16,Pending,False,False,False,True,0.0,Contract gap
+F-0238,LSE-10,RES-0238,Wind,101.7,107.7,107.7,2031-12-31,2031-11-16,Verified,False,False,False,False,107.7,Monitor
+F-0239,LSE-11,RES-0239,Storage,65.5,49.9,0.0,2032-12-30,2033-04-29,Pending,False,True,False,True,0.0,Schedule risk
+F-0240,LSE-12,RES-0240,Geothermal,43.4,44.9,0.0,2033-12-30,2033-11-15,Pending,False,False,False,False,0.0,Monitor

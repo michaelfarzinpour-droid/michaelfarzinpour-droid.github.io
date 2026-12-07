@@ -1,0 +1,26 @@
+source,url,role
+CPUC IRP,https://www.cpuc.ca.gov/irp,Planning framework
+CPUC procurement,https://www.cpuc.ca.gov/irp_procurement,Procurement decisions and compliance reports
+CPUC RA,https://www.cpuc.ca.gov/ra,Resource adequacy framework
+CPUC RA filing guide,https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-power-procurement/resource-adequacy-homepage/resource-adequacy-compliance-materials,Compliance material
+CPUC RA penalties,https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-power-procurement/resource-adequacy-homepage/resource-adequacy-penalties-and-citations,Enforcement context
+CPUC clean procurement,https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-power-procurement/long-term-procurement-planning/the-reliable-and-clean-power-procurement-program,Procurement framework
+CPUC tracking energy,https://www.cpuc.ca.gov/trackingenergy,Resource development monitoring
+CPUC TPP,https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-power-procurement/long-term-procurement-planning/2024-27-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp,Portfolio mapping
+CPUC IRP cycle,https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-power-procurement/long-term-procurement-planning/2024-27-irp-cycle-events-and-materials,Proceeding resources
+CPUC transmission review,https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/transmission-project-review-process,Planning and project review
+CEC SB100,https://www.energy.ca.gov/sb100,2045 policy context
+CEC clean intervals,https://www.energy.ca.gov/data-reports/clean-energy-serving-california/tracking-progress-toward-100-clean-energy,Monthly/annual table transcribed
+CEC generation history,https://www.energy.ca.gov/data-reports/energy-almanac/california-electricity-data/california-electrical-energy-generation,14-year table transcribed
+CEC 2025 generation,https://www.energy.ca.gov/data-reports/energy-almanac/california-electricity-data/2025-total-system-electric-generation,2025 generation context
+CEC 2024 generation,https://www.energy.ca.gov/data-reports/energy-almanac/california-electricity-data/2024-total-system-electric-generation,2024 context
+CEC demand forecast,https://www.energy.ca.gov/data-reports/reports/integrated-energy-policy-report-iepr/2025-integrated-energy-policy-report-0,Future hourly data acquisition
+CEC storage survey,https://www.energy.ca.gov/data-reports/energy-almanac/california-electricity-data/california-energy-storage-system-survey,Storage context
+CAISO historical load,https://www.caiso.com/library/historical-ems-hourly-load,Acquisition pathway; not imported
+CAISO OASIS,https://oasis-bulk.caiso.com/,Historical pricing acquisition; not imported
+CAISO Today Outlook,https://www.caiso.com/todays-outlook,Demand coverage and source definitions
+CAISO market reports,https://www.caiso.com/market-operations/market-monitoring/market-issues-and-performance-reports,Market surveillance
+CAISO Dec 2025,https://www.caiso.com/content/monthly-market-performance/dec-2025/executive-summary.html,November/December market metrics transcribed
+EIA California,https://www.eia.gov/electricity/state/California/,2024 benchmark transcribed
+EIA USA,https://www.eia.gov/electricity/State/unitedstates/,2024 benchmark transcribed
+EIA 930,https://www.eia.gov/electricity/930-content/about.html,Hour-level acquisition; not imported

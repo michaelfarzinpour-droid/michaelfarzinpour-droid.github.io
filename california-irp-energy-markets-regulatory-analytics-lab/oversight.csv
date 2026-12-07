@@ -1,0 +1,9 @@
+project,technology,contracted_mw,online_verified_mw,due,expected,evidence,owner
+P-01,Solar,800,800,2030-06-30,2030-06-01,Verified,Portfolio team
+P-02,Storage,600,0,2030-06-30,2030-10-01,Pending,Procurement team
+P-03,Wind,700,0,2030-12-31,2031-08-01,Pending,Transmission team
+P-04,Geothermal,300,300,2030-12-31,2030-10-01,Verified,Portfolio team
+P-05,Storage,400,0,2030-12-31,2030-12-01,Missing,Compliance team
+P-06,Solar,500,0,2031-06-30,2031-03-01,Pending,Procurement team
+P-07,Wind,350,0,2031-06-30,2031-09-01,Pending,Transmission team
+P-08,Storage,550,550,2030-12-31,2030-11-01,Verified,Compliance team

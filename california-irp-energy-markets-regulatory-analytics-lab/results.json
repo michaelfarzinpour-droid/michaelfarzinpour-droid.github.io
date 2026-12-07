@@ -1,0 +1,69 @@
+{
+  "scenario_count": 10,
+  "hourly_rows": 87600,
+  "candidate_count": 108,
+  "feasible_count": 24,
+  "best": {
+    "solar": 29000.0,
+    "wind": 17000.0,
+    "battery": 6500.0,
+    "duration": 4.0,
+    "gas": 30000.0,
+    "unserved": 0.0,
+    "emissions": 29086017.22945514,
+    "screen_cost": 11080935313.217182,
+    "annualized_incremental_capital": 3270000000.0,
+    "feasible": true
+  },
+  "mc": {
+    "trials": 1000,
+    "mean_unserved_mwh": 13817.852702956792,
+    "p95_unserved_mwh": 35402.02266976303,
+    "mean_shortage_hours": 9.022,
+    "any_shortage_pct": 96.3
+  },
+  "procurement": {
+    "filings": 240,
+    "lses": 12,
+    "duplicate_review_rows": 20,
+    "delayed": 35,
+    "missing": 22,
+    "contract_gap": 133
+  },
+  "market": {
+    "negative_hours": 3079,
+    "gross_arbitrage_usd": 4463229.134242513,
+    "charge_mwh": 50183.51901745949,
+    "discharge_mwh": 43786.26347457851
+  },
+  "forecast": [
+    {
+      "model": "Prior day",
+      "mae": 1257.121850453945,
+      "rmse": 1397.1687867986457,
+      "interval_halfwidth": 2007.7051790712014,
+      "test_coverage": 0.9417808219178082,
+      "n_test": 1752
+    },
+    {
+      "model": "Calendar regression",
+      "mae": 836.2795604931788,
+      "rmse": 938.1927024989988,
+      "interval_halfwidth": 1465.2434546116401,
+      "test_coverage": 0.9480593607305936,
+      "n_test": 1752
+    },
+    {
+      "model": "Calendar + prior day",
+      "mae": 829.453073468994,
+      "rmse": 932.9362665068674,
+      "interval_halfwidth": 1473.923495958752,
+      "test_coverage": 0.9463470319634704,
+      "n_test": 1752
+    }
+  ],
+  "annual_backtest": {
+    "Linear trend": 6229.035690698074,
+    "Prior year": 6148.5
+  }
+}
