@@ -1,0 +1,73 @@
+month,model,actual,prediction
+2024-01,Seasonal naive,55,69.0
+2024-01,Trailing 3-month mean,55,51.666666666666664
+2024-01,Seasonal trend,55,59.97417343266817
+2024-02,Seasonal naive,58,65.0
+2024-02,Trailing 3-month mean,58,49.666666666666664
+2024-02,Seasonal trend,58,61.42110721519681
+2024-03,Seasonal naive,77,60.0
+2024-03,Trailing 3-month mean,77,57.333333333333336
+2024-03,Seasonal trend,77,62.83911744748012
+2024-04,Seasonal naive,85,61.0
+2024-04,Trailing 3-month mean,85,63.333333333333336
+2024-04,Seasonal trend,85,66.47993386061232
+2024-05,Seasonal naive,62,51.0
+2024-05,Trailing 3-month mean,62,73.33333333333333
+2024-05,Seasonal trend,62,69.74950132452754
+2024-06,Seasonal naive,70,59.0
+2024-06,Trailing 3-month mean,70,74.66666666666667
+2024-06,Seasonal trend,70,67.91688704239942
+2024-07,Seasonal naive,84,61.0
+2024-07,Trailing 3-month mean,84,72.33333333333333
+2024-07,Seasonal trend,84,66.7708718236313
+2024-08,Seasonal naive,68,64.0
+2024-08,Trailing 3-month mean,68,72.0
+2024-08,Seasonal trend,68,67.37366336557102
+2024-09,Seasonal naive,58,47.0
+2024-09,Trailing 3-month mean,58,74.0
+2024-09,Seasonal trend,58,66.11764161765863
+2024-10,Seasonal naive,67,61.0
+2024-10,Trailing 3-month mean,67,70.0
+2024-10,Seasonal trend,67,64.61419029539744
+2024-11,Seasonal naive,68,35.0
+2024-11,Trailing 3-month mean,68,64.33333333333333
+2024-11,Seasonal trend,68,65.61766846657524
+2024-12,Seasonal naive,70,59.0
+2024-12,Trailing 3-month mean,70,64.33333333333333
+2024-12,Seasonal trend,70,67.84197777618958
+2025-01,Seasonal naive,81,55.0
+2025-01,Trailing 3-month mean,81,68.33333333333333
+2025-01,Seasonal trend,81,70.91283812184085
+2025-02,Seasonal naive,76,58.0
+2025-02,Trailing 3-month mean,76,73.0
+2025-02,Seasonal trend,76,75.24409521717709
+2025-03,Seasonal naive,62,77.0
+2025-03,Trailing 3-month mean,62,75.66666666666667
+2025-03,Seasonal trend,62,78.01319577022733
+2025-04,Seasonal naive,82,85.0
+2025-04,Trailing 3-month mean,82,73.0
+2025-04,Seasonal trend,82,77.81246703128156
+2025-05,Seasonal naive,73,62.0
+2025-05,Trailing 3-month mean,73,73.33333333333333
+2025-05,Seasonal trend,73,78.94094442723502
+2025-06,Seasonal naive,83,70.0
+2025-06,Trailing 3-month mean,83,72.33333333333333
+2025-06,Seasonal trend,83,77.85275028233144
+2025-07,Seasonal naive,79,84.0
+2025-07,Trailing 3-month mean,79,79.33333333333333
+2025-07,Seasonal trend,79,77.26769951887248
+2025-08,Seasonal naive,69,68.0
+2025-08,Trailing 3-month mean,69,78.33333333333333
+2025-08,Seasonal trend,69,76.05531541778817
+2025-09,Seasonal naive,77,58.0
+2025-09,Trailing 3-month mean,77,77.0
+2025-09,Seasonal trend,77,74.27740141624172
+2025-10,Seasonal naive,78,67.0
+2025-10,Trailing 3-month mean,78,75.0
+2025-10,Seasonal trend,78,74.3079791022652
+2025-11,Seasonal naive,62,68.0
+2025-11,Trailing 3-month mean,62,74.66666666666667
+2025-11,Seasonal trend,62,75.51552428698213
+2025-12,Seasonal naive,68,70.0
+2025-12,Trailing 3-month mean,68,72.33333333333333
+2025-12,Seasonal trend,68,76.08260060454938

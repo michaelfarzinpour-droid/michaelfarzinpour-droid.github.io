@@ -1,0 +1,121 @@
+reference_theme,phrase_family,text,split,prediction,confidence,review_required
+Price clarity,Price clarity-6,Can you detail the lease payments. Thanks.,test,Lease flexibility,0.4815628322753063,1
+Price clarity,Price clarity-6,Can you detail the lease payments for our team.,test,Lease flexibility,0.411804415294472,1
+Price clarity,Price clarity-6,Can you detail the lease payments before we decide.,test,Lease flexibility,0.43041395324568843,1
+Price clarity,Price clarity-6,Can you detail the lease payments please.,test,Lease flexibility,0.4631869190954767,1
+Price clarity,Price clarity-6,Can you detail the lease payments. Thanks.,test,Lease flexibility,0.4815628322753063,1
+Price clarity,Price clarity-6,Can you detail the lease payments for our team.,test,Lease flexibility,0.411804415294472,1
+Price clarity,Price clarity-6,Can you detail the lease payments before we decide.,test,Lease flexibility,0.43041395324568843,1
+Price clarity,Price clarity-6,Can you detail the lease payments please.,test,Lease flexibility,0.4631869190954767,1
+Price clarity,Price clarity-6,Can you detail the lease payments. Thanks.,test,Lease flexibility,0.4815628322753063,1
+Price clarity,Price clarity-6,Can you detail the lease payments for our team.,test,Lease flexibility,0.411804415294472,1
+Price clarity,Price clarity-6,Can you detail the lease payments before we decide. Also which premises are available.,test,Availability,0.31526019483032736,1
+Price clarity,Price clarity-6,Can you detail the lease payments please. Also which premises are available.,test,Availability,0.32801495643933015,1
+Price clarity,Price clarity-7,Confused about the quoted rate. Thanks.,test,Price clarity,0.27861272977479107,1
+Price clarity,Price clarity-7,Confused about the quoted rate for our team.,test,Price clarity,0.23279757469742807,1
+Price clarity,Price clarity-7,Confused about the quoted rate before we decide.,test,Price clarity,0.23089624667976166,1
+Price clarity,Price clarity-7,Confused about the quoted rate please.,test,Price clarity,0.3342752249613274,1
+Price clarity,Price clarity-7,Confused about the quoted rate. Thanks.,test,Price clarity,0.27861272977479107,1
+Price clarity,Price clarity-7,Confused about the quoted rate for our team.,test,Price clarity,0.23279757469742807,1
+Price clarity,Price clarity-7,Confused about the quoted rate before we decide.,test,Price clarity,0.23089624667976166,1
+Price clarity,Price clarity-7,Confused about the quoted rate please.,test,Price clarity,0.3342752249613274,1
+Price clarity,Price clarity-7,Confused about the quoted rate. Thanks.,test,Price clarity,0.27861272977479107,1
+Price clarity,Price clarity-7,Confused about the quoted rate for our team.,test,Price clarity,0.23279757469742807,1
+Price clarity,Price clarity-7,Confused about the quoted rate before we decide. Also looking for open inventory.,test,Availability,0.29531247006264905,1
+Price clarity,Price clarity-7,Confused about the quoted rate please. Also looking for open inventory.,test,Availability,0.3099647576273731,1
+Availability,Availability-6,Which premises are available. Thanks.,test,Availability,0.49945776016002275,1
+Availability,Availability-6,Which premises are available for our team.,test,Availability,0.41669381678733797,1
+Availability,Availability-6,Which premises are available before we decide.,test,Availability,0.41683883348076955,1
+Availability,Availability-6,Which premises are available please.,test,Availability,0.47463310217486265,1
+Availability,Availability-6,Which premises are available. Thanks.,test,Availability,0.49945776016002275,1
+Availability,Availability-6,Which premises are available for our team.,test,Availability,0.41669381678733797,1
+Availability,Availability-6,Which premises are available before we decide.,test,Availability,0.41683883348076955,1
+Availability,Availability-6,Which premises are available please.,test,Availability,0.47463310217486265,1
+Availability,Availability-6,Which premises are available. Thanks.,test,Availability,0.49945776016002275,1
+Availability,Availability-6,Which premises are available for our team.,test,Availability,0.41669381678733797,1
+Availability,Availability-6,Which premises are available before we decide. Also distance from suppliers matters.,test,Availability,0.3480106412538294,1
+Availability,Availability-6,Which premises are available please. Also distance from suppliers matters.,test,Availability,0.36868277406439504,1
+Availability,Availability-7,Looking for open inventory. Thanks.,test,Availability,0.3180486482249043,1
+Availability,Availability-7,Looking for open inventory for our team.,test,Availability,0.26231255993685204,1
+Availability,Availability-7,Looking for open inventory before we decide.,test,Availability,0.27016860735836984,1
+Availability,Availability-7,Looking for open inventory please.,test,Availability,0.28972580665911624,1
+Availability,Availability-7,Looking for open inventory. Thanks.,test,Availability,0.3180486482249043,1
+Availability,Availability-7,Looking for open inventory for our team.,test,Availability,0.26231255993685204,1
+Availability,Availability-7,Looking for open inventory before we decide.,test,Availability,0.27016860735836984,1
+Availability,Availability-7,Looking for open inventory please.,test,Availability,0.28972580665911624,1
+Availability,Availability-7,Looking for open inventory. Thanks.,test,Availability,0.3180486482249043,1
+Availability,Availability-7,Looking for open inventory for our team.,test,Availability,0.26231255993685204,1
+Availability,Availability-7,Looking for open inventory before we decide. Also need convenient road access.,test,Location,0.24385412964964392,1
+Availability,Availability-7,Looking for open inventory please. Also need convenient road access.,test,Location,0.24219401023526366,1
+Location,Location-6,Distance from suppliers matters. Thanks.,test,Location,0.3867047488559913,1
+Location,Location-6,Distance from suppliers matters for our team.,test,Location,0.35585150090433926,1
+Location,Location-6,Distance from suppliers matters before we decide.,test,Location,0.3618253658372571,1
+Location,Location-6,Distance from suppliers matters please.,test,Location,0.3847643869655835,1
+Location,Location-6,Distance from suppliers matters. Thanks.,test,Location,0.3867047488559913,1
+Location,Location-6,Distance from suppliers matters for our team.,test,Location,0.35585150090433926,1
+Location,Location-6,Distance from suppliers matters before we decide.,test,Location,0.3618253658372571,1
+Location,Location-6,Distance from suppliers matters please.,test,Location,0.3847643869655835,1
+Location,Location-6,Distance from suppliers matters. Thanks.,test,Location,0.3867047488559913,1
+Location,Location-6,Distance from suppliers matters for our team.,test,Location,0.35585150090433926,1
+Location,Location-6,Distance from suppliers matters before we decide. Also slow email response.,test,Location,0.3487065837527885,1
+Location,Location-6,Distance from suppliers matters please. Also slow email response.,test,Location,0.36358001499189097,1
+Location,Location-7,Need convenient road access. Thanks.,test,Location,0.38269986221789115,1
+Location,Location-7,Need convenient road access for our team.,test,Location,0.3321063878129519,1
+Location,Location-7,Need convenient road access before we decide.,test,Location,0.3316326346320599,1
+Location,Location-7,Need convenient road access please.,test,Location,0.3688447076134477,1
+Location,Location-7,Need convenient road access. Thanks.,test,Location,0.38269986221789115,1
+Location,Location-7,Need convenient road access for our team.,test,Location,0.3321063878129519,1
+Location,Location-7,Need convenient road access before we decide.,test,Location,0.3316326346320599,1
+Location,Location-7,Need convenient road access please.,test,Location,0.3688447076134477,1
+Location,Location-7,Need convenient road access. Thanks.,test,Location,0.38269986221789115,1
+Location,Location-7,Need convenient road access for our team.,test,Location,0.3321063878129519,1
+Location,Location-7,Need convenient road access before we decide. Also please return my message.,test,Location,0.29535021526496225,1
+Location,Location-7,Need convenient road access please. Also please return my message.,test,Location,0.29457365186397677,1
+Response time,Response time-6,Slow email response. Thanks.,test,Response time,0.2325685618275785,1
+Response time,Response time-6,Slow email response for our team.,test,Response time,0.256786539935134,1
+Response time,Response time-6,Slow email response before we decide.,test,Response time,0.2378111253091536,1
+Response time,Response time-6,Slow email response please.,test,Response time,0.3102668617522884,1
+Response time,Response time-6,Slow email response. Thanks.,test,Response time,0.2325685618275785,1
+Response time,Response time-6,Slow email response for our team.,test,Response time,0.256786539935134,1
+Response time,Response time-6,Slow email response before we decide.,test,Response time,0.2378111253091536,1
+Response time,Response time-6,Slow email response please.,test,Response time,0.3102668617522884,1
+Response time,Response time-6,Slow email response. Thanks.,test,Response time,0.2325685618275785,1
+Response time,Response time-6,Slow email response for our team.,test,Response time,0.256786539935134,1
+Response time,Response time-6,Slow email response before we decide. Also want a flexible break clause.,test,Lease flexibility,0.28660106776779914,1
+Response time,Response time-6,Slow email response please. Also want a flexible break clause.,test,Lease flexibility,0.2832609300320874,1
+Response time,Response time-7,Please return my message. Thanks.,test,Response time,0.4316656990699372,1
+Response time,Response time-7,Please return my message for our team.,test,Response time,0.4038742777315518,1
+Response time,Response time-7,Please return my message before we decide.,test,Response time,0.3861186928942151,1
+Response time,Response time-7,Please return my message please.,test,Response time,0.4332458434782051,1
+Response time,Response time-7,Please return my message. Thanks.,test,Response time,0.4316656990699372,1
+Response time,Response time-7,Please return my message for our team.,test,Response time,0.4038742777315518,1
+Response time,Response time-7,Please return my message before we decide.,test,Response time,0.3861186928942151,1
+Response time,Response time-7,Please return my message please.,test,Response time,0.4332458434782051,1
+Response time,Response time-7,Please return my message. Thanks.,test,Response time,0.4316656990699372,1
+Response time,Response time-7,Please return my message for our team.,test,Response time,0.4038742777315518,1
+Response time,Response time-7,Please return my message before we decide. Also need adaptable contract terms.,test,Response time,0.31375318366587945,1
+Response time,Response time-7,Please return my message please. Also need adaptable contract terms.,test,Response time,0.32945277082320956,1
+Lease flexibility,Lease flexibility-6,Want a flexible break clause. Thanks.,test,Lease flexibility,0.4151699888112187,1
+Lease flexibility,Lease flexibility-6,Want a flexible break clause for our team.,test,Lease flexibility,0.35277951948630465,1
+Lease flexibility,Lease flexibility-6,Want a flexible break clause before we decide.,test,Lease flexibility,0.3715794994334895,1
+Lease flexibility,Lease flexibility-6,Want a flexible break clause please.,test,Lease flexibility,0.39685323402840456,1
+Lease flexibility,Lease flexibility-6,Want a flexible break clause. Thanks.,test,Lease flexibility,0.4151699888112187,1
+Lease flexibility,Lease flexibility-6,Want a flexible break clause for our team.,test,Lease flexibility,0.35277951948630465,1
+Lease flexibility,Lease flexibility-6,Want a flexible break clause before we decide.,test,Lease flexibility,0.3715794994334895,1
+Lease flexibility,Lease flexibility-6,Want a flexible break clause please.,test,Lease flexibility,0.39685323402840456,1
+Lease flexibility,Lease flexibility-6,Want a flexible break clause. Thanks.,test,Lease flexibility,0.4151699888112187,1
+Lease flexibility,Lease flexibility-6,Want a flexible break clause for our team.,test,Lease flexibility,0.35277951948630465,1
+Lease flexibility,Lease flexibility-6,Want a flexible break clause before we decide. Also can you detail the lease payments.,test,Lease flexibility,0.43044481830080206,1
+Lease flexibility,Lease flexibility-6,Want a flexible break clause please. Also can you detail the lease payments.,test,Lease flexibility,0.43871552670194675,1
+Lease flexibility,Lease flexibility-7,Need adaptable contract terms. Thanks.,test,Lease flexibility,0.3938716777076858,1
+Lease flexibility,Lease flexibility-7,Need adaptable contract terms for our team.,test,Lease flexibility,0.3268528567448072,1
+Lease flexibility,Lease flexibility-7,Need adaptable contract terms before we decide.,test,Lease flexibility,0.34676301196830134,1
+Lease flexibility,Lease flexibility-7,Need adaptable contract terms please.,test,Lease flexibility,0.37067108209207017,1
+Lease flexibility,Lease flexibility-7,Need adaptable contract terms. Thanks.,test,Lease flexibility,0.3938716777076858,1
+Lease flexibility,Lease flexibility-7,Need adaptable contract terms for our team.,test,Lease flexibility,0.3268528567448072,1
+Lease flexibility,Lease flexibility-7,Need adaptable contract terms before we decide.,test,Lease flexibility,0.34676301196830134,1
+Lease flexibility,Lease flexibility-7,Need adaptable contract terms please.,test,Lease flexibility,0.37067108209207017,1
+Lease flexibility,Lease flexibility-7,Need adaptable contract terms. Thanks.,test,Lease flexibility,0.3938716777076858,1
+Lease flexibility,Lease flexibility-7,Need adaptable contract terms for our team.,test,Lease flexibility,0.3268528567448072,1
+Lease flexibility,Lease flexibility-7,Need adaptable contract terms before we decide. Also confused about the quoted rate.,test,Lease flexibility,0.2727215768125979,1
+Lease flexibility,Lease flexibility-7,Need adaptable contract terms please. Also confused about the quoted rate.,test,Lease flexibility,0.26764217179784144,1

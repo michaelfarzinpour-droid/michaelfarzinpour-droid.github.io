@@ -1,0 +1,25 @@
+market,business_segment,profiles,eligible,eligible_rate
+Chicago,Enterprise occupier,514,68,0.13229571984435798
+Chicago,Investor,528,84,0.1590909090909091
+Chicago,Mid-market occupier,480,93,0.19375
+Chicago,Small business,532,83,0.15601503759398497
+Dallas,Enterprise occupier,527,67,0.127134724857685
+Dallas,Investor,486,69,0.1419753086419753
+Dallas,Mid-market occupier,500,81,0.162
+Dallas,Small business,461,64,0.13882863340563992
+Denver,Enterprise occupier,499,68,0.13627254509018036
+Denver,Investor,511,73,0.14285714285714285
+Denver,Mid-market occupier,492,78,0.15853658536585366
+Denver,Small business,523,97,0.18546845124282982
+Los Angeles,Enterprise occupier,521,84,0.16122840690978887
+Los Angeles,Investor,489,78,0.15950920245398773
+Los Angeles,Mid-market occupier,509,85,0.16699410609037327
+Los Angeles,Small business,475,61,0.12842105263157894
+Phoenix,Enterprise occupier,487,63,0.1293634496919918
+Phoenix,Investor,453,60,0.13245033112582782
+Phoenix,Mid-market occupier,474,77,0.16244725738396623
+Phoenix,Small business,510,68,0.13333333333333333
+Salt Lake City,Enterprise occupier,512,97,0.189453125
+Salt Lake City,Investor,510,67,0.13137254901960785
+Salt Lake City,Mid-market occupier,495,82,0.16565656565656567
+Salt Lake City,Small business,512,87,0.169921875
