@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.24,
+          34.05
+        ]
+      },
+      "properties": {
+        "county": "Los Angeles",
+        "fips": "06037",
+        "subscription_pct": 93.0,
+        "location_type": "approximate county seat reference point"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85,
+          33.72
+        ]
+      },
+      "properties": {
+        "county": "Orange",
+        "fips": "06059",
+        "subscription_pct": 95.0,
+        "location_type": "approximate county seat reference point"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.4,
+          33.98
+        ]
+      },
+      "properties": {
+        "county": "Riverside",
+        "fips": "06065",
+        "subscription_pct": 93.6,
+        "location_type": "approximate county seat reference point"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.29,
+          34.11
+        ]
+      },
+      "properties": {
+        "county": "San Bernardino",
+        "fips": "06071",
+        "subscription_pct": 93.3,
+        "location_type": "approximate county seat reference point"
+      }
+    }
+  ]
+}
