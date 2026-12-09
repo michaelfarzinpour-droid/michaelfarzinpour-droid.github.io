@@ -1,0 +1,13 @@
+id,task,start_week,end_week,owner,planned_usd,gate
+01,Intake and decision brief,1,1,Research manager,5000,Approved KPI and scope
+02,Creative inventory / rights,1,2,Creative lead,8000,96 storyboard versions logged
+03,Questionnaire and translations,1,2,Research manager,6000,Logic and mobile QA
+04,Pilot / accessibility,2,2,Research ops,4000,Pilot sign-off
+05,Creative survey fieldwork,3,4,Vendor,32000,Quota / duplicate checks
+06,Holdout campaign fixture,3,5,Measurement lead,22000,Assignment balance / proxy log
+07,Qualitative coding,4,5,Analyst,7000,Codebook and disagreement audit
+08,Analysis and sensitivity,5,6,Analytics lead,10000,Reconciled totals / review
+09,Title revision briefs,6,7,Creative lead,8000,16 briefs reviewed
+10,Client workshops,7,7,Research manager,6000,Feedback and decision register
+11,Executive readout,7,8,Research manager,7000,Second-reader sign-off
+12,Confirmatory test planning,8,8,Research ops,5000,Scope / approvals
