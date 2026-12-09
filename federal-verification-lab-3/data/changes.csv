@@ -1,0 +1,5 @@
+change_id,request,impact,owner,disposition
+C01,Restore draft recovery,R17; T33/T34; schedule remediation,QA lead,Corrected in model; interface test pending
+C02,Add independent keyboard testing,R18; day 51–60 gate,Accessibility lead,Proposed
+C03,Reconcile missing input flags,Metric definition and quarantine log,Analyst,Implemented in synthetic pipeline
+C04,Separate outreach by audience,Two webinar packages; source review,Outreach lead,Drafted

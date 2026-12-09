@@ -1,0 +1,8 @@
+activity,program_lead,analyst,process_owner,qa_lead,accessibility_lead,outreach_lead
+Define scope,A,C,R,C,C,I
+Establish metrics,A,R,C,C,I,I
+Requirements,A,C,R,C,C,I
+Test and remediate,A,C,C,R,C,I
+Accessibility review,A,I,C,C,R,I
+Stakeholder training,A,C,C,I,C,R
+Pilot evaluation,A,R,C,C,C,I

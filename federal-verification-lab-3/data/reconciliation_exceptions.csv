@@ -1,0 +1,31 @@
+row,case_id,reason,disposition
+1,SYN-00001,missing flag,quarantine; investigate
+2,SYN-00002,missing flag,quarantine; investigate
+3,SYN-00003,missing flag,quarantine; investigate
+4,SYN-00004,missing flag,quarantine; investigate
+5,SYN-00005,missing flag,quarantine; investigate
+6,SYN-00006,missing flag,quarantine; investigate
+7,SYN-00007,missing flag,quarantine; investigate
+8,SYN-00008,missing flag,quarantine; investigate
+9,SYN-00009,missing flag,quarantine; investigate
+10,SYN-00010,missing flag,quarantine; investigate
+7201,SYN-00101,duplicate,quarantine; investigate
+7202,SYN-00102,duplicate,quarantine; investigate
+7203,SYN-00103,duplicate,quarantine; investigate
+7204,SYN-00104,duplicate,quarantine; investigate
+7205,SYN-00105,duplicate,quarantine; investigate
+7206,SYN-00106,duplicate,quarantine; investigate
+7207,SYN-00107,duplicate,quarantine; investigate
+7208,SYN-00108,duplicate,quarantine; investigate
+7209,SYN-00109,duplicate,quarantine; investigate
+7210,SYN-00110,duplicate,quarantine; investigate
+7211,SYN-00111,duplicate,quarantine; investigate
+7212,SYN-00112,duplicate,quarantine; investigate
+7213,UNKNOWN-0,unknown ID,quarantine; investigate
+7214,UNKNOWN-1,unknown ID,quarantine; investigate
+7215,UNKNOWN-2,unknown ID,quarantine; investigate
+7216,UNKNOWN-3,unknown ID,quarantine; investigate
+7217,UNKNOWN-4,unknown ID,quarantine; investigate
+7218,UNKNOWN-5,unknown ID,quarantine; investigate
+7219,UNKNOWN-6,unknown ID,quarantine; investigate
+7220,UNKNOWN-7,unknown ID,quarantine; investigate

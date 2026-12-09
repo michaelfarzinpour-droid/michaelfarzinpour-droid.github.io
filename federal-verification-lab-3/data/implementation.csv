@@ -1,0 +1,10 @@
+start_day,end_day,milestone,owner,dependency,exit_evidence,status
+1,10,Charter & scope,Program lead,None,Approved charter; program-source review,Proposed
+11,20,Baseline & data controls,Analyst,Charter & scope,Metric dictionary; reconciled baseline,Proposed
+21,30,Requirements & design,Process owner,Baseline & data controls,30 requirements signed off,Proposed
+31,40,Candidate acceptance testing,QA lead,Requirements & design,60 fixtures; defect log,Proposed
+41,50,Remediation & regression,QA lead,Candidate acceptance testing,Eight defects corrected in model; 60 retests,Proposed
+51,60,Independent interface testing,Accessibility lead,Remediation & regression,"Keyboard, assistive technology, independent user review",Proposed
+61,70,Stakeholder training,Outreach lead,Independent interface testing,Approved webinar materials and feedback,Proposed
+71,80,Controlled fictional pilot,Program lead,Stakeholder training,Authorization and pilot readiness decision,Proposed
+81,90,Evaluation & management decision,Analyst,Controlled fictional pilot,Evaluation brief; closeout or hold,Proposed

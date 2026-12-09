@@ -1,0 +1,9 @@
+defect_id,requirement_id,description,severity,failed_tests,remediation,retest,status
+D01,R03,Reject duplicate IDs,Medium,T05,Restore required control in corrected Python build,PASS,Corrected in mock model
+D02,R11,Require documented review before closure,High,T21,Restore required control in corrected Python build,PASS,Corrected in mock model
+D03,R15,Reject stale record version,High,T29,Restore required control in corrected Python build,PASS,Corrected in mock model
+D04,R17,Restore draft after mock timeout,High,T33,Restore required control in corrected Python build,PASS,Corrected in mock model
+D05,R18,Expose all intended focus targets in model,High,T35,Restore required control in corrected Python build,PASS,Corrected in mock model
+D06,R21,Compute aggregate counts consistently,Medium,T41,Restore required control in corrected Python build,PASS,Corrected in mock model
+D07,R24,Restrict export role,High,T47,Restore required control in corrected Python build,PASS,Corrected in mock model
+D08,R29,Retain audit history on reset,High,T57,Restore required control in corrected Python build,PASS,Corrected in mock model

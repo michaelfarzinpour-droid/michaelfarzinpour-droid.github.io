@@ -1,0 +1,10 @@
+action_id,action,owner,due_day,status,evidence
+A01,Confirm program scope,Program lead,10,Proposed,Charter
+A02,Approve definitions,Analyst,20,Proposed,Metric dictionary
+A03,Review 30 requirements,Process owner,30,Proposed,Traceability matrix
+A04,Run candidate fixtures,QA lead,40,Complete in model,UAT log
+A05,Run corrected fixtures,QA lead,50,Complete in model,Regression log
+A06,Perform independent browser review,Accessibility lead,60,Open,Test evidence pending
+A07,Review public webinar sources,Outreach lead,70,Open,Source currency check
+A08,Approve pilot readiness,Program lead,80,Open,Gate decision
+A09,Prepare management readout,Analyst,90,Drafted,Briefing deck

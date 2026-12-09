@@ -1,0 +1,9 @@
+risk_id,risk,likelihood,impact,owner,mitigation,status
+K01,Model differs from live workflow,High,High,Program lead,Keep simulation offline; obtain authorized process review for real work,Open
+K02,Mock tests do not validate interface,High,High,QA lead,Independent end-to-end browser test,Open
+K03,Accessibility not certified,High,High,Accessibility lead,Keyboard and assistive technology testing,Open
+K04,Misinterpretation of synthetic pilot,Medium,High,Analyst,Label every chart synthetic; report generator assumptions,Open
+K05,Source currency,Medium,High,Outreach lead,Recheck official guidance before use,Open
+K06,Inconsistent denominators,Medium,Medium,Analyst,Metric dictionary and reconciliation,Open
+K07,Scope creep,Medium,Medium,Process owner,Use change control and revised schedule,Open
+K08,Training readiness delay,Medium,Medium,Outreach lead,Require signoff before pilot,Open
