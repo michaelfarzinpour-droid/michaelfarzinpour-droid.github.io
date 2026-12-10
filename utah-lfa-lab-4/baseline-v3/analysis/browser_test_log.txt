@@ -1,0 +1,1 @@
+PASS: group filtering, baseline KPI, fiscal default and input, 16 scenarios, evidence and 12 QA entries; no JS errors

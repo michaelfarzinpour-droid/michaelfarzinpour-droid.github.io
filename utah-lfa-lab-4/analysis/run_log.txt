@@ -1,0 +1,66 @@
+{
+  "checks": {
+    "baseline rows preserved": true,
+    "Pareto reconciles": true,
+    "control denominators": true,
+    "DiD reconciles": true,
+    "fiscal fund split": true,
+    "base year 1 reconciles": true,
+    "cash <= capacity": true
+  },
+  "pretrend": 0.020622377622377435,
+  "sensitivity": [
+    [
+      "Full 12 vs 12",
+      -5.478300000000003
+    ],
+    [
+      "Placebo week 7 (pre only)",
+      0.3451999999999966
+    ],
+    [
+      "Exclude weeks 12\u201314",
+      -5.4335236363636366
+    ],
+    [
+      "Routine cases",
+      -5.492420409627144
+    ],
+    [
+      "Complex cases",
+      -5.468413118934926
+    ],
+    [
+      "Digital",
+      -5.619191805949702
+    ],
+    [
+      "Assisted",
+      -5.600479533471434
+    ],
+    [
+      "Mail",
+      -5.219934275330909
+    ]
+  ],
+  "thresholds": {
+    "ongoing": 0.46822496374065886,
+    "five_year": 0.6659199484311593,
+    "first_year": 1.456699887193161
+  },
+  "five_year_net": [
+    [
+      "Low",
+      320000.0
+    ],
+    [
+      "Base",
+      199865.44
+    ],
+    [
+      "High",
+      -40403.67999999995
+    ]
+  ],
+  "post_signals": 11
+}

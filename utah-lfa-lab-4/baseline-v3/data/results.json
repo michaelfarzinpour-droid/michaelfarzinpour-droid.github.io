@@ -306,7 +306,7 @@
       "n": 200,
       "median": 17.23,
       "mean": 17.453,
-      "p90": 25,
+      "p90": 25.0,
       "queue": 13.247,
       "review": 4.098,
       "touch": 51.733,
@@ -1034,9 +1034,9 @@
       "realization": 0,
       "hours": 1716.21,
       "capacity_value": 72080.74,
-      "annual_cash": 0,
-      "year1_net_cost": 140000,
-      "ongoing_net_cost": 45000
+      "annual_cash": 0.0,
+      "year1_net_cost": 140000.0,
+      "ongoing_net_cost": 45000.0
     },
     {
       "name": "Base",

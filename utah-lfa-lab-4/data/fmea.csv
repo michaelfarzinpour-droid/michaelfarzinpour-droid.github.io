@@ -1,0 +1,6 @@
+Failure mode,Severity,Occurrence,Detection,RPN,Control,Owner
+Unverified savings,7,5,7,245,Payroll/budget reconciliation,Finance lead
+Incomplete packet,7,8,4,224,Checklist and assisted intake,Intake lead
+Channel access barrier,9,4,6,216,Usability test and alternate channel,Access lead
+Wrong eligibility decision,10,3,7,210,Independent review sample,Quality lead
+Queue aging,8,7,3,168,Daily age alert; preserve priority rules,Operations lead

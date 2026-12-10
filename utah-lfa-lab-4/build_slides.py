@@ -1,0 +1,40 @@
+import pathlib,json
+from pptx import Presentation
+P=pathlib.Path(__file__).resolve().parent
+# Reuse the original visual design, but retain the original deck separately.
+src=(P/'baseline-v3/build_briefing.py').read_text(); prefix=src.split('s=p.slides.add_slide(p.slide_layouts[6]);s.background.fill.solid();s.background.fill.fore_color.rgb=GREEN;')[0].replace('P=pathlib.Path(__file__).parent;','P=pathlib.Path(__file__).parent / "baseline-v3";');exec(prefix)
+root=pathlib.Path(__file__).resolve().parent;p=Presentation(root/'baseline-v3/deliverables/legislative_briefing.pptx')
+for sh in p.slides[0].shapes:
+ if sh.has_text_frame:
+  for par in sh.text_frame.paragraphs:
+   for run in par.runs:run.text=run.text.replace('VERSION 3.0','VERSION 4.0')
+A=json.loads((root/'data/advanced_results.json').read_text())
+slides=[
+('11 | Real Utah evidence: permit timeliness','Historical published evidence — not the fictional case.','63% → 52%','FY24 to FY25 on-time permit issuance; 70% target. Gap widened from 7 to 18 points.','Evidence discipline','UPDES evaluation, Appendix C Table 4, printed p17. FY26 renewal label conflicts with baseline note; verify.'),
+('12 | Historical fiscal note: HB 532 S02','2024 second-substitute note, not the enrolled bill or realized savings.','Fund-level estimate','$16,300 General Fund + $700 federal = $17,000 estimated ongoing expenditure reduction from FY25.','Scope and limits','Separate revenue, spending, local and regulatory effects. A fiscal note is not an appropriation or benefit analysis.'),
+('13 | Performance and the budget','Historical FY27 governor recommendations, printed p163.','Annual measures','Line-item performance measures track agency goals over time.','Funding items','Applicable GF/Income Tax Fund items ≥$500,000 were described as subject to funding-item measures. Confirm current requirements.'),
+('14 | Quantify the value stream','Synthetic baseline and post period; not observed agency process.',f"{A['vsm'][0][6]:.1%} queue share",f"Pilot baseline mean queue {A['vsm'][0][2]:.2f} days out of {A['vsm'][0][5]:.2f} mean cycle days.",'Validate the constraint','Touch-day conversion is a proxy, not measured value-added time. Observe the workflow and check downstream queues.'),
+('15 | Pareto and root-cause investigation','Observed synthetic flags are not established causes.',f"{A['pareto'][0][0]}",f"{A['pareto'][0][1]} of {sum(r[1] for r in A['pareto'])} reworked pilot baseline cases; {A['pareto'][0][2]:.1%} of reworks.",'Fishbone hypotheses','Investigate methods, people, technology, materials, measurement and environment. Validate by observation and sampling.'),
+('16 | Statistical process control','Fixed pilot baseline limits; n=200 per week.',f"{sum(r[-1]=='Below' for r in A['control'][12:])}/12 below LCL",f"Baseline center {A['control'][0][4]:.1%}; LCL {A['control'][0][5]:.1%}; UCL {A['control'][0][6]:.1%}.",'Interpretation','Binomial independence assumed. Investigate signals; do not infer cause or recalculate limits prematurely.'),
+('17 | Check descriptive robustness','Four nonrandom sites; no formal inference.','Placebo and pretrend',f"Pre-period gap slope {A['pretrend_slope']:.3f} days/week; placebo week 7 = {A['sensitivity'][1][1]:+.2f} days.",'Alternative windows',f"Full DiD {A['sensitivity'][0][1]:+.2f} days; exclude weeks 12–14: {A['sensitivity'][2][1]:+.2f} days. Not proof of parallel trends."),
+('18 | Five-year fiscal exposure','Constant dollars, assumed full-year adoption; no discounting.','Base case','$199,865 cumulative net cost; first-year cost $115,973. Fund split assumed 80% GF / 20% restricted.','Scenario range','Low: $320,000 net cost. High: $40,404 net savings. Local and revenue impacts not estimated.'),
+('19 | Cash realization threshold','At base adoption, volume and wage; hypothetical.','46.8% ongoing break-even','66.6% five-year break-even; 145.7% first-year threshold is infeasible.','Budget validation','Verify specific payroll, contract or vacancy mechanism. Capacity may support service without reducing expenditures.'),
+('20 | RBA Turn-the-Curve','Near-term service proxy; not population outcomes.','44.4% → 71.8%','Timely accurate resolution; target 70%. Flat baseline is an illustrative no-change planning reference.','Actions and owners','Intake lead tests checklist, QA samples decisions, analyst publishes balanced metrics, finance validates costs.'),
+('21 | Risk and failure-mode governance','FMEA severity/occurrence/detection ratings are fictional judgments.','Risk register','Track data drift, access barriers, queue displacement, unsupported cash and accuracy failures.','Control gates','Pause for accuracy <97%; address high-severity risks regardless of RPN. Document mitigation and owner.'),
+('22 | Implementation governance','90-day charter and Gantt with seven workstreams.','RACI and dependencies','Scope and authority → baseline → workflow map → training → limited pilot → fiscal review → decision.','Escalation and change control','Sponsor approves gates; data steward logs definition revisions; finance verifies savings; issue register tracks open blockers.'),
+('23 | Agency training toolkit','45-minute proposed workshop; not delivered training.','Hands-on activities','Calculate rework, interpret p-chart, classify RBA measures, reconcile fiscal inputs and practice committee response.','Evaluation','8-point exit rubric; anonymous pre/post scenario feedback. Provide accessible chart alternatives and editable worksheet.'),
+('24 | Committee decision and limitations','Independent AI-assisted work sample; evidence register and source links in repository.','Recommendation','Validate a limited pilot with authorized data and preserve access and accuracy. Continue, revise or stop based on gates.','Next steps','Confirm statutory authority, true operating data, spending mechanism and local effects. No official fiscal estimate or Utah employment.')]
+for t,sub,h1,b1,h2,b2 in slides:
+ s=slide(t,sub);block(s,.55,1.7,6.0,4.9,h1,b1);block(s,6.8,1.7,5.98,4.9,h2,b2)
+assert len(p.slides)==25;p.save(root/'deliverables/legislative_briefing_v4.pptx')
+p=Presentation();p.slide_width=Inches(13.333);p.slide_height=Inches(7.5)
+for t,sub,h1,b1,h2,b2 in [
+('Agency improvement workshop | 45 min','Independent training simulation','Objectives','Define measures, interpret variation, separate capacity from cash, select a safe decision gate.','Agenda','5 min context; 8 map; 8 SPC; 8 RBA; 9 fiscal; 5 role-play; 2 exit.'),
+('Map the process | 8 min','Pairs exercise','Workflow','Intake → completeness → queue → review → decision. Identify one delay and one observation.','Guardrail','Preserve eligibility and assisted/mail channels; check decision accuracy.'),
+('Calculate a measure | 8 min','Rework and statistical control','Exercise','40 reworked cases among 200 applications. What is the rate? What is the denominator?','Answer','20%; all applications modeled through decision. Outside-limit points warrant verification, not causal claims.'),
+('RBA measures | 8 min','Classify three measures','How much / how well','Volume = output; decision accuracy = quality.','Better-off proxy','Timely accurate resolution. Define numerator, denominator, data owner and reporting cadence.'),
+('Fiscal workbench | 9 min','Calculate the fictional base case','Inputs','20,800 cases × 80% × 8.251 min /60 × $42/hr; 25% cash realization.','Answer','About 2,288 hours, $96,108 capacity, $24,027 cash. $115,973 first-year net cost.'),
+('Committee role-play | 5 min','Practice a neutral response','Question','What if service is faster but decision accuracy falls to 96%?','Recommended response','Pause expansion. Review sampled decisions, correct the process, preserve accessible service.'),
+('Exit ticket | 2 min','Assessment and follow-up','Rubric / 8','0–2 each: denominator, correct calculation, quality/uncertainty, next action with owner.','Follow-up','Suggested ≥6/8. Gather anonymous pre/post feedback; no real learners or evaluated training outcomes.')]:
+ s=slide(t,sub);block(s,.55,1.7,6,4.9,h1,b1);block(s,6.8,1.7,5.98,4.9,h2,b2)
+p.save(root/'deliverables/agency_training.pptx')

@@ -1,0 +1,162 @@
+[
+  [
+    "01",
+    "Oversight & nonpartisanship",
+    "Map responsibilities: legislative fiscal analysis and appropriations oversight, agency operations, GOPB collaboration, and potential independent audit. Distinguish efficiency support from an audit opinion. [S01,S04\u2013S08,S14]",
+    "A legislator asks for a finding favoring one proposal before analysis.",
+    "Provide criteria, evidence and alternatives before reaching a conclusion.",
+    "Adopt the requested conclusion.",
+    "Refuse all communication.",
+    "Maintain neutral criteria, disclose uncertainty and provide the same evidence to authorized stakeholders."
+  ],
+  [
+    "02",
+    "Intake & project selection",
+    "Score candidates on volume (25%), delay (25%), service risk (20%), feasibility (15%), data readiness (15%). Fictional scores: applications 4/5/4/4/5 = 4.40; invoices 3/3/3/5/4 = 3.45; records requests 2/4/3/3/3 = 3.00 (all 1\u20135).",
+    "Three processes compete for one review.",
+    "Choose applications; confirm access and mandate with agency.",
+    "Select only the cheapest process.",
+    "Select the process with highest political visibility.",
+    "Document the scoring assumptions and revisit if risk or evidence changes."
+  ],
+  [
+    "03",
+    "Measure charter & RBA",
+    "How much: applications processed (n). How well: rework, median cycle, accuracy. Better off: accurate resolution within 15 days, a near-term service proxy, not resident well-being. Targets illustrative: \u226570% timely accurate resolution; \u226597% accuracy; \u226420% rework; \u226412 days median. [S05,S12]",
+    "Leadership wants to report throughput only.",
+    "Pair throughput with quality and timely outcomes.",
+    "Report only volume.",
+    "Report survey satisfaction as population-wide impact.",
+    "The balanced measure set limits incentives to rush decisions."
+  ],
+  [
+    "04",
+    "Data governance & quality",
+    "Case ID unique; weeks 1\u201324; four fictional sites; survey missing only for nonresponse. Use de-identified fields, access by role, aggregate publication, minimum n=30 for segments. Run reconciliation before reporting.",
+    "A respondent field is blank.",
+    "Distinguish nonresponse from zero; audit counts.",
+    "Treat all blanks as dissatisfied.",
+    "Remove the entire application from every KPI.",
+    "Use survey respondents as denominator; retain case data for operational metrics."
+  ],
+  [
+    "05",
+    "Current-state process map",
+    "Intake \u2192 completeness check \u2192 queue \u2192 review \u2192 rework loop if needed \u2192 decision. Queue days dominate elapsed time. Touch minutes are staff effort, not elapsed business days; 480 minutes/day conversion is illustrative.",
+    "An analyst finds the longest elapsed stage.",
+    "Investigate queue and incomplete applications before adding staff.",
+    "Automate final decision immediately.",
+    "Eliminate all eligibility checks.",
+    "Preserve quality controls and verify root causes through observation."
+  ],
+  [
+    "06",
+    "Lean / DMAIC",
+    "Define scope and charter; Measure cycle, rework and defects; Analyze Pareto and cause hypotheses; Improve checklist and triage; Control weekly review. Lean and Six Sigma-inspired exercises, not certification. [S13]",
+    "The pilot reduces queueing but adds an access barrier.",
+    "Retain assisted and mail routes; test checklist accessibility.",
+    "Require digital only.",
+    "Declare success without reviewing access.",
+    "Improve flow without shifting burden to people who need assistance."
+  ],
+  [
+    "07",
+    "Performance dashboard",
+    "Compare 12 baseline weeks and 12 post weeks by pilot and comparison group. 9,600 fictional cases, 2,400 in each group-period. P90 tracks tail delays. Use aggregate dashboard filters.",
+    "Median improves while P90 remains above target.",
+    "Investigate long-tail cases and monitor P90.",
+    "Publish only median.",
+    "Change the target retroactively.",
+    "Use both median and tail metrics to avoid hiding service delays."
+  ],
+  [
+    "08",
+    "Evaluation & sensitivity",
+    "Pilot: North/Central; comparison: East/South. Descriptive difference-in-differences on group means, not causal inference: four sites, nonrandom, simulated data-generating changes. Compare pre-trends and alternate segments.",
+    "The comparison group worsens after week 12.",
+    "Report both trajectories and investigate concurrent changes.",
+    "Attribute every difference to the pilot.",
+    "Discard comparison results.",
+    "The comparator reduces some time confounding but cannot establish causality."
+  ],
+  [
+    "09",
+    "Equity & customer experience",
+    "Compare digital, assisted and mail channels and case complexity; survey response varies by channel. No demographic protected attributes in the synthetic dataset. Channel gaps are operational signals, not evidence of demographic inequity.",
+    "Mail cases lag behind digital cases.",
+    "Validate channel burden and maintain nondigital support.",
+    "Eliminate mail access.",
+    "Infer discrimination from channel alone.",
+    "Evaluate access and underlying complexity before recommending change."
+  ],
+  [
+    "10",
+    "Fiscal impact workbench",
+    "Model hypothetical year-one setup and recurring costs, capacity hours, loaded labor valuation and cash realization. No bill number, official fiscal note or actual appropriations. [S01,S11]",
+    "An agency equates freed hours with cash savings.",
+    "Separate capacity, realizable savings and appropriations.",
+    "Book all time savings as cash.",
+    "Ignore implementation costs.",
+    "Budget impact depends on documented reductions in spending, not hours alone."
+  ],
+  [
+    "11",
+    "Statutory and proposed bill review",
+    "Fictional proposal: authorize a standardized checklist pilot and annual performance report while preserving existing eligibility criteria and service channels. Review authority, new duties, deadlines, funding, local effects and data privacy; refer legal interpretation to counsel. [S01\u2013S04]",
+    "Draft text mandates new reporting but specifies no funding.",
+    "Estimate staff/system costs and flag unresolved implementation authority.",
+    "Assume no fiscal impact.",
+    "Present fictional proposal as pending bill.",
+    "Separate textual requirements from assumptions and seek legal/fiscal validation."
+  ],
+  [
+    "12",
+    "Policy options & tradeoffs",
+    "A: status quo, no new modeled spending; B: limited staged pilot, $95k setup + $45k recurring annual cost assumptions; C: immediate full rollout, uncosted until evidence. Criteria: quality, access, fiscal cost, feasibility and evidence.",
+    "A committee asks for a recommendation.",
+    "Recommend staged validation with gates, not guaranteed savings.",
+    "Recommend full rollout unconditionally.",
+    "Reject all improvement because costs exist.",
+    "Show comparable options, uncertainties and a review date."
+  ],
+  [
+    "13",
+    "Agency training & technical assistance",
+    "45-minute training: 5 min purpose, 10 KPI definitions, 10 process mapping, 10 workbook exercise, 5 interpretation, 5 teach-back. Exercise: calculate accurate resolutions / received cases; check denominator, nonresponse and ownership.",
+    "A team changes a denominator midyear.",
+    "Record definition change, restate comparable history where possible.",
+    "Silently overwrite prior values.",
+    "Compare incompatible series.",
+    "Maintain measure version and communicate the discontinuity."
+  ],
+  [
+    "14",
+    "Stakeholder coordination & reporting",
+    "Fictional RACI: operations lead owns implementation; analyst prepares review; finance validates costs; data steward validates measures; counsel reviews authority; leadership approves. Public brief uses aggregated evidence; internal exception log tracks unresolved issues.",
+    "A data steward disputes a reported count.",
+    "Pause the affected metric, reconcile and log resolution.",
+    "Publish regardless.",
+    "Delete the disputed record without documentation.",
+    "Preserve an audit trail and correct the release as needed."
+  ],
+  [
+    "15",
+    "Implementation & control plan",
+    "Days 0\u201330 baseline, charter, access and legal review; 31\u201360 limited pilot and training; 61\u201390 quality gate and decision. Weekly metric review; stop if accuracy <97% or access deteriorates materially; investigate two consecutive target misses.",
+    "Two weeks fall below the accuracy guardrail.",
+    "Pause expansion and investigate defects.",
+    "Expand because median is improving.",
+    "Lower the guardrail.",
+    "Protect accuracy first; document corrective action and re-test."
+  ],
+  [
+    "16",
+    "Legislative briefing & decision log",
+    "Present results, scope, cost scenarios, alternatives, constraints and recommendation. Request a time-bounded validation review rather than an appropriation decision based solely on synthetic evidence.",
+    "A member asks whether these findings prove Utah savings.",
+    "State clearly the data are fictional and identify required validation.",
+    "Present them as statewide savings.",
+    "Omit fiscal assumptions.",
+    "Nonpartisan credibility depends on provenance and uncertainty."
+  ]
+]

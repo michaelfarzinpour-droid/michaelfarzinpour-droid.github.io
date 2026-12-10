@@ -1,0 +1,18 @@
+field,definition
+case_id,Unique fictional case ID
+week,Receipt cohort week 1–24
+site,Fictional sites North/Central/East/South
+group,Pilot or comparison
+period,Baseline weeks 1–12 or post weeks 13–24
+channel,"Digital, Assisted or Mail"
+complex_case,Synthetic complexity flag
+incomplete,Missing documentation at intake
+rework,Additional processing required
+touch_minutes,"Staff handling effort, minutes"
+queue_days,"Elapsed waiting, illustrative working days"
+review_days,"Elapsed review, illustrative working days"
+cycle_days,"Queue + review + touch/480, rounded"
+accurate,Synthetic accurate decision flag
+resolved_15d,Accurate decision and cycle <=15 days
+survey_response,Responded to optional survey
+satisfied,Binary satisfaction among respondents; blank otherwise

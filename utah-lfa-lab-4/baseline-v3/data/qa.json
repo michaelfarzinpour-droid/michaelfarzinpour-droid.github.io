@@ -1,0 +1,14 @@
+{
+  "row_count": true,
+  "unique_ids": true,
+  "24_weeks": true,
+  "balanced_sites": true,
+  "binary_valid": true,
+  "cycle_components": true,
+  "missing_survey_only_nonresponse": true,
+  "resolved_definition": true,
+  "nonnegative_times": true,
+  "balanced_cells": true,
+  "weekly_reconciliation": true,
+  "cash_not_above_capacity": true
+}

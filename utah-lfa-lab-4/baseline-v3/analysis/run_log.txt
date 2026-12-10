@@ -1,0 +1,121 @@
+{
+  "groups": {
+    "Pilot Baseline": {
+      "n": 2400,
+      "median": 15.77,
+      "mean": 16.249,
+      "p90": 24.03,
+      "queue": 12.121,
+      "review": 4.019,
+      "touch": 51.925,
+      "rework": 0.31167,
+      "incomplete": 0.34792,
+      "accuracy": 0.9775,
+      "resolved": 0.44417,
+      "response": 0.50375,
+      "satisfaction": 0.57899,
+      "survey_n": 1209
+    },
+    "Pilot Post": {
+      "n": 2400,
+      "median": 11.23,
+      "mean": 11.872,
+      "p90": 19.03,
+      "queue": 8.612,
+      "review": 3.168,
+      "touch": 44.182,
+      "rework": 0.18167,
+      "incomplete": 0.2,
+      "accuracy": 0.98,
+      "resolved": 0.7175,
+      "response": 0.46417,
+      "satisfaction": 0.68133,
+      "survey_n": 1114
+    },
+    "Comparison Baseline": {
+      "n": 2400,
+      "median": 16.42,
+      "mean": 16.956,
+      "p90": 24.97,
+      "queue": 12.863,
+      "review": 3.984,
+      "touch": 52.024,
+      "rework": 0.30792,
+      "incomplete": 0.34917,
+      "accuracy": 0.97667,
+      "resolved": 0.39542,
+      "response": 0.5,
+      "satisfaction": 0.56417,
+      "survey_n": 1200
+    },
+    "Comparison Post": {
+      "n": 2400,
+      "median": 17.64,
+      "mean": 18.057,
+      "p90": 25.96,
+      "queue": 13.912,
+      "review": 4.035,
+      "touch": 52.532,
+      "rework": 0.31542,
+      "incomplete": 0.35292,
+      "accuracy": 0.9775,
+      "resolved": 0.3275,
+      "response": 0.49042,
+      "satisfaction": 0.55395,
+      "survey_n": 1177
+    }
+  },
+  "did": {
+    "mean": -5.478,
+    "touch": -8.251,
+    "rework": -0.1375,
+    "resolved": 0.34125,
+    "accuracy": 0.00167
+  },
+  "fiscal": [
+    {
+      "name": "Low",
+      "adoption": 0.6,
+      "realization": 0,
+      "hours": 1716.21,
+      "capacity_value": 72080.74,
+      "annual_cash": 0.0,
+      "year1_net_cost": 140000.0,
+      "ongoing_net_cost": 45000.0
+    },
+    {
+      "name": "Base",
+      "adoption": 0.8,
+      "realization": 0.25,
+      "hours": 2288.28,
+      "capacity_value": 96107.65,
+      "annual_cash": 24026.91,
+      "year1_net_cost": 115973.09,
+      "ongoing_net_cost": 20973.09
+    },
+    {
+      "name": "High",
+      "adoption": 1,
+      "realization": 0.6,
+      "hours": 2860.35,
+      "capacity_value": 120134.56,
+      "annual_cash": 72080.74,
+      "year1_net_cost": 67919.26,
+      "ongoing_net_cost": -27080.74
+    }
+  ],
+  "checks": {
+    "row_count": true,
+    "unique_ids": true,
+    "24_weeks": true,
+    "balanced_sites": true,
+    "binary_valid": true,
+    "cycle_components": true,
+    "missing_survey_only_nonresponse": true,
+    "resolved_definition": true,
+    "nonnegative_times": true,
+    "balanced_cells": true,
+    "weekly_reconciliation": true,
+    "cash_not_above_capacity": true
+  }
+}

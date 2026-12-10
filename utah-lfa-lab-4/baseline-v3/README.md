@@ -15,5 +15,3 @@ From repository root: `python analysis/analyze.py` (Python standard library). It
 
 ## Human review checklist
 Review source effective dates; rerun scripts; inspect workbook formulas and compare browser outputs; validate any resume claim against personal participation. No actual agency implementation or results. No publication until explicitly authorized.
-
-Online edition: the interactive dashboards, analysis scripts, selected data summaries and documentation are available. Some downloadable files in the complete offline package (including Excel, PowerPoint and raw synthetic CSV) are not yet hosted. The baseline Python script regenerates the synthetic dataset.
