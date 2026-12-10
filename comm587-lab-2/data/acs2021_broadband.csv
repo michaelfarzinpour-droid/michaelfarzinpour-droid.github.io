@@ -1,0 +1,18 @@
+dimension,group,households_thousands,broadband_pct,moe90_pp
+national,All households,127545,90.1,0.1
+age,15–34,24258,94.6,0.1
+age,35–44,22460,95.4,0.1
+age,45–64,46540,92.2,0.1
+age,65+,34280,80.7,0.1
+race_ethnicity,"White alone, not Hispanic",82172,90.6,0.1
+race_ethnicity,"Black alone, not Hispanic",15000,86.4,0.2
+race_ethnicity,"Asian alone, not Hispanic",6386,94.9,0.2
+race_ethnicity,Hispanic (any race),18294,89.5,0.1
+children,No members under 18,89900,87.7,0.1
+children,Members under 18,37650,95.9,0.1
+language,Not limited English-speaking,122200,90.6,0.1
+language,Limited English-speaking,5312,79.7,0.3
+disability,No member with disability,94140,92.4,0.1
+disability,At least one member with disability,33410,83.8,0.1
+tenure,Owner occupied,83397,92.0,0.1
+tenure,Renter occupied,44148,86.6,0.1
