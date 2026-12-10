@@ -1,0 +1,28 @@
+name: Reproduce instructional capstone
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python src/prepare_data.py
+      - run: python src/analysis.py
+      - run: python src/acs_case.py
+      - run: python -m unittest discover -s tests -v
+  spark:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - run: pip install -r requirements-spark.txt
+      - run: python src/spark_lab.py

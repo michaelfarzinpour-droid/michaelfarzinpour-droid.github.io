@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workbook version="18.1" source-build="2024.1" source-platform="win" original-version="18.1" xmlns:user="http://www.tableausoftware.com/xml/user">
+  <preferences />
+  <datasources>
+    <datasource caption="ACS 2021 published estimates" name="federated.acs" version="18.1" inline="true">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="acs_broadband_intervals" name="textscan.acs">
+            <connection class="textscan" directory="." filename="acs_broadband_intervals.csv" server="" schema="" password="" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.acs" name="acs_broadband_intervals.csv" table="[acs_broadband_intervals.csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator="," quote="&quot;">
+            <column name="dimension" datatype="string" ordinal="0" />
+            <column name="group" datatype="string" ordinal="1" />
+            <column name="households_thousands" datatype="integer" ordinal="2" />
+            <column name="broadband_pct" datatype="real" ordinal="3" />
+            <column name="moe90_pp" datatype="real" ordinal="4" />
+            <column name="lower90_pct" datatype="real" ordinal="5" />
+            <column name="upper90_pct" datatype="real" ordinal="6" />
+            <column name="without_broadband_pct" datatype="real" ordinal="7" />
+          </columns>
+        </relation>
+      </connection>
+      <column name="[dimension]" datatype="string" role="dimension" type="nominal" caption="Dimension" />
+      <column name="[group]" datatype="string" role="dimension" type="nominal" caption="Group" />
+      <column name="[households_thousands]" datatype="integer" role="measure" type="quantitative" caption="Households Thousands" />
+      <column name="[broadband_pct]" datatype="real" role="measure" type="quantitative" caption="Broadband Pct" />
+      <column name="[moe90_pp]" datatype="real" role="measure" type="quantitative" caption="Moe90 Pp" />
+      <column name="[lower90_pct]" datatype="real" role="measure" type="quantitative" caption="Lower90 Pct" />
+      <column name="[upper90_pct]" datatype="real" role="measure" type="quantitative" caption="Upper90 Pct" />
+      <column name="[without_broadband_pct]" datatype="real" role="measure" type="quantitative" caption="Without Broadband Pct" />
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="Broadband estimates by group">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="ACS 2021 published estimates" name="federated.acs" />
+          </datasources>
+          <datasource-dependencies datasource="federated.acs">
+            <column name="[dimension]" datatype="string" role="dimension" type="nominal" />
+            <column name="[group]" datatype="string" role="dimension" type="nominal" />
+            <column name="[households_thousands]" datatype="integer" role="measure" type="quantitative" />
+            <column name="[broadband_pct]" datatype="real" role="measure" type="quantitative" />
+            <column-instance column="[group]" derivation="None" name="[none:group:nk]" pivot="key" type="nominal" />
+            <column-instance column="[broadband_pct]" derivation="Avg" name="[avg:broadband_pct:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view />
+            <mark class="Bar" />
+          </pane>
+        </panes>
+        <rows>[federated.acs].[none:group:nk]</rows>
+        <cols>[federated.acs].[avg:broadband_pct:qk]</cols>
+      </table>
+    </worksheet>
+  </worksheets>
+  <windows />
+</workbook>

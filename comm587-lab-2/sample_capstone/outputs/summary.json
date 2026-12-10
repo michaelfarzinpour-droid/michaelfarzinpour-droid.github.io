@@ -1,0 +1,62 @@
+{
+  "anes_n": 944,
+  "daily_n": 288,
+  "daily_rate": 0.3050847457627119,
+  "mean_news": 3.7277542372881354,
+  "age_groups": [
+    {
+      "age_band": "18\u201334",
+      "n": 237,
+      "daily_count": 34,
+      "daily_rate": 0.14345991561181434,
+      "lower": 0.10451179498845656,
+      "upper": 0.1937817761121068,
+      "mean_news": 2.523206751054852
+    },
+    {
+      "age_band": "35\u201354",
+      "n": 413,
+      "daily_count": 102,
+      "daily_rate": 0.2469733656174334,
+      "lower": 0.20784026236879113,
+      "upper": 0.29077007118274245,
+      "mean_news": 3.443099273607748
+    },
+    {
+      "age_band": "55+",
+      "n": 294,
+      "daily_count": 152,
+      "daily_rate": 0.5170068027210885,
+      "lower": 0.4600359480902891,
+      "upper": 0.573538961324925,
+      "mean_news": 5.098639455782313
+    }
+  ],
+  "age_ols": 0.6665240906367766,
+  "age_ols_ci": [
+    0.5775991727449942,
+    0.7554490085285591
+  ],
+  "age_or": 1.6325830977063134,
+  "age_or_ci": [
+    1.4841762156286329,
+    1.7958295941209546
+  ],
+  "holdout_n": 236,
+  "auc": 0.7548695799457994,
+  "brier": 0.1802232339066062,
+  "experiment_n": 2400,
+  "control_rate": 0.24333333333333335,
+  "treatment_rate": 0.2991666666666667,
+  "delta": 0.055833333333333346,
+  "delta_ci": [
+    0.02032773837777531,
+    0.09133892828889138
+  ],
+  "p": 0.0020975452429321715,
+  "checks": [
+    "944 rows, unique generated IDs, valid exposure range, no missing selected fields",
+    "Synthetic binary outcomes and arm labels validated",
+    "SQLite and pandas arm rates agree"
+  ]
+}

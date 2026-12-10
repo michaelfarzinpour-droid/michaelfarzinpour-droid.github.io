@@ -1,0 +1,9 @@
+{
+  "aggregate_rows": 17,
+  "age_gap_pp": 14.7,
+  "language_gap_pp": 10.9,
+  "tenure_gap_pp": 5.4,
+  "disability_gap_pp": 8.6,
+  "national_pct": 90.1,
+  "note": "2021 published survey estimates and 90% margins; gaps descriptive, no gap significance test."
+}

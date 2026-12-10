@@ -1,0 +1,15 @@
+test_experiment (test_outputs.OutputChecks.test_experiment) ... ok
+test_model (test_outputs.OutputChecks.test_model) ... ok
+test_sample (test_outputs.OutputChecks.test_sample) ... ok
+test_tableau (test_outputs.OutputChecks.test_tableau) ... ok
+test_acs_count (test_v2.V2Checks.test_acs_count) ... ok
+test_acs_gap (test_v2.V2Checks.test_acs_gap) ... ok
+test_acs_intervals (test_v2.V2Checks.test_acs_intervals) ... ok
+test_acs_population_not_sample (test_v2.V2Checks.test_acs_population_not_sample) ... ok
+test_problem_sets (test_v2.V2Checks.test_problem_sets) ... ok
+test_tableau_xml (test_v2.V2Checks.test_tableau_xml) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.007s
+
+OK

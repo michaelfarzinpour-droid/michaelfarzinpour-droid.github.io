@@ -1,0 +1,10 @@
+test_estimates (test_acs.ACSChecks.test_estimates) ... ok
+test_experiment (test_outputs.OutputChecks.test_experiment) ... ok
+test_model (test_outputs.OutputChecks.test_model) ... ok
+test_sample (test_outputs.OutputChecks.test_sample) ... ok
+test_tableau (test_outputs.OutputChecks.test_tableau) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.005s
+
+OK

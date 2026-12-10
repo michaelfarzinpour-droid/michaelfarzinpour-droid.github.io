@@ -1,7 +1,5 @@
 # Applied Quantitative Methods, Communication Data Science & Capstone Instruction Lab 2.0
 
-> **Public web preview:** The interactive site and selected teaching resources are published here. The complete 89-file release, notebooks, datasets, lecture deck, and executable capstone remain in the separate local ZIP and are not all hosted in this directory. The following README describes that full release. External Spark/Tableau execution remains unverified.
-
 Michael Farzinpour, PhD | Independent AI-assisted instructional prototype | December 2026
 
 This is a proposed work sample for USC COMM 587, not an approved USC syllabus, a course previously taught, or evidence of professional Spark deployment. Review and independently verify the materials before presenting them as your own teaching demonstration.
