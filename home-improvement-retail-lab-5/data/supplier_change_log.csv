@@ -1,0 +1,5 @@
+id,change,decision,status,owner
+CR-01,Pro top-up,Review sample composition,Open,Research
+CR-02,New category mapping,Require matched coverage,Open,Insights
+CR-03,PII transfer request,Block; privacy review,Escalated,Privacy
+CR-04,Late deliverable,Rebaseline after signoff,Closed,Manager
