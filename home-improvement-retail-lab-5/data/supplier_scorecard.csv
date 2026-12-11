@@ -1,0 +1,4 @@
+vendor,methodology_30,quality_25,privacy_20,timeline_15,cost_10,weighted_score,privacy_gate,fictional_quote_usd
+Supplier A,5,4,5,4,3,4.4,pass,62000
+Supplier B,4,5,3,5,4,4.2,fail,55000
+Supplier C,3,4,4,4,5,3.8,pass,49000
