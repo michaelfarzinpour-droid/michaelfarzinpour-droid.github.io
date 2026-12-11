@@ -1,0 +1,8 @@
+series,period,value,unit,release_date,source_url,limitation
+Census permits,2026-10,1295000.0,units SAAR,2026-11-18,https://www.census.gov/construction/nrc/current/,"Preliminary; national permits, not retailer demand"
+Census permits,2025-10,1418000.0,units SAAR,2026-11-18,https://www.census.gov/construction/nrc/current/,Prior-year comparison in release
+Census starts,2026-10,1309000.0,units SAAR,2026-11-18,https://www.census.gov/construction/nrc/current/,Sampling uncertainty; not remodeling
+Census homeownership,2026 Q3,65.5,percent,2026-10-28,https://www.census.gov/housing/hvs/current/,Not significantly different from prior year
+Census homeownership,2025 Q3,65.3,percent,2026-10-28,https://www.census.gov/housing/hvs/current/,Prior-year comparison
+Lowe’s sales,FY2026 Q3,22.8,USD billions,2026-11-18,https://corporate.lowes.com/newsroom/press-releases/lowes-reports-third-quarter-2026-sales-and-earnings-results,Reported consolidated sales; no market share inference
+Home Depot sales,FY2026 Q3,43.4,USD billions,2026-11-17,https://ir.homedepot.com/news-releases/2026/11-17-2026-110221331,Reported consolidated sales; scopes differ
