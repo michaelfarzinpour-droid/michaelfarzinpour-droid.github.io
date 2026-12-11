@@ -1,0 +1,121 @@
+excerpt_id,segment,scripted_excerpt,reference_code,simulated_second_code
+1,DIY,My crew cannot wait for missing materials.,Stock certainty,Stock certainty
+2,DIFM,I need an itemized project price.,Price clarity,Price clarity
+3,Pro,I want a ready confirmation.,Pickup friction,Pickup friction
+4,Pro,A clear installation guide would help.,Expert guidance,Expert guidance
+5,Pro,The pickup window was unclear.,Pickup friction,Pickup friction
+6,DIY,I want a ready confirmation.,Pickup friction,Pickup friction
+7,DIFM,I need to know stock before I drive over.,Stock certainty,Pickup friction
+8,DIY,The website said available but the shelf was empty.,Stock certainty,Stock certainty
+9,DIFM,The website said available but the shelf was empty.,Stock certainty,Stock certainty
+10,DIY,My crew cannot wait for missing materials.,Stock certainty,Stock certainty
+11,Pro,My crew cannot wait for missing materials.,Stock certainty,Stock certainty
+12,DIFM,The total cost was unclear until checkout.,Price clarity,Price clarity
+13,Pro,I needed help selecting compatible parts.,Expert guidance,Expert guidance
+14,DIY,I want advice from someone who knows the project.,Expert guidance,Expert guidance
+15,DIFM,I waited at the pickup counter.,Pickup friction,Pickup friction
+16,DIFM,The total cost was unclear until checkout.,Price clarity,Price clarity
+17,DIY,I want advice from someone who knows the project.,Expert guidance,Price clarity
+18,Pro,I needed help selecting compatible parts.,Expert guidance,Expert guidance
+19,DIFM,I want a ready confirmation.,Pickup friction,Pickup friction
+20,DIY,The discount conditions were confusing.,Price clarity,Price clarity
+21,Pro,I needed help selecting compatible parts.,Expert guidance,Expert guidance
+22,DIFM,The pickup window was unclear.,Pickup friction,Pickup friction
+23,Pro,A clear installation guide would help.,Expert guidance,Expert guidance
+24,DIFM,I need to know stock before I drive over.,Stock certainty,Stock certainty
+25,Pro,I want a ready confirmation.,Pickup friction,Pickup friction
+26,DIFM,I need to know stock before I drive over.,Stock certainty,Stock certainty
+27,DIY,The discount conditions were confusing.,Price clarity,Price clarity
+28,DIFM,My crew cannot wait for missing materials.,Stock certainty,Expert guidance
+29,DIFM,The website said available but the shelf was empty.,Stock certainty,Stock certainty
+30,DIY,I need to know stock before I drive over.,Stock certainty,Stock certainty
+31,DIFM,The discount conditions were confusing.,Price clarity,Price clarity
+32,DIY,The discount conditions were confusing.,Price clarity,Expert guidance
+33,DIFM,The website said available but the shelf was empty.,Stock certainty,Stock certainty
+34,DIY,I need to know stock before I drive over.,Stock certainty,Stock certainty
+35,Pro,The website said available but the shelf was empty.,Stock certainty,Stock certainty
+36,DIY,I waited at the pickup counter.,Pickup friction,Pickup friction
+37,Pro,A clear installation guide would help.,Expert guidance,Expert guidance
+38,Pro,The discount conditions were confusing.,Price clarity,Stock certainty
+39,DIY,I need to know stock before I drive over.,Stock certainty,Stock certainty
+40,DIFM,The website said available but the shelf was empty.,Stock certainty,Stock certainty
+41,Pro,The discount conditions were confusing.,Price clarity,Price clarity
+42,DIFM,My crew cannot wait for missing materials.,Stock certainty,Pickup friction
+43,DIY,I need an itemized project price.,Price clarity,Price clarity
+44,Pro,I need an itemized project price.,Price clarity,Price clarity
+45,Pro,I want a ready confirmation.,Pickup friction,Price clarity
+46,DIY,My crew cannot wait for missing materials.,Stock certainty,Stock certainty
+47,DIFM,I want a ready confirmation.,Pickup friction,Stock certainty
+48,Pro,I needed help selecting compatible parts.,Expert guidance,Pickup friction
+49,DIFM,The website said available but the shelf was empty.,Stock certainty,Stock certainty
+50,DIFM,I want a ready confirmation.,Pickup friction,Pickup friction
+51,DIY,A clear installation guide would help.,Expert guidance,Expert guidance
+52,DIY,I needed help selecting compatible parts.,Expert guidance,Expert guidance
+53,DIY,I waited at the pickup counter.,Pickup friction,Pickup friction
+54,Pro,I waited at the pickup counter.,Pickup friction,Pickup friction
+55,DIY,The website said available but the shelf was empty.,Stock certainty,Price clarity
+56,Pro,The total cost was unclear until checkout.,Price clarity,Price clarity
+57,DIFM,I want advice from someone who knows the project.,Expert guidance,Expert guidance
+58,DIFM,I need to know stock before I drive over.,Stock certainty,Stock certainty
+59,DIY,The website said available but the shelf was empty.,Stock certainty,Stock certainty
+60,DIY,The discount conditions were confusing.,Price clarity,Price clarity
+61,DIY,The total cost was unclear until checkout.,Price clarity,Price clarity
+62,Pro,I waited at the pickup counter.,Pickup friction,Pickup friction
+63,Pro,I need to know stock before I drive over.,Stock certainty,Stock certainty
+64,DIFM,My crew cannot wait for missing materials.,Stock certainty,Stock certainty
+65,DIFM,I need an itemized project price.,Price clarity,Stock certainty
+66,DIY,I need to know stock before I drive over.,Stock certainty,Stock certainty
+67,DIFM,The total cost was unclear until checkout.,Price clarity,Price clarity
+68,DIY,I waited at the pickup counter.,Pickup friction,Pickup friction
+69,Pro,I want a ready confirmation.,Pickup friction,Pickup friction
+70,Pro,A clear installation guide would help.,Expert guidance,Expert guidance
+71,DIFM,My crew cannot wait for missing materials.,Stock certainty,Stock certainty
+72,DIFM,I want advice from someone who knows the project.,Expert guidance,Expert guidance
+73,DIY,The total cost was unclear until checkout.,Price clarity,Price clarity
+74,DIY,I need to know stock before I drive over.,Stock certainty,Stock certainty
+75,DIFM,The total cost was unclear until checkout.,Price clarity,Price clarity
+76,Pro,I waited at the pickup counter.,Pickup friction,Pickup friction
+77,DIY,The website said available but the shelf was empty.,Stock certainty,Stock certainty
+78,DIFM,I needed help selecting compatible parts.,Expert guidance,Expert guidance
+79,DIFM,The website said available but the shelf was empty.,Stock certainty,Stock certainty
+80,Pro,My crew cannot wait for missing materials.,Stock certainty,Stock certainty
+81,DIY,I need an itemized project price.,Price clarity,Price clarity
+82,Pro,My crew cannot wait for missing materials.,Stock certainty,Stock certainty
+83,DIFM,The total cost was unclear until checkout.,Price clarity,Price clarity
+84,Pro,The website said available but the shelf was empty.,Stock certainty,Stock certainty
+85,DIY,I need to know stock before I drive over.,Stock certainty,Pickup friction
+86,DIY,I want a ready confirmation.,Pickup friction,Price clarity
+87,DIFM,I want a ready confirmation.,Pickup friction,Pickup friction
+88,DIY,The total cost was unclear until checkout.,Price clarity,Price clarity
+89,DIFM,I needed help selecting compatible parts.,Expert guidance,Expert guidance
+90,Pro,The website said available but the shelf was empty.,Stock certainty,Stock certainty
+91,DIFM,I want a ready confirmation.,Pickup friction,Pickup friction
+92,DIFM,The website said available but the shelf was empty.,Stock certainty,Stock certainty
+93,DIFM,I want advice from someone who knows the project.,Expert guidance,Expert guidance
+94,DIY,I want a ready confirmation.,Pickup friction,Pickup friction
+95,Pro,The total cost was unclear until checkout.,Price clarity,Price clarity
+96,Pro,The total cost was unclear until checkout.,Price clarity,Price clarity
+97,DIY,My crew cannot wait for missing materials.,Stock certainty,Stock certainty
+98,Pro,My crew cannot wait for missing materials.,Stock certainty,Pickup friction
+99,DIY,I need to know stock before I drive over.,Stock certainty,Stock certainty
+100,DIY,I want advice from someone who knows the project.,Expert guidance,Expert guidance
+101,DIY,The website said available but the shelf was empty.,Stock certainty,Stock certainty
+102,DIFM,The website said available but the shelf was empty.,Stock certainty,Stock certainty
+103,Pro,The pickup window was unclear.,Pickup friction,Pickup friction
+104,DIFM,The pickup window was unclear.,Pickup friction,Pickup friction
+105,Pro,I need an itemized project price.,Price clarity,Price clarity
+106,Pro,I want advice from someone who knows the project.,Expert guidance,Expert guidance
+107,Pro,The discount conditions were confusing.,Price clarity,Price clarity
+108,DIFM,The pickup window was unclear.,Pickup friction,Pickup friction
+109,Pro,I want a ready confirmation.,Pickup friction,Pickup friction
+110,DIY,I want a ready confirmation.,Pickup friction,Pickup friction
+111,DIFM,I want advice from someone who knows the project.,Expert guidance,Expert guidance
+112,Pro,I want a ready confirmation.,Pickup friction,Pickup friction
+113,DIFM,The total cost was unclear until checkout.,Price clarity,Price clarity
+114,Pro,The pickup window was unclear.,Pickup friction,Pickup friction
+115,Pro,I waited at the pickup counter.,Pickup friction,Pickup friction
+116,Pro,I need to know stock before I drive over.,Stock certainty,Stock certainty
+117,DIY,The discount conditions were confusing.,Price clarity,Price clarity
+118,Pro,I need to know stock before I drive over.,Stock certainty,Stock certainty
+119,DIFM,I need an itemized project price.,Price clarity,Price clarity
+120,Pro,I need an itemized project price.,Price clarity,Price clarity

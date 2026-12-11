@@ -1,0 +1,157 @@
+[
+  {
+    "test": "Dashboard rendered via inline page content",
+    "pass": true,
+    "detail": "Home Improvement Retail | Insights Lab 5.0"
+  },
+  {
+    "test": "22 sections",
+    "pass": true,
+    "detail": "22"
+  },
+  {
+    "test": "50 analytical checks displayed",
+    "pass": true,
+    "detail": "Assertions passed\n50/50\nReproducible seed\n20261210\nPublic observations\n21"
+  },
+  {
+    "test": "22 generated navigation links",
+    "pass": true,
+    "detail": "22"
+  },
+  {
+    "test": "Navigation scrolls to final module",
+    "pass": true,
+    "detail": "12.15625"
+  },
+  {
+    "test": "All 35 market filter combinations",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "test": "All 80 customer filter combinations",
+    "pass": true,
+    "detail": "suppressed cuts: 2; errors: []"
+  },
+  {
+    "test": "Weighted filter All",
+    "pass": true,
+    "detail": "Weighted satisfaction\n68.80%\n95% approx. CI 67.23%\u201370.37%; effective n 3314.9"
+  },
+  {
+    "test": "Weighted filter DIY",
+    "pass": true,
+    "detail": "Weighted satisfaction\n71.00%\n95% approx. CI 68.70%\u201373.30%; effective n 1500"
+  },
+  {
+    "test": "Weighted filter Pro",
+    "pass": true,
+    "detail": "Weighted satisfaction\n65.00%\n95% approx. CI 62.30%\u201367.70%; effective n 1200"
+  },
+  {
+    "test": "Weighted filter DIFM",
+    "pass": true,
+    "detail": "Weighted satisfaction\n68.33%\n95% approx. CI 65.29%\u201371.37%; effective n 900"
+  },
+  {
+    "test": "Default pilot economics",
+    "pass": true,
+    "detail": "Central net contribution\n$28,325\nLower-CI scenario\n-$23,875\nBreak-even lift\n+3.11 pp"
+  },
+  {
+    "test": "Negative pilot economics",
+    "pass": true,
+    "detail": "Upper-CI scenario -$49,700. Central case does not clear cost; revise scope or cost before proceeding."
+  },
+  {
+    "test": "Empty economics input validation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "Supplier A",
+    "pass": true,
+    "detail": "Highest eligible weighted score; provisionally advance subject to references, contract and privacy approval."
+  },
+  {
+    "test": "Supplier B",
+    "pass": true,
+    "detail": "Fails mandatory privacy gate. Do not award even with a competitive score."
+  },
+  {
+    "test": "Supplier C",
+    "pass": true,
+    "detail": "Eligible lower-cost alternative; clarify methodology and compare quality/cost tradeoff before award."
+  },
+  {
+    "test": "Budget change 8000",
+    "pass": true,
+    "detail": "Forecast $79,700; headroom $300. Within budget; require scope and approval review."
+  },
+  {
+    "test": "Budget change 10000",
+    "pass": true,
+    "detail": "Forecast $81,700; headroom -$1,700. Escalate budget change; do not approve."
+  },
+  {
+    "test": "Budget change -1",
+    "pass": true,
+    "detail": "Enter a valid nonnegative cost."
+  },
+  {
+    "test": "All 15 recommended decisions",
+    "pass": true,
+    "detail": "15 of 15 decisions completed \u00b7 15 aligned with recommended approach."
+  },
+  {
+    "test": "Incorrect decision feedback",
+    "pass": true,
+    "detail": "15 of 15 decisions completed \u00b7 14 aligned with recommended approach."
+  },
+  {
+    "test": "CSV export works",
+    "pass": true,
+    "detail": "fictional_decision_log.csv"
+  },
+  {
+    "test": "Scenario reset",
+    "pass": true,
+    "detail": "0 of 15 decisions completed \u00b7 0 aligned with recommended approach."
+  },
+  {
+    "test": "All local resource files exist",
+    "pass": true,
+    "detail": "18 links; []"
+  },
+  {
+    "test": "Desktop no document horizontal overflow",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "Mobile no document horizontal overflow",
+    "pass": true,
+    "detail": "{'scroll': 390, 'width': 390}"
+  },
+  {
+    "test": "Keyboard select navigation",
+    "pass": true,
+    "detail": "DIY"
+  },
+  {
+    "test": "Executive HTML opens",
+    "pass": true,
+    "detail": "Executive readout | Home Improvement Lab 5.0"
+  },
+  {
+    "test": "Dashboard initializes in fresh tab",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "test": "No uncaught JavaScript errors",
+    "pass": true,
+    "detail": "[]"
+  }
+]
