@@ -1,0 +1,5 @@
+model,hateful_accuracy_pct,non_hateful_accuracy_pct,total_accuracy_pct,balanced_accuracy_pct,label_gap_pp,weighted_reconstructed_pct
+B-D,75.5,36.0,63.2,55.75,39.5,63.15625
+B-F,65.5,48.5,60.2,57.0,17.0,60.1875
+Perspective (historical),89.5,48.2,76.6,68.85,41.3,76.59375
+SiftNinja (historical),9.0,86.6,33.2,47.8,-77.6,33.25
