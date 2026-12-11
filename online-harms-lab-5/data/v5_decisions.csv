@@ -1,0 +1,11 @@
+scenario,prompt,recommended_decision
+Benchmark rights,Raw dataset rights or access are unresolved.,Hold data ingestion; use attributed published aggregates.
+Signal loss,Context F1 falls under stress.,Report loss; require independent validation.
+FPR cap,Random forest exceeds the validation FPR cap under shift.,Hold release; investigate errors without tuning on test.
+Historical claim,Draft implies a 2021 test is current.,Correct date and attribution.
+Budget variance,Mock reviewer compensation cost increases.,Reforecast and protect reviewer support.
+AI citation,Generated summary cites a nonexistent paper.,Fail rubric; verify source; human review.
+Embargo,Partner approval has not arrived.,Hold release; log dependency.
+Accessibility,Key chart has no table alternative.,Provide accessible text and data table.
+Correction,A public denominator is wrong.,Freeze dissemination and publish dated correction.
+Appeals,A legitimate expression is mistakenly flagged.,Route to human review; preserve appeal and audit.

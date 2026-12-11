@@ -1,0 +1,9 @@
+id,source,url,use,accessed
+S1,"ElSherief et al. (2021), Latent Hatred",https://aclanthology.org/2021.emnlp-main.29/,Motivates studying implicit hate as a separate detection problem; no dataset imported.,2026-12-11
+S2,"Röttger et al. (2021), HateCheck",https://aclanthology.org/2021.acl-long.4/,Motivates functional testing beyond aggregate scores.,2026-12-11
+S3,"Wiegand et al. (2021), Implicitly Abusive Language",https://aclanthology.org/2021.naacl-main.48/,Motivates subtype-specific task design.,2026-12-11
+S4,Don’t Go To Extremes: Revealing the Excessive Sensitivity and Calibration Limitations of LLMs in Implicit Hate Speech Detection (2024),https://aclanthology.org/2024.acl-long.652/,Motivates examining false positives and confidence limitations; see paper for authorship and scope.,2026-12-11
+S5,"Gebru et al., Datasheets for Datasets",https://arxiv.org/abs/1803.09010,Motivates dataset provenance and use-limit documentation.,2026-12-11
+S6,"Mitchell et al. (2019), Model Cards for Model Reporting",https://research.google/pubs/model-cards-for-model-reporting/,Motivates model-use boundaries and disaggregated evaluation.,2026-12-11
+S7,"NIST (2024), AI RMF Generative AI Profile",https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence,"Motivates documented governance and risk management; voluntary guidance, not certification.",2026-12-11
+S8,"Functional multilingual hate-speech tests (2022), Multilingual HateCheck",https://aclanthology.org/2022.woah-1.15/,Motivates future language-specific evaluation; no multilingual performance measured.,2026-12-11

@@ -1,0 +1,13 @@
+scenario,prompt,recommended_decision,next_action
+Claim inflation,A funder asks to say the tool catches 94% of online hate.,Keep synthetic implicit recall with denominator and limitations.,Hold claim; research verification.
+Benign error,Overall F1 improves but benign false positives increase.,Report the adverse slice and defer deployment.,Technology review and error audit.
+Ambiguous case,Context is unavailable for a borderline record.,Route to human review; do not force a binary decision.,Review queue.
+Press deadline,A reporter asks whether a platform amplified a narrative.,State that fictional timeline cannot establish amplification.,Press log and approved holding statement.
+Coauthor dispute,A collaborator contests interpretation of a result.,Pause disputed statement and record unresolved review.,Coauthor approval gate.
+Privacy risk,Partner requests identifiable source examples.,Decline public disclosure; escalate data rights and minimization.,Privacy/legal review.
+Threshold pressure,An executive asks to optimize on test outcomes.,Keep locked result; explore separately and require new holdout.,Technical gate.
+Model confidence,A high synthetic score is interpreted as real certainty.,Explain generated score and calibration limits.,Model card correction.
+Funder metric,A grant draft equates page views with harm reduction.,Separate dissemination outputs from outcomes and impact.,Development review.
+New language,A partner wants multilingual claims.,Do not generalize; propose language-specific validation.,Research feasibility.
+Breaking error,Published mock summary has a wrong denominator.,Hold or correct with visible dated change log.,P1 correction.
+Release approval,Legal and partner reviews remain pending.,Keep release on hold and preserve version history.,Release gate.

@@ -1,0 +1,5 @@
+model,hateful_accuracy_pct,non_hateful_accuracy_pct,total_accuracy_pct
+B-D,75.5,36.0,63.2
+B-F,65.5,48.5,60.2
+Perspective (historical),89.5,48.2,76.6
+SiftNinja (historical),9.0,86.6,33.2

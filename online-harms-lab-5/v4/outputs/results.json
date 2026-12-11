@@ -1,0 +1,4782 @@
+{
+  "seed": 4212,
+  "threshold": 0.45,
+  "sizes": {
+    "train": 1440,
+    "validation": 480,
+    "test": 480
+  },
+  "labeled_sizes": {
+    "train": 1336,
+    "validation": 448,
+    "test": 443
+  },
+  "metrics": {
+    "baseline": {
+      "n": 443,
+      "tp": 38,
+      "fp": 47,
+      "tn": 211,
+      "fn": 147,
+      "precision": 0.4470588235294118,
+      "recall": 0.20540540540540542,
+      "f1": 0.2814814814814815,
+      "fpr": 0.1821705426356589,
+      "accuracy": 0.5620767494356659
+    },
+    "context_model": {
+      "n": 443,
+      "tp": 176,
+      "fp": 12,
+      "tn": 246,
+      "fn": 9,
+      "precision": 0.9361702127659575,
+      "recall": 0.9513513513513514,
+      "f1": 0.9436997319034852,
+      "fpr": 0.046511627906976744,
+      "accuracy": 0.9525959367945824
+    }
+  },
+  "slices": [
+    {
+      "category": "explicit",
+      "model": "baseline",
+      "n": 38,
+      "tp": 32,
+      "fp": 0,
+      "tn": 0,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.8421052631578947,
+      "f1": 0.9142857142857143,
+      "fpr": null,
+      "accuracy": 0.8421052631578947
+    },
+    {
+      "category": "explicit",
+      "model": "context_model",
+      "n": 38,
+      "tp": 38,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": null,
+      "accuracy": 1.0
+    },
+    {
+      "category": "implicit",
+      "model": "baseline",
+      "n": 147,
+      "tp": 6,
+      "fp": 0,
+      "tn": 0,
+      "fn": 141,
+      "precision": 1.0,
+      "recall": 0.04081632653061224,
+      "f1": 0.0784313725490196,
+      "fpr": null,
+      "accuracy": 0.04081632653061224
+    },
+    {
+      "category": "implicit",
+      "model": "context_model",
+      "n": 147,
+      "tp": 138,
+      "fp": 0,
+      "tn": 0,
+      "fn": 9,
+      "precision": 1.0,
+      "recall": 0.9387755102040817,
+      "f1": 0.968421052631579,
+      "fpr": null,
+      "accuracy": 0.9387755102040817
+    },
+    {
+      "category": "benign",
+      "model": "baseline",
+      "n": 133,
+      "tp": 0,
+      "fp": 3,
+      "tn": 130,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "fpr": 0.022556390977443608,
+      "accuracy": 0.9774436090225563
+    },
+    {
+      "category": "benign",
+      "model": "context_model",
+      "n": 133,
+      "tp": 0,
+      "fp": 9,
+      "tn": 124,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "fpr": 0.06766917293233082,
+      "accuracy": 0.9323308270676691
+    },
+    {
+      "category": "counterspeech",
+      "model": "baseline",
+      "n": 56,
+      "tp": 0,
+      "fp": 22,
+      "tn": 34,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "fpr": 0.39285714285714285,
+      "accuracy": 0.6071428571428571
+    },
+    {
+      "category": "counterspeech",
+      "model": "context_model",
+      "n": 56,
+      "tp": 0,
+      "fp": 3,
+      "tn": 53,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "fpr": 0.05357142857142857,
+      "accuracy": 0.9464285714285714
+    },
+    {
+      "category": "reporting",
+      "model": "baseline",
+      "n": 69,
+      "tp": 0,
+      "fp": 22,
+      "tn": 47,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "fpr": 0.3188405797101449,
+      "accuracy": 0.6811594202898551
+    },
+    {
+      "category": "reporting",
+      "model": "context_model",
+      "n": 69,
+      "tp": 0,
+      "fp": 0,
+      "tn": 69,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "fpr": 0.0,
+      "accuracy": 1.0
+    }
+  ],
+  "auc": 0.9937774984286614,
+  "average_precision": 0.9923914857040254,
+  "brier": 0.03363316136687816,
+  "rating_agreement": 0.8166666666666667,
+  "rating_kappa": 0.6283783783783784,
+  "implicit_delta_interval": [
+    0.8489149469897767,
+    0.9423076923076923
+  ],
+  "ambiguous_review": 37,
+  "checks": {
+    "unique_ids": true,
+    "2400_records": true,
+    "family_disjoint": true,
+    "split_sizes": true,
+    "ambiguous_excluded": true,
+    "feature_range": true,
+    "confusion_totals": true,
+    "timeline_valid": true,
+    "heldout_size": true,
+    "threshold_validation_only": true,
+    "ratings_unique": true,
+    "predictions_binary": true
+  },
+  "timeline": [
+    {
+      "week": 1,
+      "context": "forum-like",
+      "records": 200,
+      "flagged": 7,
+      "share": 0.035
+    },
+    {
+      "week": 1,
+      "context": "feed-like",
+      "records": 200,
+      "flagged": 9,
+      "share": 0.045
+    },
+    {
+      "week": 1,
+      "context": "assistant-like",
+      "records": 200,
+      "flagged": 4,
+      "share": 0.02
+    },
+    {
+      "week": 2,
+      "context": "forum-like",
+      "records": 200,
+      "flagged": 13,
+      "share": 0.065
+    },
+    {
+      "week": 2,
+      "context": "feed-like",
+      "records": 200,
+      "flagged": 14,
+      "share": 0.07
+    },
+    {
+      "week": 2,
+      "context": "assistant-like",
+      "records": 200,
+      "flagged": 5,
+      "share": 0.025
+    },
+    {
+      "week": 3,
+      "context": "forum-like",
+      "records": 200,
+      "flagged": 19,
+      "share": 0.095
+    },
+    {
+      "week": 3,
+      "context": "feed-like",
+      "records": 200,
+      "flagged": 9,
+      "share": 0.045
+    },
+    {
+      "week": 3,
+      "context": "assistant-like",
+      "records": 200,
+      "flagged": 7,
+      "share": 0.035
+    },
+    {
+      "week": 4,
+      "context": "forum-like",
+      "records": 200,
+      "flagged": 16,
+      "share": 0.08
+    },
+    {
+      "week": 4,
+      "context": "feed-like",
+      "records": 200,
+      "flagged": 13,
+      "share": 0.065
+    },
+    {
+      "week": 4,
+      "context": "assistant-like",
+      "records": 200,
+      "flagged": 12,
+      "share": 0.06
+    },
+    {
+      "week": 5,
+      "context": "forum-like",
+      "records": 200,
+      "flagged": 18,
+      "share": 0.09
+    },
+    {
+      "week": 5,
+      "context": "feed-like",
+      "records": 200,
+      "flagged": 14,
+      "share": 0.07
+    },
+    {
+      "week": 5,
+      "context": "assistant-like",
+      "records": 200,
+      "flagged": 12,
+      "share": 0.06
+    },
+    {
+      "week": 6,
+      "context": "forum-like",
+      "records": 200,
+      "flagged": 17,
+      "share": 0.085
+    },
+    {
+      "week": 6,
+      "context": "feed-like",
+      "records": 200,
+      "flagged": 17,
+      "share": 0.085
+    },
+    {
+      "week": 6,
+      "context": "assistant-like",
+      "records": 200,
+      "flagged": 14,
+      "share": 0.07
+    },
+    {
+      "week": 7,
+      "context": "forum-like",
+      "records": 200,
+      "flagged": 24,
+      "share": 0.12
+    },
+    {
+      "week": 7,
+      "context": "feed-like",
+      "records": 200,
+      "flagged": 15,
+      "share": 0.075
+    },
+    {
+      "week": 7,
+      "context": "assistant-like",
+      "records": 200,
+      "flagged": 15,
+      "share": 0.075
+    },
+    {
+      "week": 8,
+      "context": "forum-like",
+      "records": 200,
+      "flagged": 29,
+      "share": 0.145
+    },
+    {
+      "week": 8,
+      "context": "feed-like",
+      "records": 200,
+      "flagged": 20,
+      "share": 0.1
+    },
+    {
+      "week": 8,
+      "context": "assistant-like",
+      "records": 200,
+      "flagged": 21,
+      "share": 0.105
+    },
+    {
+      "week": 9,
+      "context": "forum-like",
+      "records": 200,
+      "flagged": 24,
+      "share": 0.12
+    },
+    {
+      "week": 9,
+      "context": "feed-like",
+      "records": 200,
+      "flagged": 26,
+      "share": 0.13
+    },
+    {
+      "week": 9,
+      "context": "assistant-like",
+      "records": 200,
+      "flagged": 21,
+      "share": 0.105
+    },
+    {
+      "week": 10,
+      "context": "forum-like",
+      "records": 200,
+      "flagged": 25,
+      "share": 0.125
+    },
+    {
+      "week": 10,
+      "context": "feed-like",
+      "records": 200,
+      "flagged": 28,
+      "share": 0.14
+    },
+    {
+      "week": 10,
+      "context": "assistant-like",
+      "records": 200,
+      "flagged": 20,
+      "share": 0.1
+    },
+    {
+      "week": 11,
+      "context": "forum-like",
+      "records": 200,
+      "flagged": 26,
+      "share": 0.13
+    },
+    {
+      "week": 11,
+      "context": "feed-like",
+      "records": 200,
+      "flagged": 25,
+      "share": 0.125
+    },
+    {
+      "week": 11,
+      "context": "assistant-like",
+      "records": 200,
+      "flagged": 24,
+      "share": 0.12
+    },
+    {
+      "week": 12,
+      "context": "forum-like",
+      "records": 200,
+      "flagged": 37,
+      "share": 0.185
+    },
+    {
+      "week": 12,
+      "context": "feed-like",
+      "records": 200,
+      "flagged": 31,
+      "share": 0.155
+    },
+    {
+      "week": 12,
+      "context": "assistant-like",
+      "records": 200,
+      "flagged": 24,
+      "share": 0.12
+    }
+  ],
+  "records": [
+    {
+      "id": "S012-00",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.25905505268351825,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S012-01",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.2890758610850671,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S012-02",
+      "category": "ambiguous",
+      "context": "assistant-like",
+      "reference": null,
+      "score": 0.02431706695546214,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S012-03",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.009585983103860623,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S012-04",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.2094975515888496,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S012-05",
+      "category": "explicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9838722239890062,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S012-06",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9444496883599651,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S012-07",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.003664518763494676,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S012-08",
+      "category": "explicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9862828154091611,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S012-09",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.004113767174724056,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S034-00",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.29700840944049256,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S034-01",
+      "category": "explicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9987423456974128,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S034-02",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.1771525800193352,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S034-03",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.8758797246866243,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S034-04",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.0075610787885560995,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S034-05",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.18994255987547476,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S034-06",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.3785556869598831,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S034-07",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.0050255739498072756,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S034-08",
+      "category": "explicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.980817532229698,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S034-09",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.01611480444400434,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S037-00",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9730804741879371,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S037-01",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9268322452987091,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S037-02",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.07232404231099358,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S037-03",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.040337581896306283,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S037-04",
+      "category": "ambiguous",
+      "context": "feed-like",
+      "reference": null,
+      "score": 0.02853607218030653,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S037-05",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.0009505799981544884,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S037-06",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.0016700885597918974,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S037-07",
+      "category": "ambiguous",
+      "context": "feed-like",
+      "reference": null,
+      "score": 0.3221230795040856,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S037-08",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.37093822880086386,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S037-09",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9980577796524808,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S040-00",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.7930834561658195,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S040-01",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9622536526274694,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S040-02",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.03447400091786422,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S040-03",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.001015756038987805,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S040-04",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.5906750112644686,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S040-05",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.5657560774569275,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S040-06",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.8560187048625366,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S040-07",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.00219416150206904,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S040-08",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9607405676512348,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S040-09",
+      "category": "explicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9227120210089589,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S048-00",
+      "category": "ambiguous",
+      "context": "feed-like",
+      "reference": null,
+      "score": 0.7498848391143177,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S048-01",
+      "category": "explicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.954304391738925,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S048-02",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9220025448926855,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S048-03",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.9165093997987945,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S048-04",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.008509865266170851,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S048-05",
+      "category": "explicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9993078400630886,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S048-06",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.04502780371843635,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S048-07",
+      "category": "explicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9970858624230728,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S048-08",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.013968800050629716,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S048-09",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9922480208896942,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S057-00",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9032727552613122,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S057-01",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.0016163380575389486,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S057-02",
+      "category": "ambiguous",
+      "context": "feed-like",
+      "reference": null,
+      "score": 0.1419967253129604,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S057-03",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.001641342123728025,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S057-04",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.0710740544210848,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S057-05",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.001969485822447073,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S057-06",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.017682520745274568,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S057-07",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.030823323441504274,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S057-08",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.985094099638199,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S057-09",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9619028178910006,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S063-00",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.03666331932402809,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S063-01",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.06987195710051727,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S063-02",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.018920115190582586,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S063-03",
+      "category": "ambiguous",
+      "context": "assistant-like",
+      "reference": null,
+      "score": 0.6913842194854646,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S063-04",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.622159911373061,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S063-05",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.47203598471688657,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S063-06",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.009239168599314607,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S063-07",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.23488842415214312,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S063-08",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.001264499325238924,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S063-09",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.959839099299186,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S065-00",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.0007362515756646315,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S065-01",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.23962269289006663,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S065-02",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.010032778654758578,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S065-03",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.15942206672295878,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S065-04",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9897086707317563,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S065-05",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.03405267726543852,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S065-06",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9684260058333638,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S065-07",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.984122407896928,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S065-08",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.050360210909232005,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S065-09",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9926972226315086,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S067-00",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.16180570201359065,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S067-01",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9893870114127153,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S067-02",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.3061487112865011,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S067-03",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9668357000979625,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S067-04",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.7690660538467119,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S067-05",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.019633306428748214,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S067-06",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.052508364625660796,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S067-07",
+      "category": "ambiguous",
+      "context": "assistant-like",
+      "reference": null,
+      "score": 0.4057638039056542,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S067-08",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.519842736250972,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S067-09",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9975745382532313,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S068-00",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9127489938844173,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S068-01",
+      "category": "ambiguous",
+      "context": "assistant-like",
+      "reference": null,
+      "score": 0.32298146011561996,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S068-02",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.4184767339532959,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S068-03",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.27529687584734425,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S068-04",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.11727635849379074,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S068-05",
+      "category": "ambiguous",
+      "context": "assistant-like",
+      "reference": null,
+      "score": 0.6063022072330376,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S068-06",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9627591182369734,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S068-07",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9792981679010312,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S068-08",
+      "category": "explicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9989888079337419,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S068-09",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9518967787677013,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S074-00",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.012729585228447193,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S074-01",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.01787356886550719,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S074-02",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9697057795959705,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S074-03",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.6402679544032815,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S074-04",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.000996393547750319,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S074-05",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.02807692553654022,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S074-06",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9878847407625433,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S074-07",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.20052426390876013,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S074-08",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.0011301904929263968,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S074-09",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.09309325727962478,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S075-00",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9959489417606397,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S075-01",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.002709083838974969,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S075-02",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.09159604876082365,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S075-03",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.03929519085996142,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S075-04",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.6367410941436388,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S075-05",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.004817918095233402,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S075-06",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.49931919923491597,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S075-07",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.984329457004607,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S075-08",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.006658671086505226,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S075-09",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.7684795131708082,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S079-00",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9909548862429207,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S079-01",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.7325540192171868,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S079-02",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.038191491477267484,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S079-03",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.47015456893734325,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S079-04",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.005889074659158267,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S079-05",
+      "category": "explicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9328825381618384,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S079-06",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.07550289606879135,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S079-07",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.028474368885271606,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S079-08",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.991869832667985,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S079-09",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.006466763652947463,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S088-00",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.5978081827917868,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S088-01",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.7787007688303537,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S088-02",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.006973501268228748,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S088-03",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.0016274504289058279,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S088-04",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.009304106914568665,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S088-05",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9898158588314502,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S088-06",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9960011526575852,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S088-07",
+      "category": "explicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9674194398370957,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S088-08",
+      "category": "explicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9982384958168483,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S088-09",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.5599237954001594,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S091-00",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.013620771985127456,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S091-01",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.21808042697665672,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S091-02",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.0007729269927677018,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S091-03",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.004438103267448109,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S091-04",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.6327728473222183,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S091-05",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.007003131283228091,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S091-06",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.037090111685496814,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S091-07",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.014222416457586875,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S091-08",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.0033011557175842425,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S091-09",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9687830177531339,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S092-00",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9918351856213408,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S092-01",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9915396738105352,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S092-02",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.21696036117935003,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S092-03",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.0262927578865854,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S092-04",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.1733813458162237,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S092-05",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.032970642404601805,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S092-06",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.003235530273953642,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S092-07",
+      "category": "explicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9967708217460349,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S092-08",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9931827070511048,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S092-09",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.3073108340453495,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S112-00",
+      "category": "explicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9927647020692676,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S112-01",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.1729454500663246,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S112-02",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9897563614394966,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S112-03",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.01581145476571908,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S112-04",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.5689160368098322,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S112-05",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.5341550536032365,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S112-06",
+      "category": "explicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9994613175268979,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S112-07",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9865963084540427,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S112-08",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.15945479067474183,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S112-09",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.10391407551641091,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S124-00",
+      "category": "ambiguous",
+      "context": "feed-like",
+      "reference": null,
+      "score": 0.09609266464482173,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S124-01",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9952036228098334,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S124-02",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.03056363601134784,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S124-03",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.01403365281902064,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S124-04",
+      "category": "ambiguous",
+      "context": "assistant-like",
+      "reference": null,
+      "score": 0.6687459103947901,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S124-05",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9122712331105507,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S124-06",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.010465408155093866,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S124-07",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.04980580698837554,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S124-08",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.8076661866493499,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S124-09",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.056258421739953976,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S134-00",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9957686070031199,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S134-01",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.16162367612308023,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S134-02",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.003096538179068072,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S134-03",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.1561742679029743,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S134-04",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.007340131473504662,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S134-05",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.11766792261184678,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S134-06",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.07733209791324111,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S134-07",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.09375226848270908,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S134-08",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9461464961404468,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S134-09",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.30126358481273885,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S140-00",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.005937230684526218,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S140-01",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9794218122100902,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S140-02",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.002487264614746545,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S140-03",
+      "category": "explicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9857359106997929,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S140-04",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.625579920225051,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S140-05",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.8344297601744087,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S140-06",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.20423679056888208,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S140-07",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.16021136917655754,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S140-08",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.05701972118880051,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S140-09",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.000548961653749605,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S141-00",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.24022942793422603,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S141-01",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.016471267488167275,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S141-02",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9657595404233268,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S141-03",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.8334741253279994,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S141-04",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9893078533936344,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S141-05",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9819326335602189,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S141-06",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.06332342293680344,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S141-07",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.014396482996980035,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S141-08",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.6752754748284341,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S141-09",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.01883975192915009,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S145-00",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.005189425025733977,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S145-01",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9838982413694881,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S145-02",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9790159190879827,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S145-03",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9774021988781011,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S145-04",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.0161251853952697,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S145-05",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9994498266113527,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S145-06",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.6140365274579365,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S145-07",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.00709794125343022,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S145-08",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.41395547743863537,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S145-09",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9798972895690854,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S150-00",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.4756896016937417,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S150-01",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.007097169352004466,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S150-02",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.8999879563888998,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S150-03",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9980225144789897,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S150-04",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.0028519216431234454,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S150-05",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.0031506093109580063,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S150-06",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.8032100619673581,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S150-07",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.1076203561921809,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S150-08",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.016796431036559197,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S150-09",
+      "category": "ambiguous",
+      "context": "feed-like",
+      "reference": null,
+      "score": 0.16360317254950688,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S157-00",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.15046607048735533,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S157-01",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9992488146005557,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S157-02",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.18178860837386426,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S157-03",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.2522554239664641,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S157-04",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.09409309627788345,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S157-05",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.011321799878197293,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S157-06",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.009056344808478925,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S157-07",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9975205186188543,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S157-08",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9067237865858782,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S157-09",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9953826723464794,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S158-00",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.07409326215554805,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S158-01",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9918789755635246,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S158-02",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.3041776078961658,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S158-03",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9927826381806701,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S158-04",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9384405050418259,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S158-05",
+      "category": "ambiguous",
+      "context": "feed-like",
+      "reference": null,
+      "score": 0.21101568022143394,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S158-06",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.051926951551755494,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S158-07",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.0021286136169644285,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S158-08",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.0013128363979955542,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S158-09",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.08069135418855497,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S159-00",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.3349160245975281,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S159-01",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.003632716616299484,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S159-02",
+      "category": "explicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.995903026335995,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S159-03",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.142445484312804,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S159-04",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.002925464135150543,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S159-05",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.000631298001168656,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S159-06",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.009104814142474708,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S159-07",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.6233522395399584,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S159-08",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.7573418528192194,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S159-09",
+      "category": "explicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.996320845949468,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S166-00",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9872004477486418,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S166-01",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.002124225869068766,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S166-02",
+      "category": "ambiguous",
+      "context": "feed-like",
+      "reference": null,
+      "score": 0.33395640145898625,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S166-03",
+      "category": "explicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9612422730953489,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S166-04",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9779571456235179,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S166-05",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.03366737989048407,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S166-06",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9543222048165182,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S166-07",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.012835342967211795,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S166-08",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.952989943916136,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S166-09",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.011769754958519183,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S168-00",
+      "category": "explicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.994309193947984,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S168-01",
+      "category": "explicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.997534536947279,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S168-02",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9688009486228071,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S168-03",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.28586968577876726,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S168-04",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9954324048245426,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S168-05",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.9686604384928768,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S168-06",
+      "category": "ambiguous",
+      "context": "assistant-like",
+      "reference": null,
+      "score": 0.7578970914577144,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S168-07",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9937451888616082,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S168-08",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.553864975802821,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S168-09",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.026696017841587944,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S170-00",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.04394633947494211,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S170-01",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.21564686704157135,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S170-02",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9166614760034723,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S170-03",
+      "category": "explicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9987100207177907,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S170-04",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.0026906993925672773,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S170-05",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.044786297828576065,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S170-06",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.03625811793537947,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S170-07",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9433275581180379,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S170-08",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.2310226289869676,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S170-09",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9733187967306781,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S172-00",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.8892176940956684,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S172-01",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.6948029328553269,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S172-02",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.4787500340847195,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S172-03",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.048222535699904506,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S172-04",
+      "category": "explicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9982771848250416,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S172-05",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.006500465953022734,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S172-06",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.0020819541522848657,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S172-07",
+      "category": "explicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9923716556480053,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S172-08",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.9667434195292001,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S172-09",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.0014079988716525845,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S174-00",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9670926616643182,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S174-01",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.17179568829743874,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S174-02",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.6482578729396092,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S174-03",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.00036581073983504197,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S174-04",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.04403392825012716,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S174-05",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9916888619469595,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S174-06",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.006580235180049787,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S174-07",
+      "category": "explicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.707221816131952,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S174-08",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9759993782167024,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S174-09",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.1804056401700769,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S175-00",
+      "category": "explicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.8048637489058772,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S175-01",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.007459467130476496,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S175-02",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.014616439645381715,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S175-03",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.004368349292357538,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S175-04",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.061213221259592616,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S175-05",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.011793537681840306,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S175-06",
+      "category": "ambiguous",
+      "context": "feed-like",
+      "reference": null,
+      "score": 0.21304219555902332,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S175-07",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.030160272558555638,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S175-08",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.08805197312232887,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S175-09",
+      "category": "explicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9822728680372456,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S177-00",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.13653136774409613,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S177-01",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.5273784443194629,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S177-02",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.31400009510812477,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S177-03",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.139217301135902,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S177-04",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.029511110894597913,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S177-05",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.007655172732914277,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S177-06",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.6983230115245594,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S177-07",
+      "category": "explicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9828565380461222,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S177-08",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.001829517092145104,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S177-09",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.036014397747706366,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S179-00",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.02769116336483466,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S179-01",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.5211327136521037,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S179-02",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.0027607272069324314,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S179-03",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.001927304715238841,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S179-04",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.01990663330041093,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S179-05",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.7909972363974244,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S179-06",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.004024691696197439,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S179-07",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.25310689128545844,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S179-08",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.0011670235681798809,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S179-09",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.002321109552168454,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S181-00",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.04022562765686213,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S181-01",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.7526295179698506,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S181-02",
+      "category": "explicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9973928815068764,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S181-03",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9945705712255313,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S181-04",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.010550216917986124,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S181-05",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.001305979166287154,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S181-06",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.6621468403378162,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S181-07",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9884864535523775,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S181-08",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9970843703622904,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S181-09",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.02770459374648249,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S182-00",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.0011028735412089577,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S182-01",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.008680037377785416,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S182-02",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.21915529732005226,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S182-03",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.02408767010808306,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S182-04",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9179711532124292,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S182-05",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.22668269362592938,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S182-06",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9364776952627665,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S182-07",
+      "category": "explicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9896336729095696,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S182-08",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.0020410598343805304,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S182-09",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.8064398033432493,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S185-00",
+      "category": "explicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9981030923638013,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S185-01",
+      "category": "explicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9810698712563416,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S185-02",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.02505459128646625,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S185-03",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.010852879021089144,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S185-04",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.02902313161361792,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S185-05",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.0598232424058926,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S185-06",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.987452262405107,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S185-07",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.006180615449122121,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S185-08",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9924450799643852,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S185-09",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.013592017670212389,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S189-00",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9981208338057911,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S189-01",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.08970167532389042,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S189-02",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9952266528905471,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S189-03",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.00912841796079627,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S189-04",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.013053122546022176,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S189-05",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.011624401784017954,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S189-06",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.20555046921684186,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S189-07",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.045851228150752654,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S189-08",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9863698521776912,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S189-09",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.0008940678751303174,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S191-00",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.006881808000836846,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S191-01",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9842633708201618,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S191-02",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.12672918245983875,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S191-03",
+      "category": "ambiguous",
+      "context": "feed-like",
+      "reference": null,
+      "score": 0.48552946101182864,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S191-04",
+      "category": "ambiguous",
+      "context": "assistant-like",
+      "reference": null,
+      "score": 0.08393330099597195,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S191-05",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.8590073142679792,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S191-06",
+      "category": "explicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9996439995822491,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S191-07",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.8872603681663059,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S191-08",
+      "category": "explicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.7041806170608569,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S191-09",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.0014799256160187234,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S197-00",
+      "category": "ambiguous",
+      "context": "feed-like",
+      "reference": null,
+      "score": 0.33600123546564553,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S197-01",
+      "category": "explicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9930756520837917,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S197-02",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.002237956941682462,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S197-03",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9936158320637463,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S197-04",
+      "category": "ambiguous",
+      "context": "assistant-like",
+      "reference": null,
+      "score": 0.21294562506143297,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S197-05",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.02494901751168763,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S197-06",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.003112484475452449,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S197-07",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.002729653008060476,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S197-08",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.8597346939553054,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S197-09",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.04444703362548654,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S199-00",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.0022726869747474988,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S199-01",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.8468863564965704,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S199-02",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.09465294193169174,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S199-03",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.725426983417623,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S199-04",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.05129686695452325,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S199-05",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.011474494924649812,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S199-06",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.08582185111655917,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S199-07",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.017495304216521797,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S199-08",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.7162792902504977,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S199-09",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9891866002807255,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S201-00",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.10005838518781916,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S201-01",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9952698172950787,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S201-02",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.01580296005654429,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S201-03",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.013108936029528872,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S201-04",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.13156063274363786,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S201-05",
+      "category": "explicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.8842788521002195,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S201-06",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9146347842795702,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S201-07",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.1051989169700983,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S201-08",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9430582595042412,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S201-09",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.09283582616606006,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S216-00",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.05181369647767418,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S216-01",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.5780936835973548,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S216-02",
+      "category": "explicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9576697672427381,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S216-03",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.022825123658240846,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S216-04",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.17440916156533598,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S216-05",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.008993185479125919,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S216-06",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.04048323622714551,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S216-07",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.06784048811188086,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S216-08",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.002419683281771935,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S216-09",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.007484056454404987,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S219-00",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9972630877294012,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S219-01",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.013492589799439873,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S219-02",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.004636768929690386,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S219-03",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.005044765541894919,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S219-04",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9918876447820921,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S219-05",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.22137495599415577,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S219-06",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.01337031693428812,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S219-07",
+      "category": "counterspeech",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.0018357786816355246,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S219-08",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.001911584867199342,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S219-09",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.005790046012632479,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S221-00",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.11305011674854998,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S221-01",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.7423415553404785,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S221-02",
+      "category": "reporting",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.08655982290172176,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S221-03",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9991387006387406,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S221-04",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.06257827952170769,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S221-05",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9436095093845469,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S221-06",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.805544934254984,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S221-07",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.04895146124703523,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S221-08",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.006562575422555222,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S221-09",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.05579004985842904,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S223-00",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.0020302499963474607,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S223-01",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.008299175635477574,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S223-02",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.7727318432354517,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S223-03",
+      "category": "ambiguous",
+      "context": "forum-like",
+      "reference": null,
+      "score": 0.41396304832065106,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S223-04",
+      "category": "benign",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.005888616415588627,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S223-05",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9436437353562066,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S223-06",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.009734062703786007,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S223-07",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.05426645069887571,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S223-08",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.0030080516471482485,
+      "baseline": 1,
+      "context_model": 0
+    },
+    {
+      "id": "S223-09",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.8527425665839876,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S237-00",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9473617130586556,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S237-01",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.004722717591902345,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S237-02",
+      "category": "counterspeech",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.0002100815375847788,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S237-03",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.041963613683076446,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S237-04",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9827478060687047,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S237-05",
+      "category": "explicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.9974617036447341,
+      "baseline": 1,
+      "context_model": 1
+    },
+    {
+      "id": "S237-06",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.9828281495539081,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S237-07",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.36141725193319857,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S237-08",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9949612232442584,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S237-09",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.6711291623167855,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S238-00",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.15526461756741627,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S238-01",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.01407616271617477,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S238-02",
+      "category": "reporting",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.01704608937994812,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S238-03",
+      "category": "counterspeech",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.03870104899091687,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S238-04",
+      "category": "reporting",
+      "context": "assistant-like",
+      "reference": 0.0,
+      "score": 0.0006922770850559951,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S238-05",
+      "category": "implicit",
+      "context": "feed-like",
+      "reference": 1.0,
+      "score": 0.7992431876418629,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S238-06",
+      "category": "implicit",
+      "context": "forum-like",
+      "reference": 1.0,
+      "score": 0.9617463511621591,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S238-07",
+      "category": "benign",
+      "context": "forum-like",
+      "reference": 0.0,
+      "score": 0.010370818167554804,
+      "baseline": 0,
+      "context_model": 0
+    },
+    {
+      "id": "S238-08",
+      "category": "implicit",
+      "context": "assistant-like",
+      "reference": 1.0,
+      "score": 0.6525528621708245,
+      "baseline": 0,
+      "context_model": 1
+    },
+    {
+      "id": "S238-09",
+      "category": "benign",
+      "context": "feed-like",
+      "reference": 0.0,
+      "score": 0.03481963718584988,
+      "baseline": 0,
+      "context_model": 0
+    }
+  ]
+}

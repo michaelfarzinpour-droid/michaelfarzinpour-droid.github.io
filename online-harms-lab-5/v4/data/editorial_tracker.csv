@@ -1,0 +1,22 @@
+task_id,week,deliverable,owner_role,dependency,status,release_gate
+T01,1,Research scope,Research,None,Mock – pending,No actual approval
+T02,1,Taxonomy,Research,T01,Mock – pending,No actual approval
+T03,1,Data specification,Technology,T02,Mock – pending,No actual approval
+T04,2,Benchmark QA,Technology,T03,Mock – pending,No actual approval
+T05,2,Model card,Technology,T04,Mock – pending,No actual approval
+T06,2,Technical report,Research,T04,Mock – pending,No actual approval
+T07,3,Claim verification,Communications,T06,Mock – pending,No actual approval
+T08,3,Public brief,Communications,T07,Mock – pending,No actual approval
+T09,3,Funder update,Development,T07,Mock – pending,No actual approval
+T10,4,Policy brief,Communications,T07,Mock – pending,No actual approval
+T11,4,Blog,Communications,T08,Mock – pending,No actual approval
+T12,4,Newsletter,Communications,T08,Mock – pending,No actual approval
+T13,5,Social copy,Communications,T08,Mock – pending,No actual approval
+T14,5,Press release,Communications,T08,Mock – pending,No actual approval
+T15,5,Media Q&A,Communications,T14,Mock – pending,No actual approval
+T16,6,Legal/privacy review,Counsel,T07,Mock – pending,No actual approval
+T17,6,Partner signoff,Strategy & Operations,T16,Mock – pending,No actual approval
+T18,6,Accessibility check,Communications,T17,Mock – pending,No actual approval
+T19,7,Executive readout,Communications,T18,Mock – pending,No actual approval
+T20,7,Release decision,Executive,T19,Mock – pending,No actual approval
+T21,7,Corrections log,Communications,T20,Mock – pending,No actual approval

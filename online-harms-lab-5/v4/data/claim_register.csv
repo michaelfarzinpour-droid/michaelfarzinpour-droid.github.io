@@ -1,0 +1,9 @@
+claim_id,claim,evidence,locator,scope,status
+C01,"2,400 synthetic records",outputs/results.json,sizes,Synthetic count,Verified by script
+C02,Implicit recall 6/147 vs 138/147,outputs/slices.csv,implicit,Synthetic only,Verified by script
+C03,Benign false positives 3 vs 9 of 133,outputs/slices.csv,benign,Synthetic only,Verified by script
+C04,37 ambiguous records held out of metrics,outputs/results.json,ambiguous_review,Synthetic review route,Verified by script
+C05,Context can matter in evaluation,S1; S2,background,Literature motivation,Source linked; not causal
+C06,Model reduces real-world harm,None,none,Unsupported,BLOCK
+C07,Timeline proves migration,None,none,Unsupported,BLOCK
+C08,Actual staff signed off,None,none,Unsupported,BLOCK
