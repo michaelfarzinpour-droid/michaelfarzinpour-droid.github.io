@@ -1,0 +1,9 @@
+id,risk,likelihood,impact,owner,mitigation,status
+R01,Pro quota lag,High,High,Supplier lead,Daily pacing and controlled top-up,Open
+R02,Noncomparable panel coverage,Medium,High,Insights,Reconcile denominators and definitions,Open
+R03,Unapproved PII transfer,Low,Critical,Privacy lead,Stop transfer and require DPA,Open
+R04,Overinterpret synthetic results,High,High,Insights,Watermark all exhibits and require real pilot,Open
+R05,Stock promise inaccurate,Medium,High,Fulfillment,Inventory reconciliation before test,Open
+R06,Margin cannibalization,Medium,High,Finance,Contribution sensitivity and holdout,Open
+R07,Model fails out of time,Medium,High,Analytics,Temporal validation and calibration,Open
+R08,Repeated choice task clustering,Medium,Medium,Methods,Cluster bootstrap for actual inference,Open
