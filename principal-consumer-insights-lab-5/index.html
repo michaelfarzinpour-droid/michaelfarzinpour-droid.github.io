@@ -1,0 +1,529 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Principal Consumer Insights Consulting Lab 5.0</title><style>
+:root{--navy:#102c3b;--ink:#173746;--teal:#007a72;--muted:#506671;--line:#d8e2e4;--paper:#f5f8f7;--white:#fff}*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,sans-serif;color:var(--ink);background:var(--paper)}header{background:var(--navy);color:white;padding:40px max(5vw,20px) 30px}header p{max-width:900px;color:#cbe1e1}h1{font-size:clamp(30px,4vw,48px);line-height:1.13;margin:10px 0 16px;max-width:1050px}h2{font-size:25px;margin:0 0 16px}h3{font-size:18px;margin:0 0 8px}.eyebrow{font-size:12px;letter-spacing:.15em;font-weight:750;text-transform:uppercase;color:#81d6c7}.notice{background:#e1efeb;border-left:4px solid var(--teal);padding:14px 18px;font-size:14px}.wrap{max-width:1200px;margin:auto;padding:24px}nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}button,select,input{font:inherit}button,select{border:1px solid var(--line);background:white;color:var(--ink);border-radius:7px;padding:10px 14px;cursor:pointer}button:hover,button:focus-visible{border-color:var(--teal);outline:2px solid #81d6c7;outline-offset:2px}button.active{background:var(--teal);color:white;border-color:var(--teal)}section.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:24px;margin-bottom:20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.stat{border:1px solid var(--line);border-radius:9px;padding:16px;background:#fff}.stat strong{display:block;font-size:27px;letter-spacing:-.04em}.stat small,.sub{color:var(--muted)}.decision{font-weight:750;color:var(--teal);text-transform:uppercase;font-size:13px;letter-spacing:.045em}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:#ebf2f1}svg{width:100%;height:auto;max-height:300px}label{font-weight:650}select{max-width:100%;margin:6px 0 14px}input[type=range]{width:100%;accent-color:var(--teal)}.choices{display:grid;gap:8px}.choices button{text-align:left}.choices button.selected{border:2px solid var(--teal);background:#e1efeb}.feedback{background:#f0f5f4;padding:14px;border-radius:8px;margin:15px 0}.two{display:grid;grid-template-columns:1.5fr 1fr;gap:18px}a{color:var(--teal);text-underline-offset:3px}header a{color:#81d6c7}footer{padding:24px;color:var(--muted);font-size:13px}details{padding:12px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:650}@media(max-width:700px){.wrap{padding:15px}.two{grid-template-columns:1fr}section.panel{padding:17px}}@media print{nav,button,input,select{display:none}body{background:white}}</style></head><body>
+<header><div class="eyebrow">Independent portfolio · Version 5.0 · Michael Farzinpour, PhD</div><h1>Principal Consumer Insights Consulting, Client Advisory &amp; Business Development Lab</h1><p>Five fictional engagements. One integrated research-to-decision workflow: discovery, proposal design, research delivery, commercial discipline, executive storytelling and team coaching.</p></header><main class="wrap"><div class="notice"><strong>Simulation disclosure:</strong> All clients, records, costs, proposals and outcomes are fictional. AI-assisted educational work sample, not commissioned consulting, actual supplier-side experience, revenue or independent AI validation.</div><div class="notice" style="margin-top:12px"><strong>Interactive web edition:</strong> All 24 modules and embedded analytical data are available. Companion datasets, source code, Excel and PowerPoint downloads are not yet hosted here. <a href="RELEASE_NOTES.md">Release notes</a>.</div><nav aria-label="Lab navigation" id="nav"></nav><div id="view"></div></main><footer class="wrap">Independent AI-assisted portfolio demonstration · December 2026 · No affiliation with Prodege or the fictional clients. All metrics are computed from synthetic fixtures or explicit assumptions.</footer><script>
+const RESULTS=[
+  {
+    "id": "C01",
+    "name": "Aster Mobile",
+    "sector": "Consumer technology",
+    "question": "Should a privacy-first phone plan replace the current value-led concept?",
+    "control": "Value-led message",
+    "test": "Privacy-first message",
+    "base": -0.38,
+    "effect": 0.26,
+    "price": 42,
+    "fee": 72000,
+    "field": 24000,
+    "hours": 320,
+    "other": 3500,
+    "days": 35,
+    "action": "Pilot the privacy message in a bounded campaign; measure actual activation.",
+    "risk": "Stated intent is not activation.",
+    "metric": "Purchase intent",
+    "raw": 5000,
+    "valid": 4900,
+    "excluded": 100,
+    "control_n": 2447,
+    "test_n": 2453,
+    "control_rate": 0.45974662852472414,
+    "test_rate": 0.48878923766816146,
+    "lift": 0.029042609143437315,
+    "ci": [
+      0.0010915707015217435,
+      0.056993647585352886
+    ],
+    "adjusted_ci": [
+      -0.007690607123556528,
+      0.06577582541043116
+    ],
+    "p": 0.04169578001301935,
+    "weighted_rate": 0.47411618979286196,
+    "effective_n": 4814.967660700372,
+    "drivers": {
+      "trust": 1.3451662156272843,
+      "value": 1.2854458600326621,
+      "ease": 1.1591203979653375,
+      "aware": 1.2729827032877368
+    },
+    "segments": [
+      {
+        "n": 1381,
+        "intent": 0.5633598841419262,
+        "means": [
+          4.57,
+          2.99,
+          2.28
+        ]
+      },
+      {
+        "n": 1944,
+        "intent": 0.5056584362139918,
+        "means": [
+          2.8,
+          2.94,
+          4.49
+        ]
+      },
+      {
+        "n": 1575,
+        "intent": 0.3574603174603175,
+        "means": [
+          1.91,
+          3.09,
+          1.93
+        ]
+      }
+    ],
+    "agreement": 0.9,
+    "kappa": 0.8666666666666667,
+    "choice_beta": [
+      -2.1025335204488473,
+      0.6102184064840955,
+      0.4775746415694272
+    ],
+    "maxdiff": {
+      "price": 0.08994708994708994,
+      "trust": 0.19072164948453607,
+      "ease": -0.06598984771573604,
+      "features": -0.016216216216216217,
+      "support": -0.19487179487179487
+    },
+    "cost": 56300,
+    "margin": 0.21805555555555556,
+    "qa_counts": {
+      "none": 4900,
+      "duplicate": 25,
+      "speed": 25,
+      "attention": 25,
+      "eligibility": 25
+    },
+    "themes": {
+      "price": 15,
+      "trust": 15,
+      "ease": 15,
+      "features": 15
+    }
+  },
+  {
+    "id": "C02",
+    "name": "Cedar Pantry",
+    "sector": "Packaged goods",
+    "question": "Should a simplified ingredient claim lead the packaging redesign?",
+    "control": "Current packaging",
+    "test": "Simplified ingredient claim",
+    "base": -0.15,
+    "effect": 0.08,
+    "price": 7,
+    "fee": 58000,
+    "field": 19500,
+    "hours": 260,
+    "other": 2500,
+    "days": 28,
+    "action": "Retain the current design until a controlled shelf test validates any lift.",
+    "risk": "Packaging mockups do not capture shelf competition.",
+    "metric": "Purchase intent",
+    "raw": 5000,
+    "valid": 4900,
+    "excluded": 100,
+    "control_n": 2487,
+    "test_n": 2413,
+    "control_rate": 0.5046240450341777,
+    "test_rate": 0.5105677579776212,
+    "lift": 0.005943712943443535,
+    "ci": [
+      -0.02205571608080739,
+      0.03394314196769446
+    ],
+    "adjusted_ci": [
+      -0.030853098160282554,
+      0.042740524047169624
+    ],
+    "p": 0.6773599593264609,
+    "weighted_rate": 0.5082642414643217,
+    "effective_n": 4818.611744583199,
+    "drivers": {
+      "trust": 1.2894967439187832,
+      "value": 1.2743778242789396,
+      "ease": 1.200210865445959,
+      "aware": 1.1516457416089187
+    },
+    "segments": [
+      {
+        "n": 1550,
+        "intent": 0.6141935483870967,
+        "means": [
+          2.94,
+          4.15,
+          4.15
+        ]
+      },
+      {
+        "n": 1962,
+        "intent": 0.46534148827726807,
+        "means": [
+          2.98,
+          3.19,
+          1.61
+        ]
+      },
+      {
+        "n": 1388,
+        "intent": 0.44812680115273773,
+        "means": [
+          2.98,
+          1.43,
+          3.69
+        ]
+      }
+    ],
+    "agreement": 0.9166666666666666,
+    "kappa": 0.8888888888888888,
+    "choice_beta": [
+      -1.956944354605651,
+      0.7825809937272792,
+      0.7439296949209115
+    ],
+    "maxdiff": {
+      "price": 0.14736842105263157,
+      "trust": 0.12371134020618557,
+      "ease": 0.005263157894736842,
+      "features": -0.03723404255319149,
+      "support": -0.23232323232323232
+    },
+    "cost": 45400,
+    "margin": 0.21724137931034482,
+    "qa_counts": {
+      "none": 4900,
+      "duplicate": 25,
+      "speed": 25,
+      "attention": 25,
+      "eligibility": 25
+    },
+    "themes": {
+      "price": 15,
+      "trust": 15,
+      "ease": 15,
+      "features": 15
+    }
+  },
+  {
+    "id": "C03",
+    "name": "Juniper Stream",
+    "sector": "Subscription media",
+    "question": "Should an annual bundle be promoted instead of monthly flexibility?",
+    "control": "Monthly flexibility",
+    "test": "Annual bundle",
+    "base": -0.28,
+    "effect": -0.22,
+    "price": 14,
+    "fee": 66000,
+    "field": 22000,
+    "hours": 290,
+    "other": 3200,
+    "days": 32,
+    "action": "Do not roll out the bundle broadly; explore a targeted retention offer.",
+    "risk": "Intent cannot substitute for churn or subscription records.",
+    "metric": "Subscription intent",
+    "raw": 5000,
+    "valid": 4900,
+    "excluded": 100,
+    "control_n": 2437,
+    "test_n": 2463,
+    "control_rate": 0.47681575707837504,
+    "test_rate": 0.4234673162809582,
+    "lift": -0.05334844079741685,
+    "ci": [
+      -0.08116999841643315,
+      -0.025526883178400555
+    ],
+    "adjusted_ci": [
+      -0.08991149354508846,
+      -0.01678538804974524
+    ],
+    "p": 0.00017104261182602213,
+    "weighted_rate": 0.45119554101461196,
+    "effective_n": 4824.016009770467,
+    "drivers": {
+      "trust": 1.290893305769117,
+      "value": 1.287647226353066,
+      "ease": 1.1565505539802867,
+      "aware": 1.339698606964371
+    },
+    "segments": [
+      {
+        "n": 1503,
+        "intent": 0.4457751164337991,
+        "means": [
+          1.97,
+          4.22,
+          2.67
+        ]
+      },
+      {
+        "n": 1520,
+        "intent": 0.31776315789473686,
+        "means": [
+          2.19,
+          1.6,
+          3.19
+        ]
+      },
+      {
+        "n": 1877,
+        "intent": 0.5604688332445391,
+        "means": [
+          4.42,
+          3.18,
+          3.21
+        ]
+      }
+    ],
+    "agreement": 0.95,
+    "kappa": 0.9333333333333333,
+    "choice_beta": [
+      -1.8864266932536276,
+      0.962334748324468,
+      0.49696371252167315
+    ],
+    "maxdiff": {
+      "price": 0.053475935828877004,
+      "trust": 0.18,
+      "ease": 0.04712041884816754,
+      "features": -0.11458333333333333,
+      "support": -0.1736842105263158
+    },
+    "cost": 51300,
+    "margin": 0.22272727272727272,
+    "qa_counts": {
+      "none": 4900,
+      "duplicate": 25,
+      "speed": 25,
+      "attention": 25,
+      "eligibility": 25
+    },
+    "themes": {
+      "price": 15,
+      "trust": 15,
+      "ease": 15,
+      "features": 15
+    }
+  },
+  {
+    "id": "C04",
+    "name": "Harbor Home",
+    "sector": "Home improvement retail",
+    "question": "Does pickup-ready messaging improve likelihood of choosing the retailer?",
+    "control": "Standard service message",
+    "test": "Pickup-ready message",
+    "base": -0.25,
+    "effect": 0.42,
+    "price": 55,
+    "fee": 81000,
+    "field": 27000,
+    "hours": 350,
+    "other": 4000,
+    "days": 40,
+    "action": "Run a controlled store-level pickup pilot with fulfillment safeguards.",
+    "risk": "Operational availability must be verified before advertising.",
+    "metric": "Store choice intent",
+    "raw": 5000,
+    "valid": 4900,
+    "excluded": 100,
+    "control_n": 2412,
+    "test_n": 2488,
+    "control_rate": 0.4747097844112769,
+    "test_rate": 0.5856109324758842,
+    "lift": 0.11090114806460732,
+    "ci": [
+      0.08311890097078384,
+      0.1386833951584308
+    ],
+    "adjusted_ci": [
+      0.07438975715506303,
+      0.14741253897415163
+    ],
+    "p": 5.120084106892834e-15,
+    "weighted_rate": 0.5322605268771801,
+    "effective_n": 4817.173084959774,
+    "drivers": {
+      "trust": 1.3924087785328472,
+      "value": 1.293742184975804,
+      "ease": 1.1562421809775543,
+      "aware": 1.211362141509117
+    },
+    "segments": [
+      {
+        "n": 1681,
+        "intent": 0.39440809042236763,
+        "means": [
+          1.42,
+          2.77,
+          3.04
+        ]
+      },
+      {
+        "n": 1669,
+        "intent": 0.6662672258837627,
+        "means": [
+          3.72,
+          4.32,
+          3.23
+        ]
+      },
+      {
+        "n": 1550,
+        "intent": 0.5335483870967742,
+        "means": [
+          3.98,
+          1.78,
+          2.7
+        ]
+      }
+    ],
+    "agreement": 0.9166666666666666,
+    "kappa": 0.8888888888888888,
+    "choice_beta": [
+      -1.3026532799209725,
+      0.5800520977799992,
+      0.4298716968986702
+    ],
+    "maxdiff": {
+      "price": 0.10880829015544041,
+      "trust": 0.24598930481283424,
+      "ease": 0.04081632653061224,
+      "features": -0.13989637305699482,
+      "support": -0.2513089005235602
+    },
+    "cost": 62500,
+    "margin": 0.22839506172839505,
+    "qa_counts": {
+      "none": 4900,
+      "duplicate": 25,
+      "speed": 25,
+      "attention": 25,
+      "eligibility": 25
+    },
+    "themes": {
+      "price": 15,
+      "trust": 15,
+      "ease": 15,
+      "features": 15
+    }
+  },
+  {
+    "id": "C05",
+    "name": "Lumen Care",
+    "sector": "Consumer services",
+    "question": "Does an upfront cost explanation improve service consideration?",
+    "control": "Standard description",
+    "test": "Upfront cost explanation",
+    "base": -0.32,
+    "effect": 0.18,
+    "price": 29,
+    "fee": 75000,
+    "field": 25000,
+    "hours": 335,
+    "other": 3500,
+    "days": 36,
+    "action": "Test clearer cost explanations; monitor actual conversion and complaints.",
+    "risk": "A fictional services study is not clinical research.",
+    "metric": "Service consideration",
+    "raw": 5000,
+    "valid": 4900,
+    "excluded": 100,
+    "control_n": 2473,
+    "test_n": 2427,
+    "control_rate": 0.46461787302871005,
+    "test_rate": 0.5055624227441285,
+    "lift": 0.0409445497154185,
+    "ci": [
+      0.012978938498834584,
+      0.06891016093200242
+    ],
+    "adjusted_ci": [
+      0.004192181928003871,
+      0.07769691750283313
+    ],
+    "p": 0.004109356113844027,
+    "weighted_rate": 0.48395984661376423,
+    "effective_n": 4819.375579334487,
+    "drivers": {
+      "trust": 1.3480606888059286,
+      "value": 1.2437095239925215,
+      "ease": 1.1667800523635947,
+      "aware": 1.1345467901263833
+    },
+    "segments": [
+      {
+        "n": 1437,
+        "intent": 0.33194154488517746,
+        "means": [
+          1.84,
+          1.89,
+          2.87
+        ]
+      },
+      {
+        "n": 1636,
+        "intent": 0.5580684596577017,
+        "means": [
+          4.35,
+          2.24,
+          3.31
+        ]
+      },
+      {
+        "n": 1827,
+        "intent": 0.5396825396825397,
+        "means": [
+          2.82,
+          4.45,
+          2.87
+        ]
+      }
+    ],
+    "agreement": 0.9,
+    "kappa": 0.8666666666666667,
+    "choice_beta": [
+      -1.8670797680685118,
+      0.5218259251963813,
+      0.34045195014324053
+    ],
+    "maxdiff": {
+      "price": 0.06842105263157895,
+      "trust": 0.28,
+      "ease": -0.04419889502762431,
+      "features": -0.11229946524064172,
+      "support": -0.19801980198019803
+    },
+    "cost": 58650,
+    "margin": 0.218,
+    "qa_counts": {
+      "none": 4900,
+      "duplicate": 25,
+      "speed": 25,
+      "attention": 25,
+      "eligibility": 25
+    },
+    "themes": {
+      "price": 15,
+      "trust": 15,
+      "ease": 15,
+      "features": 15
+    }
+  }
+];const SCENARIOS=[{"name": "Discovery", "prompt": "Client wants an immediate launch recommendation before the decision criteria are clear.", "options": [{"text": "Define the business decision, primary outcome, practical lift and downstream measurement.", "score": 2, "days": 0, "margin": 0}, {"text": "Ask for a broad consumer survey.", "score": 1, "days": 2, "margin": -1}, {"text": "Promise a winning concept.", "score": 0, "days": 5, "margin": -4}], "rationale": "Aligning the study to a decision prevents expensive but irrelevant findings."}, {"name": "Proposal scope", "prompt": "Account director asks for a proposal before the design and feasibility are settled.", "options": [{"text": "Send a generic methods menu.", "score": 1, "days": 2, "margin": -1}, {"text": "Guarantee significance and leave scope open.", "score": 0, "days": 5, "margin": -4}, {"text": "Document scope, sample, exclusions, deliverables, assumptions and change control.", "score": 2, "days": 0, "margin": 0}], "rationale": "A credible proposal ties each research activity to a decision, not a guaranteed outcome."}, {"name": "Sales pitch", "prompt": "Sales wants to claim the project will generate revenue.", "options": [{"text": "Claim guaranteed revenue uplift.", "score": 0, "days": 5, "margin": -4}, {"text": "Frame value as decision risk reduction; offer a base design and optional validation.", "score": 2, "days": 0, "margin": 0}, {"text": "Lead with the largest synthetic lift.", "score": 1, "days": 2, "margin": -1}], "rationale": "The research cannot establish revenue; sell the decision framework and evidence quality."}, {"name": "Pricing & margin", "prompt": "The client asks for a 10% discount while preserving all work.", "options": [{"text": "Recalculate contribution margin and offer an explicitly scoped alternative.", "score": 2, "days": 0, "margin": 0}, {"text": "Discount without recalculating cost.", "score": 1, "days": 2, "margin": -1}, {"text": "Remove QA without telling the client.", "score": 0, "days": 5, "margin": -4}], "rationale": "Protect method quality and use transparent scope trade-offs."}, {"name": "Quantitative design", "prompt": "The sponsor wants five outcomes and a winner on any significant comparison.", "options": [{"text": "Test everything and select the largest effect.", "score": 1, "days": 2, "margin": -1}, {"text": "Treat preference as guaranteed sales.", "score": 0, "days": 5, "margin": -4}, {"text": "Predefine the primary intent contrast, a 3-point practical threshold and multiplicity strategy.", "score": 2, "days": 0, "margin": 0}], "rationale": "Separate statistical and practical significance; guard against selective reporting."}, {"name": "Qualitative research", "prompt": "A compelling scripted quote contradicts the quantitative trend.", "options": [{"text": "Delete the inconvenient excerpt.", "score": 0, "days": 5, "margin": -4}, {"text": "Investigate the discrepancy and report it as a hypothesis, not prevalence.", "score": 2, "days": 0, "margin": 0}, {"text": "Use the quote as a representative statistic.", "score": 1, "days": 2, "margin": -1}], "rationale": "Qualitative evidence explains possible mechanisms; the scripted excerpts are not observed testimony."}, {"name": "Sampling & panels", "prompt": "A quota cell is slow and the client asks to broaden eligibility.", "options": [{"text": "Discuss feasible quota alternatives and document implications before approval.", "score": 2, "days": 0, "margin": 0}, {"text": "Quietly change target eligibility.", "score": 1, "days": 2, "margin": -1}, {"text": "Replace missing respondents with generated records.", "score": 0, "days": 5, "margin": -4}], "rationale": "Nonprobability panels and weighting cannot justify population representativeness."}, {"name": "Fraud & quality", "prompt": "A seeded batch contains duplicate IDs, speeders, failed checks and ineligible rows.", "options": [{"text": "Delete all low-intent answers.", "score": 1, "days": 2, "margin": -1}, {"text": "Ignore problems to meet sample size.", "score": 0, "days": 5, "margin": -4}, {"text": "Apply prespecified flags, retain an audit trail and reconcile sample counts.", "score": 2, "days": 0, "margin": 0}], "rationale": "Outcome-blind exclusions protect integrity; flagged records are not proof of real fraud."}, {"name": "Concurrent delivery", "prompt": "Two proposals need review while the fieldwork team reports a quota gap.", "options": [{"text": "Promise all deadlines without checking capacity.", "score": 0, "days": 5, "margin": -4}, {"text": "Prioritize the quality gate, assign owners and communicate revised milestones.", "score": 2, "days": 0, "margin": 0}, {"text": "Give every request equal urgency.", "score": 1, "days": 2, "margin": -1}], "rationale": "A visible dependency and capacity review protects delivery quality."}, {"name": "AI validation", "prompt": "Mock AI labels are available for a qualitative readout.", "options": [{"text": "Compare against reference coding, adjudicate errors and keep human sign-off.", "score": 2, "days": 0, "margin": 0}, {"text": "Publish the themes because the agreement is high.", "score": 1, "days": 2, "margin": -1}, {"text": "Upload confidential client data to an unapproved tool.", "score": 0, "days": 5, "margin": -4}], "rationale": "The simulated agreement is not evidence of a live model’s accuracy."}, {"name": "Executive storytelling", "prompt": "The client wants the statistically significant result in the headline.", "options": [{"text": "Lead with p-values alone.", "score": 1, "days": 2, "margin": -1}, {"text": "Claim the concept caused real purchases.", "score": 0, "days": 5, "margin": -4}, {"text": "State the decision, effect, uncertainty, practical threshold and next step.", "score": 2, "days": 0, "margin": 0}], "rationale": "Evidence must connect to the business question without overstating intent."}, {"name": "Objection handling", "prompt": "The client asks why a weak or negative result cannot be called a win.", "options": [{"text": "Hide the negative comparison.", "score": 0, "days": 5, "margin": -4}, {"text": "Explain the interval and decision threshold; propose a bounded next test.", "score": 2, "days": 0, "margin": 0}, {"text": "Change the primary outcome after seeing results.", "score": 1, "days": 2, "margin": -1}], "rationale": "A trusted advisor protects credibility even when evidence challenges the desired outcome."}, {"name": "Analyst coaching", "prompt": "A junior analyst reports a percentage-point difference as percent growth.", "options": [{"text": "Coach using the denominator, independent recalculation and documented sign-off.", "score": 2, "days": 0, "margin": 0}, {"text": "Fix the slide silently.", "score": 1, "days": 2, "margin": -1}, {"text": "Publicly blame the analyst.", "score": 0, "days": 5, "margin": -4}], "rationale": "Coaching should build capability and prevent repeated errors."}, {"name": "Retention & expansion", "prompt": "The client asks what research to buy next.", "options": [{"text": "Pitch the most expensive package regardless of need.", "score": 1, "days": 2, "margin": -1}, {"text": "Claim a renewal has already been secured.", "score": 0, "days": 5, "margin": -4}, {"text": "Recommend a targeted follow-up only where uncertainty or execution risk warrants it.", "score": 2, "days": 0, "margin": 0}], "rationale": "Expansion must be contingent on value and feasibility; no actual sale occurred."}, {"name": "Executive presentation", "prompt": "An executive requests a go/no-go decision in five minutes.", "options": [{"text": "Recommend universal rollout regardless of uncertainty.", "score": 0, "days": 5, "margin": -4}, {"text": "Use the decision rule, business guardrails and a clear owner/measurement plan.", "score": 2, "days": 0, "margin": 0}, {"text": "Present all analysis tables without a decision.", "score": 1, "days": 2, "margin": -1}], "rationale": "A principal consultant makes uncertainty usable and specifies the next action."}, {"name": "Competitive RFP", "prompt": "A competitor bids 20% less. Procurement asks for your best price and identical scope.", "options": [{"text": "Show a lean option that preserves the primary decision and transparent QA; price optional qualitative depth separately.", "score": 2, "days": 0, "margin": 0}, {"text": "Match the competitor without checking direct margin.", "score": 0, "days": 5, "margin": -4}, {"text": "Offer a discount conditional on fewer review rounds but leave sample feasibility unresolved.", "score": 1, "days": 2, "margin": -1}], "rationale": "Separate scope, methodological safeguards and price; do not promise a winning outcome."}, {"name": "Panel feasibility", "prompt": "Incidence is half the assumption after soft launch. The client insists on the original deadline.", "options": [{"text": "Replace hard-to-reach respondents with easier completes without disclosure.", "score": 0, "days": 5, "margin": -4}, {"text": "Raise incentives without first investigating screen-out reasons.", "score": 1, "days": 2, "margin": -1}, {"text": "Pause, recalculate required starts and blend vetted sources; negotiate timeline or target revision.", "score": 2, "days": 0, "margin": 0}], "rationale": "Verify incidence and quality before changing recruitment; obtain written scope approval."}, {"name": "Power and practical significance", "prompt": "An executive demands a definitive 3 pp answer from an underpowered survey.", "options": [{"text": "Report the point estimate and ask for a later test without explaining power.", "score": 1, "days": 2, "margin": -1}, {"text": "Explain MDE and uncertainty; propose a larger or more targeted test with budget and timeline implications.", "score": 2, "days": 0, "margin": 0}, {"text": "Promise significance if a favorable subgroup is selected.", "score": 0, "days": 5, "margin": -4}], "rationale": "Predefine endpoints, familywise error and practical threshold before expanding the study."}, {"name": "Preference holdout challenge", "prompt": "A choice model outperforms chance in training but generalization is unknown.", "options": [{"text": "Separate train and holdout tasks, compare log loss to a naive baseline, state limitations.", "score": 2, "days": 0, "margin": 0}, {"text": "Present training accuracy as expected market share.", "score": 0, "days": 5, "margin": -4}, {"text": "Report holdout accuracy but ignore calibration and baseline.", "score": 1, "days": 2, "margin": -1}], "rationale": "A held-out synthetic task tests internal generalization only; never infer observed purchase share."}, {"name": "Segmentation stability", "prompt": "Two separately trained cluster solutions disagree on common holdout records.", "options": [{"text": "Rename all clusters as proven personas and send targeting lists.", "score": 0, "days": 5, "margin": -4}, {"text": "Show clusters as exploratory but retain precise targeting forecasts.", "score": 1, "days": 2, "margin": -1}, {"text": "Avoid operational persona targeting; investigate scaling, k, stability and external validation.", "score": 2, "days": 0, "margin": 0}], "rationale": "Low ARI undermines segment reproducibility; prefer robust measured attributes for now."}, {"name": "Conflicting qualitative evidence", "prompt": "Quantitative lift is positive, but scripted excerpts reveal price and trust tensions.", "options": [{"text": "Summarize only the dominant theme and acknowledge limitations.", "score": 1, "days": 2, "margin": -1}, {"text": "Use a joint display, preserve disconfirming evidence and design a real follow-up interview protocol.", "score": 2, "days": 0, "margin": 0}, {"text": "Treat the excerpts as proof of the causal mechanism.", "score": 0, "days": 5, "margin": -4}], "rationale": "Mixed-methods triangulation generates hypotheses; these excerpts are scripted, not independent evidence."}, {"name": "Pressure to omit negative results", "prompt": "A sponsor requests removing an unfavorable result from the board presentation.", "options": [{"text": "Keep the finding and uncertainty, offer a bounded alternative, escalate integrity concerns if pressure persists.", "score": 2, "days": 0, "margin": 0}, {"text": "Remove the result to protect the account.", "score": 0, "days": 5, "margin": -4}, {"text": "Move it to an appendix without an explicit summary.", "score": 1, "days": 2, "margin": -1}], "rationale": "Protect the client from decision risk while maintaining a traceable, complete account."}, {"name": "Corrective analyst coaching", "prompt": "A junior analyst used an unapproved filter and the final readout is due tomorrow.", "options": [{"text": "Fix the file silently and publish on schedule.", "score": 0, "days": 5, "margin": -4}, {"text": "Delay delivery but provide no learning or review plan.", "score": 1, "days": 2, "margin": -1}, {"text": "Freeze delivery, pair on a reproducible correction, document impact, assign reviewer and coach privately.", "score": 2, "days": 0, "margin": 0}], "rationale": "Separate correction from coaching; verify all affected outputs and obtain sign-off."}, {"name": "Account expansion and negotiation", "prompt": "A client requests a free tracking wave after an inconclusive study.", "options": [{"text": "Offer a discount without confirming the decision, staffing or margin.", "score": 1, "days": 2, "margin": -1}, {"text": "Offer a separately scoped validation wave with success criteria, cost and approval gate; do not oversell.", "score": 2, "days": 0, "margin": 0}, {"text": "Promise free work and guaranteed business lift.", "score": 0, "days": 5, "margin": -4}], "rationale": "Retention follows trust and value; forecast opportunities probabilistically, not as booked revenue."}];const CHECKS=[{"check": "25,000 raw records", "passed": true}, {"check": "300 scripted excerpts", "passed": true}, {"check": "2,000 independent paired-choice tasks", "passed": true}, {"check": "1,200 MaxDiff tasks", "passed": true}, {"check": "QA matches seeded defect labels", "passed": true}, {"check": "500 disjoint exclusions", "passed": true}, {"check": "Clean respondent IDs unique", "passed": true}, {"check": "Choice outcomes binary", "passed": true}, {"check": "MaxDiff choices distinct and offered", "passed": true}, {"check": "C01 SQL valid count reconciles", "passed": true}, {"check": "C01 SQL arm means reconcile", "passed": true}, {"check": "C01 weights match targets", "passed": true}, {"check": "C01 segment counts reconcile", "passed": true}, {"check": "C01 finite estimated choice coefficients", "passed": true}, {"check": "C02 SQL valid count reconciles", "passed": true}, {"check": "C02 SQL arm means reconcile", "passed": true}, {"check": "C02 weights match targets", "passed": true}, {"check": "C02 segment counts reconcile", "passed": true}, {"check": "C02 finite estimated choice coefficients", "passed": true}, {"check": "C03 SQL valid count reconciles", "passed": true}, {"check": "C03 SQL arm means reconcile", "passed": true}, {"check": "C03 weights match targets", "passed": true}, {"check": "C03 segment counts reconcile", "passed": true}, {"check": "C03 finite estimated choice coefficients", "passed": true}, {"check": "C04 SQL valid count reconciles", "passed": true}, {"check": "C04 SQL arm means reconcile", "passed": true}, {"check": "C04 weights match targets", "passed": true}, {"check": "C04 segment counts reconcile", "passed": true}, {"check": "C04 finite estimated choice coefficients", "passed": true}, {"check": "C05 SQL valid count reconciles", "passed": true}, {"check": "C05 SQL arm means reconcile", "passed": true}, {"check": "C05 weights match targets", "passed": true}, {"check": "C05 segment counts reconcile", "passed": true}, {"check": "C05 finite estimated choice coefficients", "passed": true}, {"check": "500 combined scripted excerpts", "passed": true}, {"check": "Unique combined excerpt IDs", "passed": true}, {"check": "200 additional excerpts have no mock AI label", "passed": true}, {"check": "30 unique model-coded excerpts", "passed": true}, {"check": "Model labels in codebook", "passed": true}, {"check": "C01 MDE finite and positive", "passed": true}, {"check": "C01 target sample positive", "passed": true}, {"check": "C01 choice train and holdout disjoint", "passed": true}, {"check": "C01 holdout counts reconcile", "passed": true}, {"check": "C01 holdout predicted probabilities finite", "passed": true}, {"check": "C01 holdout log losses finite", "passed": true}, {"check": "C01 cluster training and holdout disjoint", "passed": true}, {"check": "C01 cluster agreement in valid range", "passed": true}, {"check": "C01 stricter duration retains no more rows", "passed": true}, {"check": "C01 100 combined excerpts", "passed": true}, {"check": "C01 feasibility expected yield reaches target", "passed": true}, {"check": "C01 modeled panel allocation sums to 1", "passed": true}, {"check": "C02 MDE finite and positive", "passed": true}, {"check": "C02 target sample positive", "passed": true}, {"check": "C02 choice train and holdout disjoint", "passed": true}, {"check": "C02 holdout counts reconcile", "passed": true}, {"check": "C02 holdout predicted probabilities finite", "passed": true}, {"check": "C02 holdout log losses finite", "passed": true}, {"check": "C02 cluster training and holdout disjoint", "passed": true}, {"check": "C02 cluster agreement in valid range", "passed": true}, {"check": "C02 stricter duration retains no more rows", "passed": true}, {"check": "C02 100 combined excerpts", "passed": true}, {"check": "C02 feasibility expected yield reaches target", "passed": true}, {"check": "C02 modeled panel allocation sums to 1", "passed": true}, {"check": "C03 MDE finite and positive", "passed": true}, {"check": "C03 target sample positive", "passed": true}, {"check": "C03 choice train and holdout disjoint", "passed": true}, {"check": "C03 holdout counts reconcile", "passed": true}, {"check": "C03 holdout predicted probabilities finite", "passed": true}, {"check": "C03 holdout log losses finite", "passed": true}, {"check": "C03 cluster training and holdout disjoint", "passed": true}, {"check": "C03 cluster agreement in valid range", "passed": true}, {"check": "C03 stricter duration retains no more rows", "passed": true}, {"check": "C03 100 combined excerpts", "passed": true}, {"check": "C03 feasibility expected yield reaches target", "passed": true}, {"check": "C03 modeled panel allocation sums to 1", "passed": true}, {"check": "C04 MDE finite and positive", "passed": true}, {"check": "C04 target sample positive", "passed": true}, {"check": "C04 choice train and holdout disjoint", "passed": true}, {"check": "C04 holdout counts reconcile", "passed": true}, {"check": "C04 holdout predicted probabilities finite", "passed": true}, {"check": "C04 holdout log losses finite", "passed": true}, {"check": "C04 cluster training and holdout disjoint", "passed": true}, {"check": "C04 cluster agreement in valid range", "passed": true}, {"check": "C04 stricter duration retains no more rows", "passed": true}, {"check": "C04 100 combined excerpts", "passed": true}, {"check": "C04 feasibility expected yield reaches target", "passed": true}, {"check": "C04 modeled panel allocation sums to 1", "passed": true}, {"check": "C05 MDE finite and positive", "passed": true}, {"check": "C05 target sample positive", "passed": true}, {"check": "C05 choice train and holdout disjoint", "passed": true}, {"check": "C05 holdout counts reconcile", "passed": true}, {"check": "C05 holdout predicted probabilities finite", "passed": true}, {"check": "C05 holdout log losses finite", "passed": true}, {"check": "C05 cluster training and holdout disjoint", "passed": true}, {"check": "C05 cluster agreement in valid range", "passed": true}, {"check": "C05 stricter duration retains no more rows", "passed": true}, {"check": "C05 100 combined excerpts", "passed": true}, {"check": "C05 feasibility expected yield reaches target", "passed": true}, {"check": "C05 modeled panel allocation sums to 1", "passed": true}, {"check": "12 unique commercial opportunities", "passed": true}, {"check": "Probabilities in bounds", "passed": true}, {"check": "All pipeline fees exceed direct cost at base", "passed": true}, {"check": "Expected fee no greater than nominal", "passed": true}, {"check": "24 closed bid fixtures reconcile", "passed": true}, {"check": "Win and loss both represented", "passed": true}];
+let tab='Executive overview',ci=0,mi=0,answers={},discount=0,extra=0,overrun=0,rate=90;const tabs=['Executive overview','Research workbench','Commercial desk','Advisory simulator','Advanced consulting','Methods & files'];const el=id=>document.getElementById(id);const p=x=>(100*x).toFixed(2)+'%';const pp=x=>(x>=0?'+':'')+(100*x).toFixed(2)+' pp';const money=x=>x.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});const decision=x=>x.adjusted_ci[0]>=.03?'Advance to bounded field pilot':x.adjusted_ci[1]<0?'Do not advance broadly':'Validate / do not claim a win';const card=(k,v,s='')=>`<div class="stat"><small>${k}</small><strong>${v}</strong><small>${s}</small></div>`;const table=(heads,rows)=>`<div class="scroll"><table><thead><tr>${heads.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;const selector=()=>`<label for="case">Fictional client engagement</label><br><select id="case" onchange="ci=+this.value;render()">${RESULTS.map((x,i)=>`<option value="${i}" ${ci===i?'selected':''}>${x.id} · ${x.name} — ${x.sector}</option>`).join('')}</select>`;const panel=(title,body)=>`<section class="panel"><h2>${title}</h2>${body}</section>`;
+function forest(){let xmin=-.12,xmax=.18, left=170, width=580, X=x=>left+(x-xmin)/(xmax-xmin)*width;let lines=`<line x1="${X(0)}" x2="${X(0)}" y1="20" y2="240" stroke="#506671" stroke-dasharray="4 4"/><line x1="${X(.03)}" x2="${X(.03)}" y1="20" y2="240" stroke="#bc7842" stroke-dasharray="4 4"/>`;RESULTS.forEach((x,i)=>{let y=37+i*42;lines+=`<text x="5" y="${y+5}" font-size="15" fill="#173746">${x.name}</text><line x1="${X(x.adjusted_ci[0])}" x2="${X(x.adjusted_ci[1])}" y1="${y}" y2="${y}" stroke="#007a72" stroke-width="3"/><circle cx="${X(x.lift)}" cy="${y}" r="5" fill="#007a72"/><text x="${X(x.adjusted_ci[1])+9}" y="${y+5}" font-size="12" fill="#173746">${pp(x.lift)}</text>`});[-.1,-.05,0,.05,.10,.15].forEach(v=>lines+=`<text x="${X(v)}" y="261" text-anchor="middle" font-size="12" fill="#506671">${v*100} pp</text>`);return `<svg viewBox="0 0 850 280" role="img" aria-label="Forest plot of five synthetic concept effects with adjusted confidence intervals; see data table below">${lines}</svg>`}
+function overview(){return panel('Portfolio at a glance',`<div class="grid">${card('Raw survey records','25,000','5 fictional studies')}${card('Eligible records','24,500','500 seeded exclusions')}${card('Scripted qualitative excerpts','500','300 original + 200 scripted trade-offs')}${card('Executed assertions',CHECKS.length+'/'+CHECKS.length,'Python, SQL and V5 validation')}</div>`)+panel('Executive decision portfolio',`<p>Advance only to a bounded field pilot when the familywise 95% interval lower bound is at least +3 pp. Negative upper bound: do not advance broadly. Otherwise validate.</p>${forest()}<p class="sub">Gray line: zero effect. Amber line: +3 pp practical threshold. Intervals adjusted for five comparisons.</p>${table(['Client','Control','Test','Lift','Adjusted interval','Recommendation'],RESULTS.map(x=>[x.name,p(x.control_rate),p(x.test_rate),pp(x.lift),pp(x.adjusted_ci[0])+' to '+pp(x.adjusted_ci[1]),decision(x)]))}<p><strong>Senior advisory takeaway:</strong> Harbor Home clears the pilot gate; Juniper Stream does not support broad advancement. Other studies remain uncertain against the practical threshold. No modeled intent establishes actual purchases.</p>`)}
+function research(){let x=RESULTS[ci];return panel('Research design and decision',selector()+`<h3>${x.question}</h3><div class="grid">${card('Control',p(x.control_rate),x.control+' · n='+x.control_n)}${card('Test',p(x.test_rate),x.test+' · n='+x.test_n)}${card('Absolute lift',pp(x.lift),pp(x.adjusted_ci[0])+' to '+pp(x.adjusted_ci[1]))}${card('Age-standardized intent',p(x.weighted_rate),'Illustrative targets; effective n '+Math.round(x.effective_n))}</div><p class="decision">${decision(x)}</p><p>${x.action} ${x.risk}</p>`)+panel('Sampling & quality',table(['QA status','Records'],Object.entries(x.qa_counts).map(([k,v])=>[k,v]))+`<p>Outcome-blind quality rules: first duplicate retained, exclude under 90 seconds, failed attention or ineligibility. Raw age quotas 30/40/30; hypothetical weighting targets 35/40/25. No real panel or population inference.</p>`)+panel('Exploratory drivers and segmentation',table(['Predictor','Odds ratio'],Object.entries(x.drivers).map(([k,v])=>[k,v.toFixed(2)]))+table(['Cluster','n','Intent','Trust / value / ease centroids'],x.segments.map((s,i)=>[i+1,s.n,p(s.intent),s.means.join(' / ')]))+`<p class="sub">Conditional associations and exploratory K-means; no causal driver inference; see V5 internal stability checks, not external validation.</p>`)+panel('Preference research',table(['Paired-choice coefficient','Estimate'],['Normalized price difference','Feature difference','Support difference'].map((k,i)=>[k,x.choice_beta[i].toFixed(3)]))+table(['MaxDiff item','Normalized best–worst score'],Object.entries(x.maxdiff).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[k,v.toFixed(3)]))+`<p class="sub">400 independent paired-choice tasks and 240 MaxDiff tasks per case; no opt-out, actual willingness-to-pay or calibrated shares.</p>`)+panel('Qualitative synthesis & mock AI review',`<div class="grid">${card('Mock label agreement',p(x.agreement),'60 scripted excerpts')}${card('Cohen’s kappa',x.kappa.toFixed(2),'Fixture reconciliation')}</div>${table(['Reference theme','Scripted excerpts'],Object.entries(x.themes))}<p>Equal theme counts are seeded, not observed prevalence. Review mismatches, adjudicate coding, then require human approval before publishing any themes.</p>`)}
+function commercial(){let x=RESULTS[ci];let fee=x.fee*(1-discount/100),cost=x.field*(1+overrun/100)+(x.hours+extra)*rate+x.other,margin=(fee-cost)/fee;return panel('Proposal economics',selector()+`<p>${x.question}</p><div class="two"><div><label for="discount">Discount: <span id="dv">${discount}%</span></label><input id="discount" type="range" min="0" max="25" step="1" value="${discount}" oninput="discount=+this.value;refreshEconomics()"><label for="extra">Additional labor hours: <span id="ev">${extra}</span></label><input id="extra" type="range" min="0" max="150" step="5" value="${extra}" oninput="extra=+this.value;refreshEconomics()"><label for="overrun">Fieldwork cost overrun: <span id="ov">${overrun}%</span></label><input id="overrun" type="range" min="0" max="30" step="1" value="${overrun}" oninput="overrun=+this.value;refreshEconomics()"><label for="rate">Direct hourly labor cost: <span id="rv">${money(rate)}</span></label><input id="rate" type="range" min="60" max="150" step="5" value="${rate}" oninput="rate=+this.value;refreshEconomics()"></div><div id="econ"></div></div><button onclick="discount=0;extra=0;overrun=0;rate=90;render()">Reset assumptions</button><p class="sub">20% modeled contribution target. Direct costs only; excludes overhead, commission, taxes. No actual pricing or revenue.</p>`)+panel('Portfolio capacity & proposal pipeline',table(['Fictional engagement','Base fee','Base cost','Margin','Labor hours','Days'],RESULTS.map(y=>[y.name,money(y.fee),money(y.cost),p(y.margin),y.hours,y.days]))+`<p>Total base labor: ${RESULTS.reduce((a,b)=>a+b.hours,0)} hours. Illustrative six-week capacity: 5 staff × 30 billable hours × 6 weeks = 900 hours. Stagger starts, prioritize quality gates and do not commit all work simultaneously without additional capacity.</p>`)+panel('Pitch and scope control',`<p>Pitch decision risk reduction, not guaranteed return. Offer a bounded research scope, separate optional follow-up, documented assumptions, and a written change order when cost or timing changes.</p><p>Case proposal: <a data-unhosted="deliverables/proposal_${x.id}.md" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none" download>Download fictional proposal</a>.</p>`)}
+function refreshEconomics(){let x=RESULTS[ci],fee=x.fee*(1-discount/100),cost=x.field*(1+overrun/100)+(x.hours+extra)*rate+x.other,m=(fee-cost)/fee;el('dv').textContent=discount+'%';el('ev').textContent=extra;el('ov').textContent=overrun+'%';el('rv').textContent=money(rate);el('econ').innerHTML=card('Adjusted fee',money(fee))+card('Direct contribution',money(fee-cost),p(m)+' margin')+`<p class="decision">${m>=.2?'Within illustrative target':'Below target — rescope or renegotiate'}</p>`;}
+function simulator(){let s=SCENARIOS[mi],chosen=answers[mi],score=Object.entries(answers).reduce((a,[i,j])=>a+SCENARIOS[i].options[j].score,0),days=Object.entries(answers).reduce((a,[i,j])=>a+SCENARIOS[i].options[j].days,0),margin=Object.entries(answers).reduce((a,[i,j])=>a+SCENARIOS[i].options[j].margin,0);return panel('24-module advisory simulator',`<div class="grid">${card('Decisions completed',Object.keys(answers).length+'/'+SCENARIOS.length)}${card('Judgment score',score+'/'+(SCENARIOS.length*2),'Illustrative rubric')}${card('Modeled delay',days+' days','Scenario points, not forecast')}${card('Margin impact',margin+' pp','Illustrative cumulative impact')}</div><label for="module">Select module</label><br><select id="module" onchange="mi=+this.value;render()">${SCENARIOS.map((v,i)=>`<option value="${i}" ${i===mi?'selected':''}>${i+1}. ${v.name}${answers[i]!==undefined?' ✓':''}</option>`).join('')}</select><h3>${mi+1}. ${s.name}</h3><p>${s.prompt}</p><div class="choices">${s.options.map((o,j)=>`<button class="${chosen===j?'selected':''}" aria-pressed="${chosen===j}" onclick="answers[mi]=${j};render()">${String.fromCharCode(65+j)}. ${o.text}</button>`).join('')}</div>${chosen!==undefined?`<div class="feedback"><strong>${s.options[chosen].score===2?'Preferred response':s.options[chosen].score===1?'Partial response':'High-risk response'} · ${s.options[chosen].score}/2</strong><p>${s.rationale}</p><p>Illustrative consequence: +${s.options[chosen].days} days; ${s.options[chosen].margin} pp contribution margin.</p></div>`:''}<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><button ${mi===0?'disabled':''} onclick="mi--;render()">Previous</button><button ${mi===SCENARIOS.length-1?'disabled':''} onclick="mi++;render()">Next module</button><button onclick="downloadDecisions()">Export decisions (CSV)</button><button onclick="answers={};mi=0;render()">Reset simulator</button></div>`)}
+function downloadDecisions(){let rows=[['module','option','score','delay_days','margin_pp'],...Object.entries(answers).map(([i,j])=>[SCENARIOS[i].name,j+1,SCENARIOS[i].options[j].score,SCENARIOS[i].options[j].days,SCENARIOS[i].options[j].margin])];let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([rows.map(r=>r.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\n')],{type:'text/csv'}));a.download='advisory_decisions_'+new Date().toISOString().replaceAll(':','-')+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function methods(){return panel('Methods, instruments and reproducibility',`<p>The interactive web edition includes all embedded dashboard data. The following companion files are listed for reference and are not yet hosted. The finalized local ZIP contains the full set.</p>${table(['Artifact','Purpose'],[['<a data-unhosted="deliverables/methodology_and_strategy.md" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">Methodology and strategy report</a>','Decision criteria, findings, limitations'],['<a data-unhosted="deliverables/research_instruments_and_coaching.md" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">Instruments and coaching playbook</a>','Questionnaire, qualitative guide, codebook, mentorship'],['<a data-unhosted="deliverables/data_dictionary.md" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">Data dictionary</a>','Field definitions'],['<a data-unhosted="data/surveys.csv" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none" download>Survey fixtures</a>','25,000 rows'],['<a data-unhosted="data/qualitative.csv" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none" download>Qualitative fixtures</a>','300 original excerpts'],['<a data-unhosted="data/paired_choice.csv" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none" download>Paired-choice tasks</a>','2,000 tasks'],['<a data-unhosted="data/maxdiff.csv" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none" download>MaxDiff tasks</a>','1,200 tasks'],['<a data-unhosted="analysis/generate.py" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">Generator</a> · <a data-unhosted="analysis/analyze.py" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">Python analysis</a> · <a data-unhosted="analysis/summary.sql" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">SQL</a> · <a data-unhosted="analysis/crosscheck.R" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">R companion</a>','Reproduce synthetic data and analysis'],['<a data-unhosted="deliverables/commercial_model.xlsx" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none" download>Commercial workbook</a>','Editable proposal economics and capacity'],['<a data-unhosted="deliverables/executive_readout.pptx" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none" download>Executive presentation</a>','35 slides'],['<a data-unhosted="deliverables/advanced_methods_and_commercial_playbook.md" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">V5 playbook</a>','Advanced validation, pipeline, coaching'],['<a data-unhosted="data/validation_v5.json" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">V5 validation log</a>','Executed assertions']])}`)+panel('Executed QA checks',table(['Check','Status'],CHECKS.map(c=>[c.check,c.passed?'PASS':'FAIL'])))}
+const ADV=[{"id": "C01", "name": "Aster Mobile", "mde": 0.04866228950731344, "n_arm_for_3pp": 6447, "choice_train": 300, "choice_holdout": 100, "choice_accuracy": 0.61, "choice_auc": 0.7127403846153846, "choice_logloss": 0.6250466093248264, "null_logloss": 0.6923469670899616, "cluster_ari": 0.2298706936480991, "cluster_holdout": 980, "sensitivity": [{"cutoff": 60, "n": 4900, "lift": 0.029042609143437315}, {"cutoff": 120, "n": 4900, "lift": 0.029042609143437315}, {"cutoff": 180, "n": 4612, "lift": 0.026957260906687153}]}, {"id": "C02", "name": "Cedar Pantry", "mde": 0.04882420219050045, "n_arm_for_3pp": 6488, "choice_train": 300, "choice_holdout": 100, "choice_accuracy": 0.65, "choice_auc": 0.7645730706075532, "choice_logloss": 0.5994777392214192, "null_logloss": 0.6802920001921535, "cluster_ari": 0.10678640101768433, "cluster_holdout": 980, "sensitivity": [{"cutoff": 60, "n": 4900, "lift": 0.005943712943443535}, {"cutoff": 120, "n": 4900, "lift": 0.005943712943443535}, {"cutoff": 180, "n": 4626, "lift": 0.005835848441430702}]}, {"id": "C03", "name": "Juniper Stream", "mde": 0.048768897099161296, "n_arm_for_3pp": 6475, "choice_train": 300, "choice_holdout": 100, "choice_accuracy": 0.66, "choice_auc": 0.7277644230769229, "choice_logloss": 0.606981341081856, "null_logloss": 0.6924359429811124, "cluster_ari": 0.20415216354807963, "cluster_holdout": 980, "sensitivity": [{"cutoff": 60, "n": 4900, "lift": -0.05334844079741685}, {"cutoff": 120, "n": 4900, "lift": -0.05334844079741685}, {"cutoff": 180, "n": 4652, "lift": -0.05511441938593847}]}, {"id": "C04", "name": "Harbor Home", "mde": 0.04876409683977068, "n_arm_for_3pp": 6472, "choice_train": 300, "choice_holdout": 100, "choice_accuracy": 0.57, "choice_auc": 0.5880352140856342, "choice_logloss": 0.712303337730506, "null_logloss": 0.6929471672244784, "cluster_ari": 0.40239317160097693, "cluster_holdout": 980, "sensitivity": [{"cutoff": 60, "n": 4900, "lift": 0.11090114806460732}, {"cutoff": 120, "n": 4900, "lift": 0.11090114806460732}, {"cutoff": 180, "n": 4628, "lift": 0.10991490112149982}]}, {"id": "C05", "name": "Lumen Care", "mde": 0.048700477752837694, "n_arm_for_3pp": 6456, "choice_train": 300, "choice_holdout": 100, "choice_accuracy": 0.6, "choice_auc": 0.6751217532467533, "choice_logloss": 0.647189551183828, "null_logloss": 0.6859523720907731, "cluster_ari": 0.21007890066728602, "cluster_holdout": 980, "sensitivity": [{"cutoff": 60, "n": 4900, "lift": 0.0409445497154185}, {"cutoff": 120, "n": 4900, "lift": 0.0409445497154185}, {"cutoff": 180, "n": 4641, "lift": 0.048751814918940095}]}];const PAN=[{"id": "C01", "client": "Aster Mobile", "target": 4900, "incidence": 0.42, "completion": 0.75, "qa_pass": 0.98, "starts": 15874, "cost_per_start": 1.5119062618117676, "field_budget": 24000, "cost_per_valid": 4.8979591836734695, "panel_a": 0.6, "panel_b": 0.4}, {"id": "C02", "client": "Cedar Pantry", "target": 4900, "incidence": 0.58, "completion": 0.8, "qa_pass": 0.98, "starts": 10776, "cost_per_start": 1.8095768374164811, "field_budget": 19500, "cost_per_valid": 3.979591836734694, "panel_a": 0.6, "panel_b": 0.4}, {"id": "C03", "client": "Juniper Stream", "target": 4900, "incidence": 0.35, "completion": 0.72, "qa_pass": 0.98, "starts": 19842, "cost_per_start": 1.108759197661526, "field_budget": 22000, "cost_per_valid": 4.489795918367347, "panel_a": 0.6, "panel_b": 0.4}, {"id": "C04", "client": "Harbor Home", "target": 4900, "incidence": 0.48, "completion": 0.77, "qa_pass": 0.98, "starts": 13529, "cost_per_start": 1.9957129130017, "field_budget": 27000, "cost_per_valid": 5.510204081632653, "panel_a": 0.6, "panel_b": 0.4}, {"id": "C05", "client": "Lumen Care", "target": 4900, "incidence": 0.4, "completion": 0.74, "qa_pass": 0.98, "starts": 16892, "cost_per_start": 1.4799905280606205, "field_budget": 25000, "cost_per_valid": 5.1020408163265305, "panel_a": 0.6, "panel_b": 0.4}];const PIPE=[{"id": "O01", "client": "Aster Mobile / core", "stage": "Qualified", "probability": 0.25, "fee": 46800, "direct_cost": 33696, "decision_week": 2, "owner": "Account director", "next_step": "Validate decision & budget"}, {"id": "O02", "client": "Cedar Pantry / core", "stage": "Proposal", "probability": 0.45, "fee": 52200, "direct_cost": 38889, "decision_week": 3, "owner": "Sales lead", "next_step": "Send scoped proposal"}, {"id": "O03", "client": "Juniper Stream / core", "stage": "Finalist", "probability": 0.65, "fee": 75900, "direct_cost": 58443, "decision_week": 4, "owner": "Research lead", "next_step": "Method defense"}, {"id": "O04", "client": "Harbor Home / core", "stage": "Negotiation", "probability": 0.8, "fee": 52650, "direct_cost": 41857, "decision_week": 5, "owner": "Account director", "next_step": "Confirm terms & resource gate"}, {"id": "O05", "client": "Lumen Care / core", "stage": "Qualified", "probability": 0.25, "fee": 67500, "direct_cost": 48600, "decision_week": 6, "owner": "Sales lead", "next_step": "Validate decision & budget"}, {"id": "O06", "client": "Aster Mobile / expansion", "stage": "Proposal", "probability": 0.45, "fee": 82800, "direct_cost": 61686, "decision_week": 7, "owner": "Research lead", "next_step": "Send scoped proposal"}, {"id": "O07", "client": "Cedar Pantry / expansion", "stage": "Finalist", "probability": 0.65, "fee": 37700, "direct_cost": 29029, "decision_week": 2, "owner": "Account director", "next_step": "Method defense"}, {"id": "O08", "client": "Juniper Stream / expansion", "stage": "Negotiation", "probability": 0.8, "fee": 59400, "direct_cost": 47223, "decision_week": 3, "owner": "Sales lead", "next_step": "Confirm terms & resource gate"}, {"id": "O09", "client": "Harbor Home / expansion", "stage": "Qualified", "probability": 0.25, "fee": 93150, "direct_cost": 67068, "decision_week": 4, "owner": "Research lead", "next_step": "Validate decision & budget"}, {"id": "O10", "client": "Lumen Care / expansion", "stage": "Proposal", "probability": 0.45, "fee": 48750, "direct_cost": 36319, "decision_week": 5, "owner": "Account director", "next_step": "Send scoped proposal"}, {"id": "O11", "client": "Aster Mobile / expansion", "stage": "Finalist", "probability": 0.65, "fee": 64800, "direct_cost": 49896, "decision_week": 6, "owner": "Sales lead", "next_step": "Method defense"}, {"id": "O12", "client": "Cedar Pantry / expansion", "stage": "Negotiation", "probability": 0.8, "fee": 66700, "direct_cost": 53026, "decision_week": 7, "owner": "Research lead", "next_step": "Confirm terms & resource gate"}];const AI5={"n": 30, "agreement": 1.0, "kappa": 1.0, "confusion": {"ease": {"ease": 6, "features": 0, "price": 0, "trust": 0}, "features": {"ease": 0, "features": 6, "price": 0, "trust": 0}, "price": {"ease": 0, "features": 0, "price": 9, "trust": 0}, "trust": {"ease": 0, "features": 0, "price": 0, "trust": 9}}, "limitations": "Single chat-model pass on templated excerpts from existing synthetic data, not independently blinded or externally validated. No independent human adjudication, no live client data, no generalization."};const JOINT=[{"case": "C01", "client": "Aster Mobile", "quant_lift": 0.029042609143437315, "adjusted_ci": [-0.007690607123556528, 0.06577582541043116], "qualitative_tension": "In a first-time purchase, i like the offer, but the cost could break my budget.", "disconfirming_excerpt": "In a first-time purchase, the features are fine, but I need help when something goes wrong.", "interpretation": "Scripted competing themes are hypotheses, not explanations for experimental lift; seek real interviews and triangulate with behavioral measures."}, {"case": "C02", "client": "Cedar Pantry", "quant_lift": 0.005943712943443535, "adjusted_ci": [-0.030853098160282554, 0.042740524047169624], "qualitative_tension": "In a first-time purchase, i like the offer, but the cost could break my budget.", "disconfirming_excerpt": "In a first-time purchase, the features are fine, but I need help when something goes wrong.", "interpretation": "Scripted competing themes are hypotheses, not explanations for experimental lift; seek real interviews and triangulate with behavioral measures."}, {"case": "C03", "client": "Juniper Stream", "quant_lift": -0.05334844079741685, "adjusted_ci": [-0.08991149354508846, -0.01678538804974524], "qualitative_tension": "In a first-time purchase, i like the offer, but the cost could break my budget.", "disconfirming_excerpt": "In a first-time purchase, the features are fine, but I need help when something goes wrong.", "interpretation": "Scripted competing themes are hypotheses, not explanations for experimental lift; seek real interviews and triangulate with behavioral measures."}, {"case": "C04", "client": "Harbor Home", "quant_lift": 0.11090114806460732, "adjusted_ci": [0.07438975715506303, 0.14741253897415163], "qualitative_tension": "In a first-time purchase, i like the offer, but the cost could break my budget.", "disconfirming_excerpt": "In a first-time purchase, the features are fine, but I need help when something goes wrong.", "interpretation": "Scripted competing themes are hypotheses, not explanations for experimental lift; seek real interviews and triangulate with behavioral measures."}, {"case": "C05", "client": "Lumen Care", "quant_lift": 0.0409445497154185, "adjusted_ci": [0.004192181928003871, 0.07769691750283313], "qualitative_tension": "In a first-time purchase, i like the offer, but the cost could break my budget.", "disconfirming_excerpt": "In a first-time purchase, the features are fine, but I need help when something goes wrong.", "interpretation": "Scripted competing themes are hypotheses, not explanations for experimental lift; seek real interviews and triangulate with behavioral measures."}];
+let pdsc=0,pcost=0,pwin=100,inc=0,completion=0;function advanced(){let a=ADV[ci],x=RESULTS[ci],pnl=PAN[ci],j=JOINT[ci];return panel('Advanced research validation',selector()+`<div class="grid">${card('80% power MDE',pp(a.mde),'Familywise alpha .05')}${card('Required n per arm',a.n_arm_for_3pp.toLocaleString(),'For 3 pp effect')}${card('Choice holdout AUC',a.choice_auc.toFixed(2),'100 independent tasks')}${card('Cluster stability ARI',a.cluster_ari.toFixed(2),'Shared untouched holdout')}</div><p>Do not activate personas: independently trained cluster assignments show weak agreement. No external validation.</p>${table(['Choice holdout metric','Value'],[['Accuracy',p(a.choice_accuracy)],['Log loss',a.choice_logloss.toFixed(3)],['Naive baseline log loss',a.null_logloss.toFixed(3)]])}${table(['Duration cutoff','Retained','Lift'],a.sensitivity.map(v=>[v.cutoff+' seconds',v.n,pp(v.lift)]))}<p><a data-unhosted="deliverables/client_brief_${x.id}.md" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">Client decision brief</a> · <a data-unhosted="deliverables/client_${x.id}.pptx" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">Client executive presentation</a></p>`)+panel('Panel feasibility and recovery',`<p>Assumed incidence and completion. Required starts = target / (incidence × completion × QA pass), rounded up.</p><label for="inc">Incidence (%)</label><input id="inc" type="number" min="1" max="100" value="${inc||pnl.incidence*100}" onchange="inc=Math.max(1,Math.min(100,+this.value||1));render()"><label for="comp"> Completion (%)</label><input id="comp" type="number" min="1" max="100" value="${completion||pnl.completion*100}" onchange="completion=Math.max(1,Math.min(100,+this.value||1));render()"><button onclick="inc=0;completion=0;render()">Reset panel assumptions</button><div class="grid">${card('Required starts',Math.ceil(pnl.target/((inc||pnl.incidence*100)/100*(completion||pnl.completion*100)/100*pnl.qa_pass)).toLocaleString())}${card('Estimated field cost',money(Math.ceil(pnl.target/((inc||pnl.incidence*100)/100*(completion||pnl.completion*100)/100*pnl.qa_pass))*pnl.cost_per_start),'Fixed cost per start assumption')}</div><p>Soft launch, confirm source-level incidence and overlap, then obtain written approval for scope changes.</p>`)+panel('Sales pipeline & negotiation sensitivity',`<p>12 fictional opportunities; stage probabilities are assumptions, not a calibrated forecast. All amounts are hypothetical.</p><label for="pdsc">Fee discount (%) <span id="pdscv"></span></label><input id="pdsc" type="range" min="0" max="30" value="${pdsc}" oninput="pdsc=+this.value;pipelineRefresh()"><label for="pcost">Direct cost escalation (%) <span id="pcostv"></span></label><input id="pcost" type="range" min="0" max="40" value="${pcost}" oninput="pcost=+this.value;pipelineRefresh()"><label for="pwin">Win probability multiplier (%) <span id="pwinv"></span></label><input id="pwin" type="range" min="25" max="150" value="${pwin}" oninput="pwin=+this.value;pipelineRefresh()"><div id="pipeline_result"></div><button onclick="pdsc=0;pcost=0;pwin=100;render()">Reset forecast</button><p>RFP responses: <a data-unhosted="deliverables/rfp_C01.md" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">Aster</a> · <a data-unhosted="deliverables/rfp_C02.md" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">Cedar</a> · <a data-unhosted="deliverables/rfp_C03.md" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">Juniper</a>. <a data-unhosted="data/win_loss.csv" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">24 closed-bid fixtures</a>.</p>`)+panel('Mixed-methods and AI audit',`<p><strong>Quantitative:</strong> ${pp(j.quant_lift)}; adjusted interval ${pp(j.adjusted_ci[0])} to ${pp(j.adjusted_ci[1])}.</p><p><strong>Scripted tension:</strong> ${j.qualitative_tension}</p><p><strong>Contrasting prompt:</strong> ${j.disconfirming_excerpt}</p><p>${j.interpretation}</p><div class="grid">${card('Chat-model coding agreement',p(AI5.agreement),'30 templated excerpts')}${card('Kappa',AI5.kappa.toFixed(2),'Not an independent benchmark')}</div><p>${AI5.limitations} Generator previously inspected; agreement inflated by templated language. <a data-unhosted="data/chat_model_coding.csv" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">Review labels</a> · <a data-unhosted="data/qualitative_v5.csv" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">500 excerpts</a>.</p>`)+panel('Principal-level operating guide',`<p><a data-unhosted="deliverables/advanced_methods_and_commercial_playbook.md" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">Advanced methods and commercial playbook</a> · <a data-unhosted="deliverables/pipeline_model.xlsx" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">Editable pipeline workbook</a> · <a data-unhosted="analysis/upgrade_v5.py" aria-disabled="true" title="Companion file not yet hosted" style="color:#506671;cursor:default;text-decoration:none">Reproduce additional tests</a>.</p>`)}
+function pipelineRefresh(){if(!el('pipeline_result'))return;el('pdscv').textContent=pdsc+'%';el('pcostv').textContent=pcost+'%';el('pwinv').textContent=pwin+'%';let rows=PIPE.map(o=>({...o,prob:Math.min(1,o.probability*pwin/100),adjfee:o.fee*(1-pdsc/100),adjcost:o.direct_cost*(1+pcost/100)}));let fee=rows.reduce((a,o)=>a+o.prob*o.adjfee,0),cost=rows.reduce((a,o)=>a+o.prob*o.adjcost,0);el('pipeline_result').innerHTML=`<div class="grid">${card('Weighted fee',money(fee))}${card('Weighted contribution',money(fee-cost))}${card('Weighted margin',p((fee-cost)/fee))}</div>`+table(['Opportunity','Stage','Adjusted probability','Weighted fee','Direct margin','Next step'],rows.map(o=>[o.client,o.stage,p(o.prob),money(o.adjfee*o.prob),p((o.adjfee-o.adjcost)/o.adjfee),o.next_step]))}
+
+function render(){el('nav').innerHTML=tabs.map((t,i)=>`<button class="${tab===t?'active':''}" aria-pressed="${tab===t}" onclick="tab=tabs[${i}];render()">${t}</button>`).join('');el('view').innerHTML=tab===tabs[0]?overview():tab===tabs[1]?research():tab===tabs[2]?commercial():tab===tabs[3]?simulator():tab===tabs[4]?advanced():methods();if(tab===tabs[2])refreshEconomics();if(tab===tabs[4])pipelineRefresh();}render();</script></body></html>
