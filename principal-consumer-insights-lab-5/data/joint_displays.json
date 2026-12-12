@@ -1,0 +1,62 @@
+[
+  {
+    "case": "C01",
+    "client": "Aster Mobile",
+    "quant_lift": 0.029042609143437315,
+    "adjusted_ci": [
+      -0.007690607123556528,
+      0.06577582541043116
+    ],
+    "qualitative_tension": "In a first-time purchase, i like the offer, but the cost could break my budget.",
+    "disconfirming_excerpt": "In a first-time purchase, the features are fine, but I need help when something goes wrong.",
+    "interpretation": "Scripted competing themes are hypotheses, not explanations for experimental lift; seek real interviews and triangulate with behavioral measures."
+  },
+  {
+    "case": "C02",
+    "client": "Cedar Pantry",
+    "quant_lift": 0.005943712943443535,
+    "adjusted_ci": [
+      -0.030853098160282554,
+      0.042740524047169624
+    ],
+    "qualitative_tension": "In a first-time purchase, i like the offer, but the cost could break my budget.",
+    "disconfirming_excerpt": "In a first-time purchase, the features are fine, but I need help when something goes wrong.",
+    "interpretation": "Scripted competing themes are hypotheses, not explanations for experimental lift; seek real interviews and triangulate with behavioral measures."
+  },
+  {
+    "case": "C03",
+    "client": "Juniper Stream",
+    "quant_lift": -0.05334844079741685,
+    "adjusted_ci": [
+      -0.08991149354508846,
+      -0.01678538804974524
+    ],
+    "qualitative_tension": "In a first-time purchase, i like the offer, but the cost could break my budget.",
+    "disconfirming_excerpt": "In a first-time purchase, the features are fine, but I need help when something goes wrong.",
+    "interpretation": "Scripted competing themes are hypotheses, not explanations for experimental lift; seek real interviews and triangulate with behavioral measures."
+  },
+  {
+    "case": "C04",
+    "client": "Harbor Home",
+    "quant_lift": 0.11090114806460732,
+    "adjusted_ci": [
+      0.07438975715506303,
+      0.14741253897415163
+    ],
+    "qualitative_tension": "In a first-time purchase, i like the offer, but the cost could break my budget.",
+    "disconfirming_excerpt": "In a first-time purchase, the features are fine, but I need help when something goes wrong.",
+    "interpretation": "Scripted competing themes are hypotheses, not explanations for experimental lift; seek real interviews and triangulate with behavioral measures."
+  },
+  {
+    "case": "C05",
+    "client": "Lumen Care",
+    "quant_lift": 0.0409445497154185,
+    "adjusted_ci": [
+      0.004192181928003871,
+      0.07769691750283313
+    ],
+    "qualitative_tension": "In a first-time purchase, i like the offer, but the cost could break my budget.",
+    "disconfirming_excerpt": "In a first-time purchase, the features are fine, but I need help when something goes wrong.",
+    "interpretation": "Scripted competing themes are hypotheses, not explanations for experimental lift; seek real interviews and triangulate with behavioral measures."
+  }
+]

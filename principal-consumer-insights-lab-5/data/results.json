@@ -1,0 +1,512 @@
+[
+  {
+    "id": "C01",
+    "name": "Aster Mobile",
+    "sector": "Consumer technology",
+    "question": "Should a privacy-first phone plan replace the current value-led concept?",
+    "control": "Value-led message",
+    "test": "Privacy-first message",
+    "base": -0.38,
+    "effect": 0.26,
+    "price": 42,
+    "fee": 72000,
+    "field": 24000,
+    "hours": 320,
+    "other": 3500,
+    "days": 35,
+    "action": "Pilot the privacy message in a bounded campaign; measure actual activation.",
+    "risk": "Stated intent is not activation.",
+    "metric": "Purchase intent",
+    "raw": 5000,
+    "valid": 4900,
+    "excluded": 100,
+    "control_n": 2447,
+    "test_n": 2453,
+    "control_rate": 0.45974662852472414,
+    "test_rate": 0.48878923766816146,
+    "lift": 0.029042609143437315,
+    "ci": [
+      0.0010915707015217435,
+      0.056993647585352886
+    ],
+    "adjusted_ci": [
+      -0.007690607123556528,
+      0.06577582541043116
+    ],
+    "p": 0.04169578001301935,
+    "weighted_rate": 0.47411618979286196,
+    "effective_n": 4814.967660700372,
+    "drivers": {
+      "trust": 1.3451662156272843,
+      "value": 1.2854458600326621,
+      "ease": 1.1591203979653375,
+      "aware": 1.2729827032877368
+    },
+    "segments": [
+      {
+        "n": 1381,
+        "intent": 0.5633598841419262,
+        "means": [
+          4.57,
+          2.99,
+          2.28
+        ]
+      },
+      {
+        "n": 1944,
+        "intent": 0.5056584362139918,
+        "means": [
+          2.8,
+          2.94,
+          4.49
+        ]
+      },
+      {
+        "n": 1575,
+        "intent": 0.3574603174603175,
+        "means": [
+          1.91,
+          3.09,
+          1.93
+        ]
+      }
+    ],
+    "agreement": 0.9,
+    "kappa": 0.8666666666666667,
+    "choice_beta": [
+      -2.1025335204488473,
+      0.6102184064840955,
+      0.4775746415694272
+    ],
+    "maxdiff": {
+      "price": 0.08994708994708994,
+      "trust": 0.19072164948453607,
+      "ease": -0.06598984771573604,
+      "features": -0.016216216216216217,
+      "support": -0.19487179487179487
+    },
+    "cost": 56300,
+    "margin": 0.21805555555555556,
+    "qa_counts": {
+      "none": 4900,
+      "duplicate": 25,
+      "speed": 25,
+      "attention": 25,
+      "eligibility": 25
+    },
+    "themes": {
+      "price": 15,
+      "trust": 15,
+      "ease": 15,
+      "features": 15
+    }
+  },
+  {
+    "id": "C02",
+    "name": "Cedar Pantry",
+    "sector": "Packaged goods",
+    "question": "Should a simplified ingredient claim lead the packaging redesign?",
+    "control": "Current packaging",
+    "test": "Simplified ingredient claim",
+    "base": -0.15,
+    "effect": 0.08,
+    "price": 7,
+    "fee": 58000,
+    "field": 19500,
+    "hours": 260,
+    "other": 2500,
+    "days": 28,
+    "action": "Retain the current design until a controlled shelf test validates any lift.",
+    "risk": "Packaging mockups do not capture shelf competition.",
+    "metric": "Purchase intent",
+    "raw": 5000,
+    "valid": 4900,
+    "excluded": 100,
+    "control_n": 2487,
+    "test_n": 2413,
+    "control_rate": 0.5046240450341777,
+    "test_rate": 0.5105677579776212,
+    "lift": 0.005943712943443535,
+    "ci": [
+      -0.02205571608080739,
+      0.03394314196769446
+    ],
+    "adjusted_ci": [
+      -0.030853098160282554,
+      0.042740524047169624
+    ],
+    "p": 0.6773599593264609,
+    "weighted_rate": 0.5082642414643217,
+    "effective_n": 4818.611744583199,
+    "drivers": {
+      "trust": 1.2894967439187832,
+      "value": 1.2743778242789396,
+      "ease": 1.200210865445959,
+      "aware": 1.1516457416089187
+    },
+    "segments": [
+      {
+        "n": 1550,
+        "intent": 0.6141935483870967,
+        "means": [
+          2.94,
+          4.15,
+          4.15
+        ]
+      },
+      {
+        "n": 1962,
+        "intent": 0.46534148827726807,
+        "means": [
+          2.98,
+          3.19,
+          1.61
+        ]
+      },
+      {
+        "n": 1388,
+        "intent": 0.44812680115273773,
+        "means": [
+          2.98,
+          1.43,
+          3.69
+        ]
+      }
+    ],
+    "agreement": 0.9166666666666666,
+    "kappa": 0.8888888888888888,
+    "choice_beta": [
+      -1.956944354605651,
+      0.7825809937272792,
+      0.7439296949209115
+    ],
+    "maxdiff": {
+      "price": 0.14736842105263157,
+      "trust": 0.12371134020618557,
+      "ease": 0.005263157894736842,
+      "features": -0.03723404255319149,
+      "support": -0.23232323232323232
+    },
+    "cost": 45400,
+    "margin": 0.21724137931034482,
+    "qa_counts": {
+      "none": 4900,
+      "duplicate": 25,
+      "speed": 25,
+      "attention": 25,
+      "eligibility": 25
+    },
+    "themes": {
+      "price": 15,
+      "trust": 15,
+      "ease": 15,
+      "features": 15
+    }
+  },
+  {
+    "id": "C03",
+    "name": "Juniper Stream",
+    "sector": "Subscription media",
+    "question": "Should an annual bundle be promoted instead of monthly flexibility?",
+    "control": "Monthly flexibility",
+    "test": "Annual bundle",
+    "base": -0.28,
+    "effect": -0.22,
+    "price": 14,
+    "fee": 66000,
+    "field": 22000,
+    "hours": 290,
+    "other": 3200,
+    "days": 32,
+    "action": "Do not roll out the bundle broadly; explore a targeted retention offer.",
+    "risk": "Intent cannot substitute for churn or subscription records.",
+    "metric": "Subscription intent",
+    "raw": 5000,
+    "valid": 4900,
+    "excluded": 100,
+    "control_n": 2437,
+    "test_n": 2463,
+    "control_rate": 0.47681575707837504,
+    "test_rate": 0.4234673162809582,
+    "lift": -0.05334844079741685,
+    "ci": [
+      -0.08116999841643315,
+      -0.025526883178400555
+    ],
+    "adjusted_ci": [
+      -0.08991149354508846,
+      -0.01678538804974524
+    ],
+    "p": 0.00017104261182602213,
+    "weighted_rate": 0.45119554101461196,
+    "effective_n": 4824.016009770467,
+    "drivers": {
+      "trust": 1.290893305769117,
+      "value": 1.287647226353066,
+      "ease": 1.1565505539802867,
+      "aware": 1.339698606964371
+    },
+    "segments": [
+      {
+        "n": 1503,
+        "intent": 0.4457751164337991,
+        "means": [
+          1.97,
+          4.22,
+          2.67
+        ]
+      },
+      {
+        "n": 1520,
+        "intent": 0.31776315789473686,
+        "means": [
+          2.19,
+          1.6,
+          3.19
+        ]
+      },
+      {
+        "n": 1877,
+        "intent": 0.5604688332445391,
+        "means": [
+          4.42,
+          3.18,
+          3.21
+        ]
+      }
+    ],
+    "agreement": 0.95,
+    "kappa": 0.9333333333333333,
+    "choice_beta": [
+      -1.8864266932536276,
+      0.962334748324468,
+      0.49696371252167315
+    ],
+    "maxdiff": {
+      "price": 0.053475935828877004,
+      "trust": 0.18,
+      "ease": 0.04712041884816754,
+      "features": -0.11458333333333333,
+      "support": -0.1736842105263158
+    },
+    "cost": 51300,
+    "margin": 0.22272727272727272,
+    "qa_counts": {
+      "none": 4900,
+      "duplicate": 25,
+      "speed": 25,
+      "attention": 25,
+      "eligibility": 25
+    },
+    "themes": {
+      "price": 15,
+      "trust": 15,
+      "ease": 15,
+      "features": 15
+    }
+  },
+  {
+    "id": "C04",
+    "name": "Harbor Home",
+    "sector": "Home improvement retail",
+    "question": "Does pickup-ready messaging improve likelihood of choosing the retailer?",
+    "control": "Standard service message",
+    "test": "Pickup-ready message",
+    "base": -0.25,
+    "effect": 0.42,
+    "price": 55,
+    "fee": 81000,
+    "field": 27000,
+    "hours": 350,
+    "other": 4000,
+    "days": 40,
+    "action": "Run a controlled store-level pickup pilot with fulfillment safeguards.",
+    "risk": "Operational availability must be verified before advertising.",
+    "metric": "Store choice intent",
+    "raw": 5000,
+    "valid": 4900,
+    "excluded": 100,
+    "control_n": 2412,
+    "test_n": 2488,
+    "control_rate": 0.4747097844112769,
+    "test_rate": 0.5856109324758842,
+    "lift": 0.11090114806460732,
+    "ci": [
+      0.08311890097078384,
+      0.1386833951584308
+    ],
+    "adjusted_ci": [
+      0.07438975715506303,
+      0.14741253897415163
+    ],
+    "p": 5.120084106892834e-15,
+    "weighted_rate": 0.5322605268771801,
+    "effective_n": 4817.173084959774,
+    "drivers": {
+      "trust": 1.3924087785328472,
+      "value": 1.293742184975804,
+      "ease": 1.1562421809775543,
+      "aware": 1.211362141509117
+    },
+    "segments": [
+      {
+        "n": 1681,
+        "intent": 0.39440809042236763,
+        "means": [
+          1.42,
+          2.77,
+          3.04
+        ]
+      },
+      {
+        "n": 1669,
+        "intent": 0.6662672258837627,
+        "means": [
+          3.72,
+          4.32,
+          3.23
+        ]
+      },
+      {
+        "n": 1550,
+        "intent": 0.5335483870967742,
+        "means": [
+          3.98,
+          1.78,
+          2.7
+        ]
+      }
+    ],
+    "agreement": 0.9166666666666666,
+    "kappa": 0.8888888888888888,
+    "choice_beta": [
+      -1.3026532799209725,
+      0.5800520977799992,
+      0.4298716968986702
+    ],
+    "maxdiff": {
+      "price": 0.10880829015544041,
+      "trust": 0.24598930481283424,
+      "ease": 0.04081632653061224,
+      "features": -0.13989637305699482,
+      "support": -0.2513089005235602
+    },
+    "cost": 62500,
+    "margin": 0.22839506172839505,
+    "qa_counts": {
+      "none": 4900,
+      "duplicate": 25,
+      "speed": 25,
+      "attention": 25,
+      "eligibility": 25
+    },
+    "themes": {
+      "price": 15,
+      "trust": 15,
+      "ease": 15,
+      "features": 15
+    }
+  },
+  {
+    "id": "C05",
+    "name": "Lumen Care",
+    "sector": "Consumer services",
+    "question": "Does an upfront cost explanation improve service consideration?",
+    "control": "Standard description",
+    "test": "Upfront cost explanation",
+    "base": -0.32,
+    "effect": 0.18,
+    "price": 29,
+    "fee": 75000,
+    "field": 25000,
+    "hours": 335,
+    "other": 3500,
+    "days": 36,
+    "action": "Test clearer cost explanations; monitor actual conversion and complaints.",
+    "risk": "A fictional services study is not clinical research.",
+    "metric": "Service consideration",
+    "raw": 5000,
+    "valid": 4900,
+    "excluded": 100,
+    "control_n": 2473,
+    "test_n": 2427,
+    "control_rate": 0.46461787302871005,
+    "test_rate": 0.5055624227441285,
+    "lift": 0.0409445497154185,
+    "ci": [
+      0.012978938498834584,
+      0.06891016093200242
+    ],
+    "adjusted_ci": [
+      0.004192181928003871,
+      0.07769691750283313
+    ],
+    "p": 0.004109356113844027,
+    "weighted_rate": 0.48395984661376423,
+    "effective_n": 4819.375579334487,
+    "drivers": {
+      "trust": 1.3480606888059286,
+      "value": 1.2437095239925215,
+      "ease": 1.1667800523635947,
+      "aware": 1.1345467901263833
+    },
+    "segments": [
+      {
+        "n": 1437,
+        "intent": 0.33194154488517746,
+        "means": [
+          1.84,
+          1.89,
+          2.87
+        ]
+      },
+      {
+        "n": 1636,
+        "intent": 0.5580684596577017,
+        "means": [
+          4.35,
+          2.24,
+          3.31
+        ]
+      },
+      {
+        "n": 1827,
+        "intent": 0.5396825396825397,
+        "means": [
+          2.82,
+          4.45,
+          2.87
+        ]
+      }
+    ],
+    "agreement": 0.9,
+    "kappa": 0.8666666666666667,
+    "choice_beta": [
+      -1.8670797680685118,
+      0.5218259251963813,
+      0.34045195014324053
+    ],
+    "maxdiff": {
+      "price": 0.06842105263157895,
+      "trust": 0.28,
+      "ease": -0.04419889502762431,
+      "features": -0.11229946524064172,
+      "support": -0.19801980198019803
+    },
+    "cost": 58650,
+    "margin": 0.218,
+    "qa_counts": {
+      "none": 4900,
+      "duplicate": 25,
+      "speed": 25,
+      "attention": 25,
+      "eligibility": 25
+    },
+    "themes": {
+      "price": 15,
+      "trust": 15,
+      "ease": 15,
+      "features": 15
+    }
+  }
+]

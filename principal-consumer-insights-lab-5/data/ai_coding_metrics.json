@@ -1,0 +1,32 @@
+{
+  "n": 30,
+  "agreement": 1.0,
+  "kappa": 1.0,
+  "confusion": {
+    "ease": {
+      "ease": 6,
+      "features": 0,
+      "price": 0,
+      "trust": 0
+    },
+    "features": {
+      "ease": 0,
+      "features": 6,
+      "price": 0,
+      "trust": 0
+    },
+    "price": {
+      "ease": 0,
+      "features": 0,
+      "price": 9,
+      "trust": 0
+    },
+    "trust": {
+      "ease": 0,
+      "features": 0,
+      "price": 0,
+      "trust": 9
+    }
+  },
+  "limitations": "Single chat-model pass on templated excerpts from existing synthetic data, not independently blinded or externally validated. No independent human adjudication, no live client data, no generalization."
+}

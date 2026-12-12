@@ -1,0 +1,157 @@
+[
+  {
+    "id": "C01",
+    "name": "Aster Mobile",
+    "mde": 0.04866228950731344,
+    "n_arm_for_3pp": 6447,
+    "choice_train": 300,
+    "choice_holdout": 100,
+    "choice_accuracy": 0.61,
+    "choice_auc": 0.7127403846153846,
+    "choice_logloss": 0.6250466093248264,
+    "null_logloss": 0.6923469670899616,
+    "cluster_ari": 0.2298706936480991,
+    "cluster_holdout": 980,
+    "sensitivity": [
+      {
+        "cutoff": 60,
+        "n": 4900,
+        "lift": 0.029042609143437315
+      },
+      {
+        "cutoff": 120,
+        "n": 4900,
+        "lift": 0.029042609143437315
+      },
+      {
+        "cutoff": 180,
+        "n": 4612,
+        "lift": 0.026957260906687153
+      }
+    ]
+  },
+  {
+    "id": "C02",
+    "name": "Cedar Pantry",
+    "mde": 0.04882420219050045,
+    "n_arm_for_3pp": 6488,
+    "choice_train": 300,
+    "choice_holdout": 100,
+    "choice_accuracy": 0.65,
+    "choice_auc": 0.7645730706075532,
+    "choice_logloss": 0.5994777392214192,
+    "null_logloss": 0.6802920001921535,
+    "cluster_ari": 0.10678640101768433,
+    "cluster_holdout": 980,
+    "sensitivity": [
+      {
+        "cutoff": 60,
+        "n": 4900,
+        "lift": 0.005943712943443535
+      },
+      {
+        "cutoff": 120,
+        "n": 4900,
+        "lift": 0.005943712943443535
+      },
+      {
+        "cutoff": 180,
+        "n": 4626,
+        "lift": 0.005835848441430702
+      }
+    ]
+  },
+  {
+    "id": "C03",
+    "name": "Juniper Stream",
+    "mde": 0.048768897099161296,
+    "n_arm_for_3pp": 6475,
+    "choice_train": 300,
+    "choice_holdout": 100,
+    "choice_accuracy": 0.66,
+    "choice_auc": 0.7277644230769229,
+    "choice_logloss": 0.606981341081856,
+    "null_logloss": 0.6924359429811124,
+    "cluster_ari": 0.20415216354807963,
+    "cluster_holdout": 980,
+    "sensitivity": [
+      {
+        "cutoff": 60,
+        "n": 4900,
+        "lift": -0.05334844079741685
+      },
+      {
+        "cutoff": 120,
+        "n": 4900,
+        "lift": -0.05334844079741685
+      },
+      {
+        "cutoff": 180,
+        "n": 4652,
+        "lift": -0.05511441938593847
+      }
+    ]
+  },
+  {
+    "id": "C04",
+    "name": "Harbor Home",
+    "mde": 0.04876409683977068,
+    "n_arm_for_3pp": 6472,
+    "choice_train": 300,
+    "choice_holdout": 100,
+    "choice_accuracy": 0.57,
+    "choice_auc": 0.5880352140856342,
+    "choice_logloss": 0.712303337730506,
+    "null_logloss": 0.6929471672244784,
+    "cluster_ari": 0.40239317160097693,
+    "cluster_holdout": 980,
+    "sensitivity": [
+      {
+        "cutoff": 60,
+        "n": 4900,
+        "lift": 0.11090114806460732
+      },
+      {
+        "cutoff": 120,
+        "n": 4900,
+        "lift": 0.11090114806460732
+      },
+      {
+        "cutoff": 180,
+        "n": 4628,
+        "lift": 0.10991490112149982
+      }
+    ]
+  },
+  {
+    "id": "C05",
+    "name": "Lumen Care",
+    "mde": 0.048700477752837694,
+    "n_arm_for_3pp": 6456,
+    "choice_train": 300,
+    "choice_holdout": 100,
+    "choice_accuracy": 0.6,
+    "choice_auc": 0.6751217532467533,
+    "choice_logloss": 0.647189551183828,
+    "null_logloss": 0.6859523720907731,
+    "cluster_ari": 0.21007890066728602,
+    "cluster_holdout": 980,
+    "sensitivity": [
+      {
+        "cutoff": 60,
+        "n": 4900,
+        "lift": 0.0409445497154185
+      },
+      {
+        "cutoff": 120,
+        "n": 4900,
+        "lift": 0.0409445497154185
+      },
+      {
+        "cutoff": 180,
+        "n": 4641,
+        "lift": 0.048751814918940095
+      }
+    ]
+  }
+]

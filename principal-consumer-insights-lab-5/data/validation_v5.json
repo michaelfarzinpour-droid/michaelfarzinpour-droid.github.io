@@ -1,0 +1,422 @@
+[
+  {
+    "check": "25,000 raw records",
+    "passed": true
+  },
+  {
+    "check": "300 scripted excerpts",
+    "passed": true
+  },
+  {
+    "check": "2,000 independent paired-choice tasks",
+    "passed": true
+  },
+  {
+    "check": "1,200 MaxDiff tasks",
+    "passed": true
+  },
+  {
+    "check": "QA matches seeded defect labels",
+    "passed": true
+  },
+  {
+    "check": "500 disjoint exclusions",
+    "passed": true
+  },
+  {
+    "check": "Clean respondent IDs unique",
+    "passed": true
+  },
+  {
+    "check": "Choice outcomes binary",
+    "passed": true
+  },
+  {
+    "check": "MaxDiff choices distinct and offered",
+    "passed": true
+  },
+  {
+    "check": "C01 SQL valid count reconciles",
+    "passed": true
+  },
+  {
+    "check": "C01 SQL arm means reconcile",
+    "passed": true
+  },
+  {
+    "check": "C01 weights match targets",
+    "passed": true
+  },
+  {
+    "check": "C01 segment counts reconcile",
+    "passed": true
+  },
+  {
+    "check": "C01 finite estimated choice coefficients",
+    "passed": true
+  },
+  {
+    "check": "C02 SQL valid count reconciles",
+    "passed": true
+  },
+  {
+    "check": "C02 SQL arm means reconcile",
+    "passed": true
+  },
+  {
+    "check": "C02 weights match targets",
+    "passed": true
+  },
+  {
+    "check": "C02 segment counts reconcile",
+    "passed": true
+  },
+  {
+    "check": "C02 finite estimated choice coefficients",
+    "passed": true
+  },
+  {
+    "check": "C03 SQL valid count reconciles",
+    "passed": true
+  },
+  {
+    "check": "C03 SQL arm means reconcile",
+    "passed": true
+  },
+  {
+    "check": "C03 weights match targets",
+    "passed": true
+  },
+  {
+    "check": "C03 segment counts reconcile",
+    "passed": true
+  },
+  {
+    "check": "C03 finite estimated choice coefficients",
+    "passed": true
+  },
+  {
+    "check": "C04 SQL valid count reconciles",
+    "passed": true
+  },
+  {
+    "check": "C04 SQL arm means reconcile",
+    "passed": true
+  },
+  {
+    "check": "C04 weights match targets",
+    "passed": true
+  },
+  {
+    "check": "C04 segment counts reconcile",
+    "passed": true
+  },
+  {
+    "check": "C04 finite estimated choice coefficients",
+    "passed": true
+  },
+  {
+    "check": "C05 SQL valid count reconciles",
+    "passed": true
+  },
+  {
+    "check": "C05 SQL arm means reconcile",
+    "passed": true
+  },
+  {
+    "check": "C05 weights match targets",
+    "passed": true
+  },
+  {
+    "check": "C05 segment counts reconcile",
+    "passed": true
+  },
+  {
+    "check": "C05 finite estimated choice coefficients",
+    "passed": true
+  },
+  {
+    "check": "500 combined scripted excerpts",
+    "passed": true
+  },
+  {
+    "check": "Unique combined excerpt IDs",
+    "passed": true
+  },
+  {
+    "check": "200 additional excerpts have no mock AI label",
+    "passed": true
+  },
+  {
+    "check": "30 unique model-coded excerpts",
+    "passed": true
+  },
+  {
+    "check": "Model labels in codebook",
+    "passed": true
+  },
+  {
+    "check": "C01 MDE finite and positive",
+    "passed": true
+  },
+  {
+    "check": "C01 target sample positive",
+    "passed": true
+  },
+  {
+    "check": "C01 choice train and holdout disjoint",
+    "passed": true
+  },
+  {
+    "check": "C01 holdout counts reconcile",
+    "passed": true
+  },
+  {
+    "check": "C01 holdout predicted probabilities finite",
+    "passed": true
+  },
+  {
+    "check": "C01 holdout log losses finite",
+    "passed": true
+  },
+  {
+    "check": "C01 cluster training and holdout disjoint",
+    "passed": true
+  },
+  {
+    "check": "C01 cluster agreement in valid range",
+    "passed": true
+  },
+  {
+    "check": "C01 stricter duration retains no more rows",
+    "passed": true
+  },
+  {
+    "check": "C01 100 combined excerpts",
+    "passed": true
+  },
+  {
+    "check": "C01 feasibility expected yield reaches target",
+    "passed": true
+  },
+  {
+    "check": "C01 modeled panel allocation sums to 1",
+    "passed": true
+  },
+  {
+    "check": "C02 MDE finite and positive",
+    "passed": true
+  },
+  {
+    "check": "C02 target sample positive",
+    "passed": true
+  },
+  {
+    "check": "C02 choice train and holdout disjoint",
+    "passed": true
+  },
+  {
+    "check": "C02 holdout counts reconcile",
+    "passed": true
+  },
+  {
+    "check": "C02 holdout predicted probabilities finite",
+    "passed": true
+  },
+  {
+    "check": "C02 holdout log losses finite",
+    "passed": true
+  },
+  {
+    "check": "C02 cluster training and holdout disjoint",
+    "passed": true
+  },
+  {
+    "check": "C02 cluster agreement in valid range",
+    "passed": true
+  },
+  {
+    "check": "C02 stricter duration retains no more rows",
+    "passed": true
+  },
+  {
+    "check": "C02 100 combined excerpts",
+    "passed": true
+  },
+  {
+    "check": "C02 feasibility expected yield reaches target",
+    "passed": true
+  },
+  {
+    "check": "C02 modeled panel allocation sums to 1",
+    "passed": true
+  },
+  {
+    "check": "C03 MDE finite and positive",
+    "passed": true
+  },
+  {
+    "check": "C03 target sample positive",
+    "passed": true
+  },
+  {
+    "check": "C03 choice train and holdout disjoint",
+    "passed": true
+  },
+  {
+    "check": "C03 holdout counts reconcile",
+    "passed": true
+  },
+  {
+    "check": "C03 holdout predicted probabilities finite",
+    "passed": true
+  },
+  {
+    "check": "C03 holdout log losses finite",
+    "passed": true
+  },
+  {
+    "check": "C03 cluster training and holdout disjoint",
+    "passed": true
+  },
+  {
+    "check": "C03 cluster agreement in valid range",
+    "passed": true
+  },
+  {
+    "check": "C03 stricter duration retains no more rows",
+    "passed": true
+  },
+  {
+    "check": "C03 100 combined excerpts",
+    "passed": true
+  },
+  {
+    "check": "C03 feasibility expected yield reaches target",
+    "passed": true
+  },
+  {
+    "check": "C03 modeled panel allocation sums to 1",
+    "passed": true
+  },
+  {
+    "check": "C04 MDE finite and positive",
+    "passed": true
+  },
+  {
+    "check": "C04 target sample positive",
+    "passed": true
+  },
+  {
+    "check": "C04 choice train and holdout disjoint",
+    "passed": true
+  },
+  {
+    "check": "C04 holdout counts reconcile",
+    "passed": true
+  },
+  {
+    "check": "C04 holdout predicted probabilities finite",
+    "passed": true
+  },
+  {
+    "check": "C04 holdout log losses finite",
+    "passed": true
+  },
+  {
+    "check": "C04 cluster training and holdout disjoint",
+    "passed": true
+  },
+  {
+    "check": "C04 cluster agreement in valid range",
+    "passed": true
+  },
+  {
+    "check": "C04 stricter duration retains no more rows",
+    "passed": true
+  },
+  {
+    "check": "C04 100 combined excerpts",
+    "passed": true
+  },
+  {
+    "check": "C04 feasibility expected yield reaches target",
+    "passed": true
+  },
+  {
+    "check": "C04 modeled panel allocation sums to 1",
+    "passed": true
+  },
+  {
+    "check": "C05 MDE finite and positive",
+    "passed": true
+  },
+  {
+    "check": "C05 target sample positive",
+    "passed": true
+  },
+  {
+    "check": "C05 choice train and holdout disjoint",
+    "passed": true
+  },
+  {
+    "check": "C05 holdout counts reconcile",
+    "passed": true
+  },
+  {
+    "check": "C05 holdout predicted probabilities finite",
+    "passed": true
+  },
+  {
+    "check": "C05 holdout log losses finite",
+    "passed": true
+  },
+  {
+    "check": "C05 cluster training and holdout disjoint",
+    "passed": true
+  },
+  {
+    "check": "C05 cluster agreement in valid range",
+    "passed": true
+  },
+  {
+    "check": "C05 stricter duration retains no more rows",
+    "passed": true
+  },
+  {
+    "check": "C05 100 combined excerpts",
+    "passed": true
+  },
+  {
+    "check": "C05 feasibility expected yield reaches target",
+    "passed": true
+  },
+  {
+    "check": "C05 modeled panel allocation sums to 1",
+    "passed": true
+  },
+  {
+    "check": "12 unique commercial opportunities",
+    "passed": true
+  },
+  {
+    "check": "Probabilities in bounds",
+    "passed": true
+  },
+  {
+    "check": "All pipeline fees exceed direct cost at base",
+    "passed": true
+  },
+  {
+    "check": "Expected fee no greater than nominal",
+    "passed": true
+  },
+  {
+    "check": "24 closed bid fixtures reconcile",
+    "passed": true
+  },
+  {
+    "check": "Win and loss both represented",
+    "passed": true
+  }
+]

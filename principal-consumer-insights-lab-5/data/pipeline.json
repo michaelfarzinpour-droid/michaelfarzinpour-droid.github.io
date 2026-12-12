@@ -1,0 +1,134 @@
+[
+  {
+    "id": "O01",
+    "client": "Aster Mobile / core",
+    "stage": "Qualified",
+    "probability": 0.25,
+    "fee": 46800,
+    "direct_cost": 33696,
+    "decision_week": 2,
+    "owner": "Account director",
+    "next_step": "Validate decision & budget"
+  },
+  {
+    "id": "O02",
+    "client": "Cedar Pantry / core",
+    "stage": "Proposal",
+    "probability": 0.45,
+    "fee": 52200,
+    "direct_cost": 38889,
+    "decision_week": 3,
+    "owner": "Sales lead",
+    "next_step": "Send scoped proposal"
+  },
+  {
+    "id": "O03",
+    "client": "Juniper Stream / core",
+    "stage": "Finalist",
+    "probability": 0.65,
+    "fee": 75900,
+    "direct_cost": 58443,
+    "decision_week": 4,
+    "owner": "Research lead",
+    "next_step": "Method defense"
+  },
+  {
+    "id": "O04",
+    "client": "Harbor Home / core",
+    "stage": "Negotiation",
+    "probability": 0.8,
+    "fee": 52650,
+    "direct_cost": 41857,
+    "decision_week": 5,
+    "owner": "Account director",
+    "next_step": "Confirm terms & resource gate"
+  },
+  {
+    "id": "O05",
+    "client": "Lumen Care / core",
+    "stage": "Qualified",
+    "probability": 0.25,
+    "fee": 67500,
+    "direct_cost": 48600,
+    "decision_week": 6,
+    "owner": "Sales lead",
+    "next_step": "Validate decision & budget"
+  },
+  {
+    "id": "O06",
+    "client": "Aster Mobile / expansion",
+    "stage": "Proposal",
+    "probability": 0.45,
+    "fee": 82800,
+    "direct_cost": 61686,
+    "decision_week": 7,
+    "owner": "Research lead",
+    "next_step": "Send scoped proposal"
+  },
+  {
+    "id": "O07",
+    "client": "Cedar Pantry / expansion",
+    "stage": "Finalist",
+    "probability": 0.65,
+    "fee": 37700,
+    "direct_cost": 29029,
+    "decision_week": 2,
+    "owner": "Account director",
+    "next_step": "Method defense"
+  },
+  {
+    "id": "O08",
+    "client": "Juniper Stream / expansion",
+    "stage": "Negotiation",
+    "probability": 0.8,
+    "fee": 59400,
+    "direct_cost": 47223,
+    "decision_week": 3,
+    "owner": "Sales lead",
+    "next_step": "Confirm terms & resource gate"
+  },
+  {
+    "id": "O09",
+    "client": "Harbor Home / expansion",
+    "stage": "Qualified",
+    "probability": 0.25,
+    "fee": 93150,
+    "direct_cost": 67068,
+    "decision_week": 4,
+    "owner": "Research lead",
+    "next_step": "Validate decision & budget"
+  },
+  {
+    "id": "O10",
+    "client": "Lumen Care / expansion",
+    "stage": "Proposal",
+    "probability": 0.45,
+    "fee": 48750,
+    "direct_cost": 36319,
+    "decision_week": 5,
+    "owner": "Account director",
+    "next_step": "Send scoped proposal"
+  },
+  {
+    "id": "O11",
+    "client": "Aster Mobile / expansion",
+    "stage": "Finalist",
+    "probability": 0.65,
+    "fee": 64800,
+    "direct_cost": 49896,
+    "decision_week": 6,
+    "owner": "Sales lead",
+    "next_step": "Method defense"
+  },
+  {
+    "id": "O12",
+    "client": "Cedar Pantry / expansion",
+    "stage": "Negotiation",
+    "probability": 0.8,
+    "fee": 66700,
+    "direct_cost": 53026,
+    "decision_week": 7,
+    "owner": "Research lead",
+    "next_step": "Confirm terms & resource gate"
+  }
+]

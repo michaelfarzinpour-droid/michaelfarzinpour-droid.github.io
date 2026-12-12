@@ -1,0 +1,602 @@
+[
+  {
+    "name": "Discovery",
+    "prompt": "Client wants an immediate launch recommendation before the decision criteria are clear.",
+    "options": [
+      {
+        "text": "Define the business decision, primary outcome, practical lift and downstream measurement.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Ask for a broad consumer survey.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Promise a winning concept.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      }
+    ],
+    "rationale": "Aligning the study to a decision prevents expensive but irrelevant findings."
+  },
+  {
+    "name": "Proposal scope",
+    "prompt": "Account director asks for a proposal before the design and feasibility are settled.",
+    "options": [
+      {
+        "text": "Send a generic methods menu.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Guarantee significance and leave scope open.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "Document scope, sample, exclusions, deliverables, assumptions and change control.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      }
+    ],
+    "rationale": "A credible proposal ties each research activity to a decision, not a guaranteed outcome."
+  },
+  {
+    "name": "Sales pitch",
+    "prompt": "Sales wants to claim the project will generate revenue.",
+    "options": [
+      {
+        "text": "Claim guaranteed revenue uplift.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "Frame value as decision risk reduction; offer a base design and optional validation.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Lead with the largest synthetic lift.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      }
+    ],
+    "rationale": "The research cannot establish revenue; sell the decision framework and evidence quality."
+  },
+  {
+    "name": "Pricing & margin",
+    "prompt": "The client asks for a 10% discount while preserving all work.",
+    "options": [
+      {
+        "text": "Recalculate contribution margin and offer an explicitly scoped alternative.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Discount without recalculating cost.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Remove QA without telling the client.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      }
+    ],
+    "rationale": "Protect method quality and use transparent scope trade-offs."
+  },
+  {
+    "name": "Quantitative design",
+    "prompt": "The sponsor wants five outcomes and a winner on any significant comparison.",
+    "options": [
+      {
+        "text": "Test everything and select the largest effect.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Treat preference as guaranteed sales.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "Predefine the primary intent contrast, a 3-point practical threshold and multiplicity strategy.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      }
+    ],
+    "rationale": "Separate statistical and practical significance; guard against selective reporting."
+  },
+  {
+    "name": "Qualitative research",
+    "prompt": "A compelling scripted quote contradicts the quantitative trend.",
+    "options": [
+      {
+        "text": "Delete the inconvenient excerpt.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "Investigate the discrepancy and report it as a hypothesis, not prevalence.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Use the quote as a representative statistic.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      }
+    ],
+    "rationale": "Qualitative evidence explains possible mechanisms; the scripted excerpts are not observed testimony."
+  },
+  {
+    "name": "Sampling & panels",
+    "prompt": "A quota cell is slow and the client asks to broaden eligibility.",
+    "options": [
+      {
+        "text": "Discuss feasible quota alternatives and document implications before approval.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Quietly change target eligibility.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Replace missing respondents with generated records.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      }
+    ],
+    "rationale": "Nonprobability panels and weighting cannot justify population representativeness."
+  },
+  {
+    "name": "Fraud & quality",
+    "prompt": "A seeded batch contains duplicate IDs, speeders, failed checks and ineligible rows.",
+    "options": [
+      {
+        "text": "Delete all low-intent answers.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Ignore problems to meet sample size.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "Apply prespecified flags, retain an audit trail and reconcile sample counts.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      }
+    ],
+    "rationale": "Outcome-blind exclusions protect integrity; flagged records are not proof of real fraud."
+  },
+  {
+    "name": "Concurrent delivery",
+    "prompt": "Two proposals need review while the fieldwork team reports a quota gap.",
+    "options": [
+      {
+        "text": "Promise all deadlines without checking capacity.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "Prioritize the quality gate, assign owners and communicate revised milestones.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Give every request equal urgency.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      }
+    ],
+    "rationale": "A visible dependency and capacity review protects delivery quality."
+  },
+  {
+    "name": "AI validation",
+    "prompt": "Mock AI labels are available for a qualitative readout.",
+    "options": [
+      {
+        "text": "Compare against reference coding, adjudicate errors and keep human sign-off.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Publish the themes because the agreement is high.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Upload confidential client data to an unapproved tool.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      }
+    ],
+    "rationale": "The simulated agreement is not evidence of a live model’s accuracy."
+  },
+  {
+    "name": "Executive storytelling",
+    "prompt": "The client wants the statistically significant result in the headline.",
+    "options": [
+      {
+        "text": "Lead with p-values alone.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Claim the concept caused real purchases.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "State the decision, effect, uncertainty, practical threshold and next step.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      }
+    ],
+    "rationale": "Evidence must connect to the business question without overstating intent."
+  },
+  {
+    "name": "Objection handling",
+    "prompt": "The client asks why a weak or negative result cannot be called a win.",
+    "options": [
+      {
+        "text": "Hide the negative comparison.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "Explain the interval and decision threshold; propose a bounded next test.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Change the primary outcome after seeing results.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      }
+    ],
+    "rationale": "A trusted advisor protects credibility even when evidence challenges the desired outcome."
+  },
+  {
+    "name": "Analyst coaching",
+    "prompt": "A junior analyst reports a percentage-point difference as percent growth.",
+    "options": [
+      {
+        "text": "Coach using the denominator, independent recalculation and documented sign-off.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Fix the slide silently.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Publicly blame the analyst.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      }
+    ],
+    "rationale": "Coaching should build capability and prevent repeated errors."
+  },
+  {
+    "name": "Retention & expansion",
+    "prompt": "The client asks what research to buy next.",
+    "options": [
+      {
+        "text": "Pitch the most expensive package regardless of need.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Claim a renewal has already been secured.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "Recommend a targeted follow-up only where uncertainty or execution risk warrants it.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      }
+    ],
+    "rationale": "Expansion must be contingent on value and feasibility; no actual sale occurred."
+  },
+  {
+    "name": "Executive presentation",
+    "prompt": "An executive requests a go/no-go decision in five minutes.",
+    "options": [
+      {
+        "text": "Recommend universal rollout regardless of uncertainty.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "Use the decision rule, business guardrails and a clear owner/measurement plan.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Present all analysis tables without a decision.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      }
+    ],
+    "rationale": "A principal consultant makes uncertainty usable and specifies the next action."
+  },
+  {
+    "name": "Competitive RFP",
+    "prompt": "A competitor bids 20% less. Procurement asks for your best price and identical scope.",
+    "options": [
+      {
+        "text": "Show a lean option that preserves the primary decision and transparent QA; price optional qualitative depth separately.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Match the competitor without checking direct margin.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "Offer a discount conditional on fewer review rounds but leave sample feasibility unresolved.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      }
+    ],
+    "rationale": "Separate scope, methodological safeguards and price; do not promise a winning outcome."
+  },
+  {
+    "name": "Panel feasibility",
+    "prompt": "Incidence is half the assumption after soft launch. The client insists on the original deadline.",
+    "options": [
+      {
+        "text": "Replace hard-to-reach respondents with easier completes without disclosure.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "Raise incentives without first investigating screen-out reasons.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Pause, recalculate required starts and blend vetted sources; negotiate timeline or target revision.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      }
+    ],
+    "rationale": "Verify incidence and quality before changing recruitment; obtain written scope approval."
+  },
+  {
+    "name": "Power and practical significance",
+    "prompt": "An executive demands a definitive 3 pp answer from an underpowered survey.",
+    "options": [
+      {
+        "text": "Report the point estimate and ask for a later test without explaining power.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Explain MDE and uncertainty; propose a larger or more targeted test with budget and timeline implications.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Promise significance if a favorable subgroup is selected.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      }
+    ],
+    "rationale": "Predefine endpoints, familywise error and practical threshold before expanding the study."
+  },
+  {
+    "name": "Preference holdout challenge",
+    "prompt": "A choice model outperforms chance in training but generalization is unknown.",
+    "options": [
+      {
+        "text": "Separate train and holdout tasks, compare log loss to a naive baseline, state limitations.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Present training accuracy as expected market share.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "Report holdout accuracy but ignore calibration and baseline.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      }
+    ],
+    "rationale": "A held-out synthetic task tests internal generalization only; never infer observed purchase share."
+  },
+  {
+    "name": "Segmentation stability",
+    "prompt": "Two separately trained cluster solutions disagree on common holdout records.",
+    "options": [
+      {
+        "text": "Rename all clusters as proven personas and send targeting lists.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "Show clusters as exploratory but retain precise targeting forecasts.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Avoid operational persona targeting; investigate scaling, k, stability and external validation.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      }
+    ],
+    "rationale": "Low ARI undermines segment reproducibility; prefer robust measured attributes for now."
+  },
+  {
+    "name": "Conflicting qualitative evidence",
+    "prompt": "Quantitative lift is positive, but scripted excerpts reveal price and trust tensions.",
+    "options": [
+      {
+        "text": "Summarize only the dominant theme and acknowledge limitations.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Use a joint display, preserve disconfirming evidence and design a real follow-up interview protocol.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Treat the excerpts as proof of the causal mechanism.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      }
+    ],
+    "rationale": "Mixed-methods triangulation generates hypotheses; these excerpts are scripted, not independent evidence."
+  },
+  {
+    "name": "Pressure to omit negative results",
+    "prompt": "A sponsor requests removing an unfavorable result from the board presentation.",
+    "options": [
+      {
+        "text": "Keep the finding and uncertainty, offer a bounded alternative, escalate integrity concerns if pressure persists.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Remove the result to protect the account.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "Move it to an appendix without an explicit summary.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      }
+    ],
+    "rationale": "Protect the client from decision risk while maintaining a traceable, complete account."
+  },
+  {
+    "name": "Corrective analyst coaching",
+    "prompt": "A junior analyst used an unapproved filter and the final readout is due tomorrow.",
+    "options": [
+      {
+        "text": "Fix the file silently and publish on schedule.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      },
+      {
+        "text": "Delay delivery but provide no learning or review plan.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Freeze delivery, pair on a reproducible correction, document impact, assign reviewer and coach privately.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      }
+    ],
+    "rationale": "Separate correction from coaching; verify all affected outputs and obtain sign-off."
+  },
+  {
+    "name": "Account expansion and negotiation",
+    "prompt": "A client requests a free tracking wave after an inconclusive study.",
+    "options": [
+      {
+        "text": "Offer a discount without confirming the decision, staffing or margin.",
+        "score": 1,
+        "days": 2,
+        "margin": -1
+      },
+      {
+        "text": "Offer a separately scoped validation wave with success criteria, cost and approval gate; do not oversell.",
+        "score": 2,
+        "days": 0,
+        "margin": 0
+      },
+      {
+        "text": "Promise free work and guaranteed business lift.",
+        "score": 0,
+        "days": 5,
+        "margin": -4
+      }
+    ],
+    "rationale": "Retention follows trust and value; forecast opportunities probabilistically, not as booked revenue."
+  }
+]
