@@ -1,0 +1,342 @@
+[
+  {
+    "name": "Research intake",
+    "decisions": [
+      {
+        "question": "Client asks for “the best trailer” before defining success.",
+        "good": "Agree on primary viewing intent and a minimum useful difference.",
+        "bad": "Use the highest attention score.",
+        "reason": "Define decision, audience and KPI before fielding."
+      },
+      {
+        "question": "Two studios want results on the same Friday.",
+        "good": "Negotiate staged toplines and lock separate QA gates.",
+        "bad": "Promise both full reports without checking capacity.",
+        "reason": "Protect accuracy and communicate milestones."
+      }
+    ]
+  },
+  {
+    "name": "Title positioning",
+    "decisions": [
+      {
+        "question": "Signal Coast needs a hook.",
+        "good": "Test the missing-brother hook against the distress-code premise.",
+        "bad": "Reveal the entire mystery.",
+        "reason": "Retain mystery while making stakes legible."
+      },
+      {
+        "question": "The Last Relay client wants more character shots.",
+        "good": "Retain the physical challenge in the opening and test the character beat later.",
+        "bad": "Replace the obstacle with a generic reaction shot.",
+        "reason": "The premise is part of the genre promise."
+      }
+    ]
+  },
+  {
+    "name": "Storyboard lab",
+    "decisions": [
+      {
+        "question": "An editor suggests changing hook, music and CTA together.",
+        "good": "Hold other elements fixed for the isolated hook test.",
+        "bad": "Change everything and attribute lift to hook.",
+        "reason": "Bundling changes prevents isolation."
+      },
+      {
+        "question": "A 15-second cut has four dense exposition beats.",
+        "good": "Simplify to one conflict and a readable CTA.",
+        "bad": "Speed up all captions.",
+        "reason": "Respect readability and cognitive load."
+      }
+    ]
+  },
+  {
+    "name": "Platform strategy",
+    "decisions": [
+      {
+        "question": "YouTube uses a 30s cut; TikTok a 15s cut.",
+        "good": "Cross both durations on each platform before comparing.",
+        "bad": "Call the observed difference a platform effect.",
+        "reason": "Separating duration from platform requires a crossed design."
+      },
+      {
+        "question": "Instagram overlay covers a key line.",
+        "good": "Move captions into a safe area and retest readability.",
+        "bad": "Assume audio resolves the problem.",
+        "reason": "Consider silent viewing and interface obstruction."
+      }
+    ]
+  },
+  {
+    "name": "Sampling",
+    "decisions": [
+      {
+        "question": "Quota for older viewers trails by 20%.",
+        "good": "Extend targeted recruiting and monitor quality.",
+        "bad": "Replace older viewers with younger ones.",
+        "reason": "Preserve target composition."
+      },
+      {
+        "question": "A vendor proposes opt-in fans only.",
+        "good": "Document target audience and recruit non-fans too.",
+        "bad": "Use fans as a population estimate.",
+        "reason": "Genre affinity changes intent."
+      }
+    ]
+  },
+  {
+    "name": "Fieldwork",
+    "decisions": [
+      {
+        "question": "Vendor delivers duplicate participant IDs.",
+        "good": "Quarantine and reconcile IDs before releasing a topline.",
+        "bad": "Count each record as a unique person.",
+        "reason": "One person must not contribute duplicate records."
+      },
+      {
+        "question": "Speeding flags differ by assigned arm.",
+        "good": "Audit exclusion rules and report all-row sensitivity.",
+        "bad": "Remove only low-intent responses.",
+        "reason": "Post-assignment exclusion can bias comparisons."
+      }
+    ]
+  },
+  {
+    "name": "Creative diagnostics",
+    "decisions": [
+      {
+        "question": "Character-first attention improves but pooled intent is flat.",
+        "good": "Use intent and title-specific evidence; retain attention as diagnostic.",
+        "bad": "Roll out B everywhere.",
+        "reason": "Attention does not establish downstream effectiveness."
+      },
+      {
+        "question": "A title has high emotion but low clarity.",
+        "good": "Revise one explanatory beat and test again.",
+        "bad": "Increase emotional intensity only.",
+        "reason": "Look for a plausible viewing barrier."
+      }
+    ]
+  },
+  {
+    "name": "Title inference",
+    "decisions": [
+      {
+        "question": "Eight title comparisons are requested.",
+        "good": "Use Holm adjustment for the prespecified title family.",
+        "bad": "Select the lowest raw p-value.",
+        "reason": "Protect against false positives across titles."
+      },
+      {
+        "question": "A title difference is not significant.",
+        "good": "Report uncertainty and test if the interval includes meaningful effects.",
+        "bad": "Declare the two cuts identical.",
+        "reason": "Nonsignificance does not establish equivalence."
+      }
+    ]
+  },
+  {
+    "name": "Audience personas",
+    "decisions": [
+      {
+        "question": "Genre loyalists show higher intent.",
+        "good": "Treat segment findings as exploratory and validate.",
+        "bad": "Claim genre loyalty causes watching.",
+        "reason": "Segment is measured, not randomized."
+      },
+      {
+        "question": "A small subgroup has a large apparent effect.",
+        "good": "Check sample size, interval and repeatability.",
+        "bad": "Allocate all spend to that subgroup.",
+        "reason": "Avoid overreacting to noisy cells."
+      }
+    ]
+  },
+  {
+    "name": "Qualitative synthesis",
+    "decisions": [
+      {
+        "question": "A viewer loves the hero but cannot explain the premise.",
+        "good": "Code mixed themes and retain the contradiction.",
+        "bad": "Assign only positive sentiment.",
+        "reason": "Diagnostic nuance matters."
+      },
+      {
+        "question": "Scripted feedback is evenly distributed by theme.",
+        "good": "Use it to practice coding, not estimate prevalence.",
+        "bad": "Report theme percentages as consumer evidence.",
+        "reason": "Scripted distributions reflect authorship."
+      }
+    ]
+  },
+  {
+    "name": "Coding QA",
+    "decisions": [
+      {
+        "question": "The local rule classifier agrees with authored labels.",
+        "good": "Inspect errors and test on independently labeled real text before claiming validity.",
+        "bad": "Advertise the score as LLM accuracy.",
+        "reason": "Template overlap inflates apparent validity."
+      },
+      {
+        "question": "Two coders disagree on the primary theme.",
+        "good": "Preserve both codes, adjudicate and record rationale.",
+        "bad": "Change the reference until agreement rises.",
+        "reason": "Maintain an audit trail."
+      }
+    ]
+  },
+  {
+    "name": "Campaign lift",
+    "decisions": [
+      {
+        "question": "Some assigned viewers do not see the ad.",
+        "good": "Compare assigned groups, including nonexposed treatment members.",
+        "bad": "Compare only exposed users with controls.",
+        "reason": "ITT preserves assignment."
+      },
+      {
+        "question": "Watchlist lift is positive.",
+        "good": "Translate to a fictional proxy and propose real conversion validation.",
+        "bad": "Claim box office revenue increased.",
+        "reason": "The proxy is not actual viewing or sales."
+      }
+    ]
+  },
+  {
+    "name": "Driver analysis",
+    "decisions": [
+      {
+        "question": "Genre affinity predicts intent in regression.",
+        "good": "Treat adjusted odds ratios as conditional associations.",
+        "bad": "Claim changing affinity causes intent.",
+        "reason": "Measured covariates and post-exposure metrics are not randomized."
+      },
+      {
+        "question": "A stakeholder wants only the largest odds ratio.",
+        "good": "Explain uncertainty, baseline and metric units.",
+        "bad": "Rank all variables without context.",
+        "reason": "Scale and confounding matter."
+      }
+    ]
+  },
+  {
+    "name": "Revision briefs",
+    "decisions": [
+      {
+        "question": "Signal Coast favors B in the synthetic comparison.",
+        "good": "Preserve the character hook and test a clearer mystery beat.",
+        "bad": "Lock final creative with no confirmatory test.",
+        "reason": "A revised cut is a new treatment."
+      },
+      {
+        "question": "The Long Weekend favors A.",
+        "good": "Keep the cabin premise early; test character humor in the middle.",
+        "bad": "Remove the comedic setup.",
+        "reason": "Use the evidence to formulate a testable revision."
+      }
+    ]
+  },
+  {
+    "name": "Budget tradeoffs",
+    "decisions": [
+      {
+        "question": "One client requests a third cut after scope lock.",
+        "good": "Estimate incremental cost and timing; obtain written scope approval.",
+        "bad": "Absorb untracked work.",
+        "reason": "Manage tradeoffs explicitly."
+      },
+      {
+        "question": "Budget is constrained before launch.",
+        "good": "Prioritize the most consequential uncertainty and protect control sample.",
+        "bad": "Cut the holdout to fund extra variations.",
+        "reason": "A credible comparison is more valuable than more assets."
+      }
+    ]
+  },
+  {
+    "name": "Analyst coaching",
+    "decisions": [
+      {
+        "question": "Junior analyst reports 8% lift instead of 8 pp.",
+        "good": "Review denominators and correct percentage-point wording.",
+        "bad": "Leave the ambiguity in the deck.",
+        "reason": "Relative and absolute effects differ."
+      },
+      {
+        "question": "Analyst uses post-treatment diagnostics as causal predictors.",
+        "good": "Explain associational interpretation and revise the claim.",
+        "bad": "Publish causal language to satisfy the client.",
+        "reason": "Support growth while protecting validity."
+      }
+    ]
+  },
+  {
+    "name": "Client revision",
+    "decisions": [
+      {
+        "question": "Marketing VP asks to remove unfavorable title results.",
+        "good": "Retain the full family and present implications constructively.",
+        "bad": "Hide the results.",
+        "reason": "Research integrity protects the client."
+      },
+      {
+        "question": "Creative director challenges a recommendation.",
+        "good": "Show the exact scene hypothesis and design a follow-up test.",
+        "bad": "Defend the statistic without discussing creative.",
+        "reason": "Bridge evidence and craft."
+      }
+    ]
+  },
+  {
+    "name": "Trend intelligence",
+    "decisions": [
+      {
+        "question": "A platform publishes creative best practices.",
+        "good": "Translate guidance into hypotheses, not guaranteed lift.",
+        "bad": "Apply vendor benchmark as a universal effect.",
+        "reason": "Vendor evidence is context-specific."
+      },
+      {
+        "question": "Streaming share changes in a published month.",
+        "good": "Record period and denominator and use it as context.",
+        "bad": "Treat TV watch-time as mobile-ad reach.",
+        "reason": "Avoid mismatched populations."
+      }
+    ]
+  },
+  {
+    "name": "Executive storytelling",
+    "decisions": [
+      {
+        "question": "Only three minutes remain in a readout.",
+        "good": "Lead with decision, uncertainty and next action.",
+        "bad": "Walk through every coefficient.",
+        "reason": "Executive time is scarce."
+      },
+      {
+        "question": "Stakeholder asks if intent equals sales.",
+        "good": "Distinguish stated intent, watchlist proxy and observed sales.",
+        "bad": "Describe the three as interchangeable.",
+        "reason": "Protect interpretation."
+      }
+    ]
+  },
+  {
+    "name": "Release gate",
+    "decisions": [
+      {
+        "question": "A new data file arrives after sign-off.",
+        "good": "Version the data, rerun checks and notify owners.",
+        "bad": "Overwrite the approved file silently.",
+        "reason": "Reproducibility and governance matter."
+      },
+      {
+        "question": "The client approves a revised storyboard.",
+        "good": "Record approval and launch a fresh confirmatory test.",
+        "bad": "Reuse original effect as the revision effect.",
+        "reason": "Creative changes require validation."
+      }
+    ]
+  }
+]
