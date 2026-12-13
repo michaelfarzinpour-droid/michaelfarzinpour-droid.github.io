@@ -1,0 +1,1 @@
+Reproduce original SQLite 3.46.1 binary and publish only exact SHA-256 match.
