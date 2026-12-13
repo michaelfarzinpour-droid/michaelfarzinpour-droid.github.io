@@ -1,1 +1,1 @@
-Retry on Ubuntu 24.04 and Python 3.11 with SQLite 3.46.1; exact SHA-256 required.
+Run database-only CSV reconstruction with strict original SHA-256 verification.
