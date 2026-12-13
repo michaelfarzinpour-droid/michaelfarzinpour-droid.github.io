@@ -1,9 +1,9 @@
-name: Complete evaluation lab 5.0 publication
+name: Restore hash verified evaluation lab datasets
 on:
   push:
     branches: [main]
     paths:
-      - 'adult-technology-workforce-evaluation-lab-5/.publication-transfer/ready.json'
+      - 'adult-technology-workforce-evaluation-lab-5/.publication-transfer/regenerate-trigger.txt'
 permissions:
   contents: write
 jobs:
@@ -11,27 +11,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Verify and restore original files
-        run: |
-          python - <<'PY'
-          import pathlib, json, base64, hashlib, zipfile, io
-          root = pathlib.Path('adult-technology-workforce-evaluation-lab-5')
-          transfer = root / '.publication-transfer'
-          metadata = json.loads((transfer / 'ready.json').read_text())
-          data = base64.b64decode(''.join((transfer / f'part-{i:03d}.txt').read_text().strip() for i in range(metadata['parts'])), validate=True)
-          assert hashlib.sha256(data).hexdigest() == metadata['archive_sha256']
-          allowed = {'data/browser_data.js','data/crm_quarantine_pass.csv','data/crm_staging.csv','data/followups.csv','data/learners.csv','data/synthetic_crm.sqlite','data/tableau_learner_12m.csv','data/tableau_longitudinal.csv'}
-          with zipfile.ZipFile(io.BytesIO(data)) as z:
-              assert set(z.namelist()) == allowed
-              assert z.testzip() is None
-              for name in z.namelist():
-                  blob = z.read(name)
-                  assert hashlib.sha256(blob).hexdigest() == metadata['files'][name]
-                  (root / name).write_bytes(blob)
-          print('All eight original files restored and SHA-256 verified.')
-          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 scikit-learn==1.8.0
+      - run: python adult-technology-workforce-evaluation-lab-5/.publication-transfer/regenerate.py
+      - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add adult-technology-workforce-evaluation-lab-5/data
-          git commit -m 'Restore and verify original Version 5.0 datasets'
-          git push origin main
+          if ! git diff --cached --quiet; then
+            git commit -m 'Restore original hash-verified datasets'
+            git push origin main
+          fi
