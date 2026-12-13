@@ -1,0 +1,34 @@
+name: Restore interconnection lab hourly data
+on:
+  push:
+    paths:
+      - '.github/workflows/restore-interconnection-hourly.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Reproduce and verify original data
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install numpy==1.24.0
+          tmp=$(mktemp -d)
+          mkdir -p "$tmp/analysis"
+          cp interconnection-lab-6/analysis/run.py "$tmp/analysis/run.py"
+          python "$tmp/analysis/run.py"
+          echo 'ffa40c97e5047ac1517cc5c7a789269fbeb39975908e9d0347f5d8ccda3f16d2  '"$tmp/data/hourly_profiles.csv" | sha256sum -c -
+          cp "$tmp/data/hourly_profiles.csv" interconnection-lab-6/data/hourly_profiles.csv
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- interconnection-lab-6/data/hourly_profiles.csv
+          if ! git diff --cached --quiet; then
+            git commit -m 'Restore checksum-verified original hourly dataset'
+            git push
+          fi
