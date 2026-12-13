@@ -1,0 +1,35 @@
+check,passed
+raw row count,True
+quarantine count,True
+clean unique keys,True
+clean count,True
+chronological split,True
+positive exposure,True
+claim and loss nonnegative,True
+zero claims zero loss,True
+holdout region totals,True
+calibration totals,True
+gross less recovery equals net,True
+annual recovery cap,True
+nonnegative net,True
+trial count,True
+event gross nonnegative,True
+event and annual totals reconcile,True
+rate bridge 0.8/0,True
+rate bridge 0.8/5000000.0,True
+rate bridge 0.8/10000000.0,True
+rate bridge 0.8/20000000.0,True
+rate bridge 1/0,True
+rate bridge 1/5000000.0,True
+rate bridge 1/10000000.0,True
+rate bridge 1/20000000.0,True
+rate bridge 1.25/0,True
+rate bridge 1.25/5000000.0,True
+rate bridge 1.25/10000000.0,True
+rate bridge 1.25/20000000.0,True
+rate bridge 1.5/0,True
+rate bridge 1.5/5000000.0,True
+rate bridge 1.5/10000000.0,True
+rate bridge 1.5/20000000.0,True
+base AEP at least OEP,True
+no reinsurance recovery,True
