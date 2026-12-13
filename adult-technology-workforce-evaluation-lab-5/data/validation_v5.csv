@@ -1,0 +1,75 @@
+check,passed
+S01: learner uniqueness,True
+S01: three followups per learner,True
+S02: learner uniqueness,True
+S02: three followups per learner,True
+S03: learner uniqueness,True
+S03: three followups per learner,True
+S04: learner uniqueness,True
+S04: three followups per learner,True
+S05: learner uniqueness,True
+S05: three followups per learner,True
+S06: learner uniqueness,True
+S06: three followups per learner,True
+S07: learner uniqueness,True
+S07: three followups per learner,True
+S08: learner uniqueness,True
+S08: three followups per learner,True
+S09: learner uniqueness,True
+S09: three followups per learner,True
+S10: learner uniqueness,True
+S10: three followups per learner,True
+S11: learner uniqueness,True
+S11: three followups per learner,True
+S12: learner uniqueness,True
+S12: three followups per learner,True
+S13: learner uniqueness,True
+S13: three followups per learner,True
+S14: learner uniqueness,True
+S14: three followups per learner,True
+S15: learner uniqueness,True
+S15: three followups per learner,True
+S16: learner uniqueness,True
+S16: three followups per learner,True
+S17: learner uniqueness,True
+S17: three followups per learner,True
+S18: learner uniqueness,True
+S18: three followups per learner,True
+S19: learner uniqueness,True
+S19: three followups per learner,True
+S20: learner uniqueness,True
+S20: three followups per learner,True
+S21: learner uniqueness,True
+S21: three followups per learner,True
+S22: learner uniqueness,True
+S22: three followups per learner,True
+S23: learner uniqueness,True
+S23: three followups per learner,True
+S24: learner uniqueness,True
+S24: three followups per learner,True
+3m unique,True
+3m denominator,True
+3m missing outcomes,True
+3m employed bounds,True
+6m unique,True
+6m denominator,True
+6m missing outcomes,True
+6m employed bounds,True
+12m unique,True
+12m denominator,True
+12m missing outcomes,True
+12m employed bounds,True
+rollout 12 early sites,True
+no treatment before month 19,True
+all treated post,True
+rollout 12000,True
+probability range,True
+positive finite weights,True
+ESS <= n,True
+GEE converged,True
+mixed converged,True
+CRM seeded recovery,True
+CRM reconciliation,True
+CRM accepted uniqueness,True
+power positive,True
+transition row totals,True

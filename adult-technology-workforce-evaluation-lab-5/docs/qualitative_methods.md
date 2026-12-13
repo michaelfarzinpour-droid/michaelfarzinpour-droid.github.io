@@ -1,0 +1,17 @@
+# Qualitative inquiry and joint display
+Version 5 adds 480 authored fictional vignettes (eight themes, four contrasting perspectives, 15 contexts). These are structured scenario variations built from 32 core statements, NOT actual interview transcripts or independent observations. Preserve the original Version 4 file as a historical fixture. Use `qualitative_v5.csv` for the new exercise.
+
+## Coding and collection protocol
+Recruit purposively across campus, modality, completion/noncompletion and job outcomes, including hard-to-reach learners; use separate staff/employer interviews to reduce power imbalance. Offer voluntary participation, accessible modalities, opt-out, consent to recording, and non-retaliation. Begin with open experience questions, probe contrasting cases and ask for examples rather than leading with a hypothesis. Remove identifying details. Follow-up survey response is not consent to qualitative contact. Use the original instruments plus these probes: What support arrived too late? What worked differently for remote and onsite learners? Describe a time a credential did not help. What would change your decision to continue? What would make follow-up safe and convenient?
+
+Codebook: schedule (time/availability), digital access (devices/connectivity), coaching (career support), employer alignment (job task relevance), financial stability (costs/lost income), credential value (exam access/market signal), belonging (participation climate), follow-up (contact/consent). Apply primary code to central meaning; record secondary codes separately; exclude mere references without experience or mechanism. Compare negative cases, log disagreements and revisit definitions before full coding. No claim of thematic saturation.
+
+A 96-row **simulated coder-label fixture** contains 18 intentionally injected disagreements; 78/96 agreement (81.25%), Cohen's κ≈.785. This validates the calculation and illustrates adjudication only, NOT reliability of human coding. A real study requires trained independent coders, blind double coding, agreement review, recoding and audit trail.
+
+| Quantitative signal (synthetic) | Fictional qualitative explanation or counterexample | Joint interpretation | Action and test |
+|---|---|---|---|
+| Coaching completion ITT +6.69 pp | A coach helps with tasks; reminders without practical help are a negative case. | Possible mechanisms, not empirically verified by authored text. | Record fidelity, randomize structured vs usual coaching in replication. |
+| 12m coverage 78.2% | Changed phone numbers and inappropriate contact cadence illustrate competing follow-up barriers. | Nonresponse can bias observed employment; text cannot establish missingness mechanism. | Consent-based contact refresh; test outreach variants. |
+| Credential rate 50.4% | Exam voucher access vs delayed external test; employers value skill evidence too. | Measure completion and verified credential distinctly. | Audit voucher redemption and exam scheduling; test access support. |
+| Regional/modality descriptive comparisons | Flexibility helps some; unreliable connectivity and fixed assessment schedules disadvantage others. | Composition and implementation may explain differences. | Examine access, baseline mix, fidelity; avoid causal claims from raw rates. |
+| Median paired earnings change +$14,100 (respondents) | Local entry-level pay may be unaffordable despite job start. | Job placement is not sufficient for economic mobility. | Track wage quality, hours and sustained employment; verify with consented records. |

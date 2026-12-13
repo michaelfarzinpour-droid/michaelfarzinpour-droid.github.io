@@ -1,0 +1,16 @@
+check,passed
+"12,000 unique learners",True
+24 sites,True
+36 enrollment months,True
+"36,000 unique person-wave rows",True
+site keys complete,True
+follow-up keys complete,True
+nonrespondents have missing outcomes,True
+respondents have observed employment,True
+credential requires completion,True
+tech employment subset of employment,True
+earnings nonnegative,True
+480 scripted excerpts,True
+retention observed only among employed respondents,True
+coaching allocation binary,True
+all three follow-up waves,True
