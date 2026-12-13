@@ -1,0 +1,11 @@
+id,source,url,review_date,application,limit
+S01,CDI Rate Regulation Branch,https://www.insurance.ca.gov/0500-about-us/02-department/075-rrb/,2026-12-12,Prior approval and fair rate review,Not an actuarial formula
+S02,CDI Sustainable Insurance Strategy,https://www.insurance.ca.gov/01-consumers/180-climate-change/Sustainable-Insurance-Strategy.cfm,2026-12-12,Market stability and reform context,Not a model approval
+S03,CDI Prior Approval Rate Filing Information,https://www.insurance.ca.gov/0250-insurers/0800-rate-filings/0200-prior-approval-factors/,2026-12-12,Current instructions and forms,Consult operative requirements before filing
+S04,CDI Rate Filings,https://www.insurance.ca.gov/0250-insurers/0800-rate-filings/,2026-12-12,SERFF submission context,No filing submitted
+S05,CDI model advisor and PRID procedure,https://www.insurance.ca.gov/01-consumers/180-climate-change/DetermineProcedure.cfm,2026-12-12,Model review transparency,No PRID for this simulation
+S06,CDI December 2024 reinsurance announcement,https://www.insurance.ca.gov/0400-news/0100-press-releases/2024/release065-2024.cfm,2026-12-12,Reinsurance and coverage commitments,Announcement not operative legal text
+S07,CDI December 2024 catastrophe model announcement,https://www.insurance.ca.gov/0400-news/0100-press-releases/2024/release062-2024.cfm,2026-12-12,Catastrophe model and coverage commitments,Announcement not operative legal text
+S08,CDI public wildfire model,https://www.insurance.ca.gov/01-consumers/180-climate-change/public-wildfire-model.cfm,2026-12-12,Public model development context,No public model used
+S09,CDI rate filing applications,https://www.insurance.ca.gov/0250-insurers/0800-rate-filings/rate-filing-applications.cfm,2026-12-12,Official application forms,No official application completed
+S10,CDI rate filing review process,https://www.insurance.ca.gov/0250-insurers/0800-rate-filings/rate-filing-review-process.cfm,2026-12-12,Intake and public notice,Mock plan not statutory timeline
