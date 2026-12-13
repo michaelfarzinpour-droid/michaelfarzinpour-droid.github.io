@@ -1,0 +1,1 @@
+Headless Chromium with HTML injected via set_content (sandbox blocked file:// navigation): 16 scenario controls checked against computed JSON; six region filters, two model targets, five review gates, zero page errors. PASS.
