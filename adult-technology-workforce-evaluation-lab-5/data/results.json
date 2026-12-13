@@ -1,0 +1,66 @@
+{
+  "n": 12000,
+  "n12": 9379,
+  "completion_rate": 0.7295833333333334,
+  "credential_rate": 0.50375,
+  "trend": [
+    {
+      "month": 3,
+      "eligible": 12000,
+      "responded": 10099,
+      "employment_rate": 0.5201505099514804,
+      "tech_employment_rate": 0.3420140607980988,
+      "median_annual_earnings_all_respondents": 28900.0
+    },
+    {
+      "month": 6,
+      "eligible": 12000,
+      "responded": 9878,
+      "employment_rate": 0.5611459809678072,
+      "tech_employment_rate": 0.3681919416886009,
+      "median_annual_earnings_all_respondents": 35000.0
+    },
+    {
+      "month": 12,
+      "eligible": 12000,
+      "responded": 9379,
+      "employment_rate": 0.6631837082844653,
+      "tech_employment_rate": 0.4389593773323382,
+      "median_annual_earnings_all_respondents": 42100.0
+    }
+  ],
+  "completion_itt": 0.06691435615201682,
+  "completion_ci": [
+    0.05127832175982111,
+    0.08255039054421254
+  ],
+  "employment_adjusted_complete_case": 0.04693072910674262,
+  "employment_ci": [
+    0.029087280878587116,
+    0.06477417733489813
+  ],
+  "earnings_change_median": 14100.0,
+  "missing_bounds": [
+    {
+      "offer": 0,
+      "n": 6025,
+      "responded": 4738,
+      "observed_employment_rate": 0.6395103419164204,
+      "lower": 0.5029045643153527,
+      "upper": 0.7165145228215768
+    },
+    {
+      "offer": 1,
+      "n": 5975,
+      "responded": 4641,
+      "observed_employment_rate": 0.6873518638224521,
+      "lower": 0.5338912133891214,
+      "upper": 0.7571548117154812
+    }
+  ],
+  "itt_bound": [
+    -0.18262330943245542,
+    0.25425024740012847
+  ],
+  "validation_count": 15
+}

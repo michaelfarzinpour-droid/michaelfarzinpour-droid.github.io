@@ -1,0 +1,481 @@
+excerpt_id,site_id,source_type,theme,scripted_excerpt,status
+Q001,S01,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 1]",Scripted composite; not a transcript
+Q002,S02,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 1]",Scripted composite; not a transcript
+Q003,S03,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 1]",Scripted composite; not a transcript
+Q004,S04,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 1],Scripted composite; not a transcript
+Q005,S05,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 1],Scripted composite; not a transcript
+Q006,S06,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 1],Scripted composite; not a transcript
+Q007,S07,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 1],Scripted composite; not a transcript
+Q008,S08,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 1],Scripted composite; not a transcript
+Q009,S09,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 1],Scripted composite; not a transcript
+Q010,S10,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 1],Scripted composite; not a transcript
+Q011,S11,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 1],Scripted composite; not a transcript
+Q012,S12,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 1],Scripted composite; not a transcript
+Q013,S13,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 1],Scripted composite; not a transcript
+Q014,S14,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 1],Scripted composite; not a transcript
+Q015,S15,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 1],Scripted composite; not a transcript
+Q016,S16,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 1],Scripted composite; not a transcript
+Q017,S17,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 1],Scripted composite; not a transcript
+Q018,S18,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 1],Scripted composite; not a transcript
+Q019,S19,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 2]",Scripted composite; not a transcript
+Q020,S20,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 2]",Scripted composite; not a transcript
+Q021,S21,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 2]",Scripted composite; not a transcript
+Q022,S22,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 2],Scripted composite; not a transcript
+Q023,S23,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 2],Scripted composite; not a transcript
+Q024,S24,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 2],Scripted composite; not a transcript
+Q025,S01,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 2],Scripted composite; not a transcript
+Q026,S02,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 2],Scripted composite; not a transcript
+Q027,S03,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 2],Scripted composite; not a transcript
+Q028,S04,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 2],Scripted composite; not a transcript
+Q029,S05,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 2],Scripted composite; not a transcript
+Q030,S06,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 2],Scripted composite; not a transcript
+Q031,S07,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 2],Scripted composite; not a transcript
+Q032,S08,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 2],Scripted composite; not a transcript
+Q033,S09,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 2],Scripted composite; not a transcript
+Q034,S10,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 2],Scripted composite; not a transcript
+Q035,S11,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 2],Scripted composite; not a transcript
+Q036,S12,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 2],Scripted composite; not a transcript
+Q037,S13,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 3]",Scripted composite; not a transcript
+Q038,S14,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 3]",Scripted composite; not a transcript
+Q039,S15,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 3]",Scripted composite; not a transcript
+Q040,S16,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 3],Scripted composite; not a transcript
+Q041,S17,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 3],Scripted composite; not a transcript
+Q042,S18,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 3],Scripted composite; not a transcript
+Q043,S19,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 3],Scripted composite; not a transcript
+Q044,S20,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 3],Scripted composite; not a transcript
+Q045,S21,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 3],Scripted composite; not a transcript
+Q046,S22,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 3],Scripted composite; not a transcript
+Q047,S23,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 3],Scripted composite; not a transcript
+Q048,S24,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 3],Scripted composite; not a transcript
+Q049,S01,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 3],Scripted composite; not a transcript
+Q050,S02,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 3],Scripted composite; not a transcript
+Q051,S03,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 3],Scripted composite; not a transcript
+Q052,S04,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 3],Scripted composite; not a transcript
+Q053,S05,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 3],Scripted composite; not a transcript
+Q054,S06,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 3],Scripted composite; not a transcript
+Q055,S07,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 4]",Scripted composite; not a transcript
+Q056,S08,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 4]",Scripted composite; not a transcript
+Q057,S09,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 4]",Scripted composite; not a transcript
+Q058,S10,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 4],Scripted composite; not a transcript
+Q059,S11,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 4],Scripted composite; not a transcript
+Q060,S12,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 4],Scripted composite; not a transcript
+Q061,S13,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 4],Scripted composite; not a transcript
+Q062,S14,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 4],Scripted composite; not a transcript
+Q063,S15,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 4],Scripted composite; not a transcript
+Q064,S16,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 4],Scripted composite; not a transcript
+Q065,S17,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 4],Scripted composite; not a transcript
+Q066,S18,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 4],Scripted composite; not a transcript
+Q067,S19,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 4],Scripted composite; not a transcript
+Q068,S20,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 4],Scripted composite; not a transcript
+Q069,S21,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 4],Scripted composite; not a transcript
+Q070,S22,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 4],Scripted composite; not a transcript
+Q071,S23,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 4],Scripted composite; not a transcript
+Q072,S24,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 4],Scripted composite; not a transcript
+Q073,S01,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 5]",Scripted composite; not a transcript
+Q074,S02,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 5]",Scripted composite; not a transcript
+Q075,S03,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 5]",Scripted composite; not a transcript
+Q076,S04,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 5],Scripted composite; not a transcript
+Q077,S05,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 5],Scripted composite; not a transcript
+Q078,S06,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 5],Scripted composite; not a transcript
+Q079,S07,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 5],Scripted composite; not a transcript
+Q080,S08,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 5],Scripted composite; not a transcript
+Q081,S09,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 5],Scripted composite; not a transcript
+Q082,S10,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 5],Scripted composite; not a transcript
+Q083,S11,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 5],Scripted composite; not a transcript
+Q084,S12,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 5],Scripted composite; not a transcript
+Q085,S13,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 5],Scripted composite; not a transcript
+Q086,S14,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 5],Scripted composite; not a transcript
+Q087,S15,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 5],Scripted composite; not a transcript
+Q088,S16,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 5],Scripted composite; not a transcript
+Q089,S17,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 5],Scripted composite; not a transcript
+Q090,S18,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 5],Scripted composite; not a transcript
+Q091,S19,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 6]",Scripted composite; not a transcript
+Q092,S20,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 6]",Scripted composite; not a transcript
+Q093,S21,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 6]",Scripted composite; not a transcript
+Q094,S22,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 6],Scripted composite; not a transcript
+Q095,S23,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 6],Scripted composite; not a transcript
+Q096,S24,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 6],Scripted composite; not a transcript
+Q097,S01,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 6],Scripted composite; not a transcript
+Q098,S02,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 6],Scripted composite; not a transcript
+Q099,S03,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 6],Scripted composite; not a transcript
+Q100,S04,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 6],Scripted composite; not a transcript
+Q101,S05,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 6],Scripted composite; not a transcript
+Q102,S06,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 6],Scripted composite; not a transcript
+Q103,S07,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 6],Scripted composite; not a transcript
+Q104,S08,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 6],Scripted composite; not a transcript
+Q105,S09,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 6],Scripted composite; not a transcript
+Q106,S10,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 6],Scripted composite; not a transcript
+Q107,S11,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 6],Scripted composite; not a transcript
+Q108,S12,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 6],Scripted composite; not a transcript
+Q109,S13,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 7]",Scripted composite; not a transcript
+Q110,S14,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 7]",Scripted composite; not a transcript
+Q111,S15,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 7]",Scripted composite; not a transcript
+Q112,S16,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 7],Scripted composite; not a transcript
+Q113,S17,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 7],Scripted composite; not a transcript
+Q114,S18,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 7],Scripted composite; not a transcript
+Q115,S19,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 7],Scripted composite; not a transcript
+Q116,S20,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 7],Scripted composite; not a transcript
+Q117,S21,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 7],Scripted composite; not a transcript
+Q118,S22,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 7],Scripted composite; not a transcript
+Q119,S23,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 7],Scripted composite; not a transcript
+Q120,S24,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 7],Scripted composite; not a transcript
+Q121,S01,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 7],Scripted composite; not a transcript
+Q122,S02,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 7],Scripted composite; not a transcript
+Q123,S03,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 7],Scripted composite; not a transcript
+Q124,S04,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 7],Scripted composite; not a transcript
+Q125,S05,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 7],Scripted composite; not a transcript
+Q126,S06,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 7],Scripted composite; not a transcript
+Q127,S07,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 8]",Scripted composite; not a transcript
+Q128,S08,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 8]",Scripted composite; not a transcript
+Q129,S09,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 8]",Scripted composite; not a transcript
+Q130,S10,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 8],Scripted composite; not a transcript
+Q131,S11,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 8],Scripted composite; not a transcript
+Q132,S12,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 8],Scripted composite; not a transcript
+Q133,S13,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 8],Scripted composite; not a transcript
+Q134,S14,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 8],Scripted composite; not a transcript
+Q135,S15,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 8],Scripted composite; not a transcript
+Q136,S16,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 8],Scripted composite; not a transcript
+Q137,S17,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 8],Scripted composite; not a transcript
+Q138,S18,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 8],Scripted composite; not a transcript
+Q139,S19,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 8],Scripted composite; not a transcript
+Q140,S20,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 8],Scripted composite; not a transcript
+Q141,S21,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 8],Scripted composite; not a transcript
+Q142,S22,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 8],Scripted composite; not a transcript
+Q143,S23,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 8],Scripted composite; not a transcript
+Q144,S24,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 8],Scripted composite; not a transcript
+Q145,S01,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 9]",Scripted composite; not a transcript
+Q146,S02,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 9]",Scripted composite; not a transcript
+Q147,S03,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 9]",Scripted composite; not a transcript
+Q148,S04,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 9],Scripted composite; not a transcript
+Q149,S05,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 9],Scripted composite; not a transcript
+Q150,S06,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 9],Scripted composite; not a transcript
+Q151,S07,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 9],Scripted composite; not a transcript
+Q152,S08,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 9],Scripted composite; not a transcript
+Q153,S09,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 9],Scripted composite; not a transcript
+Q154,S10,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 9],Scripted composite; not a transcript
+Q155,S11,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 9],Scripted composite; not a transcript
+Q156,S12,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 9],Scripted composite; not a transcript
+Q157,S13,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 9],Scripted composite; not a transcript
+Q158,S14,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 9],Scripted composite; not a transcript
+Q159,S15,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 9],Scripted composite; not a transcript
+Q160,S16,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 9],Scripted composite; not a transcript
+Q161,S17,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 9],Scripted composite; not a transcript
+Q162,S18,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 9],Scripted composite; not a transcript
+Q163,S19,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 10]",Scripted composite; not a transcript
+Q164,S20,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 10]",Scripted composite; not a transcript
+Q165,S21,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 10]",Scripted composite; not a transcript
+Q166,S22,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 10],Scripted composite; not a transcript
+Q167,S23,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 10],Scripted composite; not a transcript
+Q168,S24,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 10],Scripted composite; not a transcript
+Q169,S01,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 10],Scripted composite; not a transcript
+Q170,S02,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 10],Scripted composite; not a transcript
+Q171,S03,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 10],Scripted composite; not a transcript
+Q172,S04,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 10],Scripted composite; not a transcript
+Q173,S05,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 10],Scripted composite; not a transcript
+Q174,S06,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 10],Scripted composite; not a transcript
+Q175,S07,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 10],Scripted composite; not a transcript
+Q176,S08,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 10],Scripted composite; not a transcript
+Q177,S09,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 10],Scripted composite; not a transcript
+Q178,S10,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 10],Scripted composite; not a transcript
+Q179,S11,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 10],Scripted composite; not a transcript
+Q180,S12,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 10],Scripted composite; not a transcript
+Q181,S13,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 11]",Scripted composite; not a transcript
+Q182,S14,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 11]",Scripted composite; not a transcript
+Q183,S15,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 11]",Scripted composite; not a transcript
+Q184,S16,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 11],Scripted composite; not a transcript
+Q185,S17,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 11],Scripted composite; not a transcript
+Q186,S18,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 11],Scripted composite; not a transcript
+Q187,S19,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 11],Scripted composite; not a transcript
+Q188,S20,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 11],Scripted composite; not a transcript
+Q189,S21,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 11],Scripted composite; not a transcript
+Q190,S22,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 11],Scripted composite; not a transcript
+Q191,S23,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 11],Scripted composite; not a transcript
+Q192,S24,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 11],Scripted composite; not a transcript
+Q193,S01,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 11],Scripted composite; not a transcript
+Q194,S02,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 11],Scripted composite; not a transcript
+Q195,S03,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 11],Scripted composite; not a transcript
+Q196,S04,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 11],Scripted composite; not a transcript
+Q197,S05,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 11],Scripted composite; not a transcript
+Q198,S06,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 11],Scripted composite; not a transcript
+Q199,S07,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 12]",Scripted composite; not a transcript
+Q200,S08,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 12]",Scripted composite; not a transcript
+Q201,S09,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 12]",Scripted composite; not a transcript
+Q202,S10,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 12],Scripted composite; not a transcript
+Q203,S11,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 12],Scripted composite; not a transcript
+Q204,S12,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 12],Scripted composite; not a transcript
+Q205,S13,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 12],Scripted composite; not a transcript
+Q206,S14,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 12],Scripted composite; not a transcript
+Q207,S15,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 12],Scripted composite; not a transcript
+Q208,S16,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 12],Scripted composite; not a transcript
+Q209,S17,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 12],Scripted composite; not a transcript
+Q210,S18,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 12],Scripted composite; not a transcript
+Q211,S19,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 12],Scripted composite; not a transcript
+Q212,S20,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 12],Scripted composite; not a transcript
+Q213,S21,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 12],Scripted composite; not a transcript
+Q214,S22,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 12],Scripted composite; not a transcript
+Q215,S23,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 12],Scripted composite; not a transcript
+Q216,S24,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 12],Scripted composite; not a transcript
+Q217,S01,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 13]",Scripted composite; not a transcript
+Q218,S02,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 13]",Scripted composite; not a transcript
+Q219,S03,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 13]",Scripted composite; not a transcript
+Q220,S04,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 13],Scripted composite; not a transcript
+Q221,S05,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 13],Scripted composite; not a transcript
+Q222,S06,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 13],Scripted composite; not a transcript
+Q223,S07,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 13],Scripted composite; not a transcript
+Q224,S08,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 13],Scripted composite; not a transcript
+Q225,S09,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 13],Scripted composite; not a transcript
+Q226,S10,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 13],Scripted composite; not a transcript
+Q227,S11,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 13],Scripted composite; not a transcript
+Q228,S12,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 13],Scripted composite; not a transcript
+Q229,S13,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 13],Scripted composite; not a transcript
+Q230,S14,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 13],Scripted composite; not a transcript
+Q231,S15,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 13],Scripted composite; not a transcript
+Q232,S16,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 13],Scripted composite; not a transcript
+Q233,S17,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 13],Scripted composite; not a transcript
+Q234,S18,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 13],Scripted composite; not a transcript
+Q235,S19,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 14]",Scripted composite; not a transcript
+Q236,S20,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 14]",Scripted composite; not a transcript
+Q237,S21,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 14]",Scripted composite; not a transcript
+Q238,S22,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 14],Scripted composite; not a transcript
+Q239,S23,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 14],Scripted composite; not a transcript
+Q240,S24,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 14],Scripted composite; not a transcript
+Q241,S01,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 14],Scripted composite; not a transcript
+Q242,S02,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 14],Scripted composite; not a transcript
+Q243,S03,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 14],Scripted composite; not a transcript
+Q244,S04,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 14],Scripted composite; not a transcript
+Q245,S05,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 14],Scripted composite; not a transcript
+Q246,S06,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 14],Scripted composite; not a transcript
+Q247,S07,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 14],Scripted composite; not a transcript
+Q248,S08,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 14],Scripted composite; not a transcript
+Q249,S09,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 14],Scripted composite; not a transcript
+Q250,S10,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 14],Scripted composite; not a transcript
+Q251,S11,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 14],Scripted composite; not a transcript
+Q252,S12,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 14],Scripted composite; not a transcript
+Q253,S13,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 15]",Scripted composite; not a transcript
+Q254,S14,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 15]",Scripted composite; not a transcript
+Q255,S15,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 15]",Scripted composite; not a transcript
+Q256,S16,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 15],Scripted composite; not a transcript
+Q257,S17,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 15],Scripted composite; not a transcript
+Q258,S18,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 15],Scripted composite; not a transcript
+Q259,S19,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 15],Scripted composite; not a transcript
+Q260,S20,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 15],Scripted composite; not a transcript
+Q261,S21,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 15],Scripted composite; not a transcript
+Q262,S22,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 15],Scripted composite; not a transcript
+Q263,S23,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 15],Scripted composite; not a transcript
+Q264,S24,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 15],Scripted composite; not a transcript
+Q265,S01,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 15],Scripted composite; not a transcript
+Q266,S02,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 15],Scripted composite; not a transcript
+Q267,S03,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 15],Scripted composite; not a transcript
+Q268,S04,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 15],Scripted composite; not a transcript
+Q269,S05,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 15],Scripted composite; not a transcript
+Q270,S06,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 15],Scripted composite; not a transcript
+Q271,S07,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 16]",Scripted composite; not a transcript
+Q272,S08,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 16]",Scripted composite; not a transcript
+Q273,S09,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 16]",Scripted composite; not a transcript
+Q274,S10,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 16],Scripted composite; not a transcript
+Q275,S11,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 16],Scripted composite; not a transcript
+Q276,S12,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 16],Scripted composite; not a transcript
+Q277,S13,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 16],Scripted composite; not a transcript
+Q278,S14,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 16],Scripted composite; not a transcript
+Q279,S15,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 16],Scripted composite; not a transcript
+Q280,S16,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 16],Scripted composite; not a transcript
+Q281,S17,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 16],Scripted composite; not a transcript
+Q282,S18,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 16],Scripted composite; not a transcript
+Q283,S19,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 16],Scripted composite; not a transcript
+Q284,S20,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 16],Scripted composite; not a transcript
+Q285,S21,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 16],Scripted composite; not a transcript
+Q286,S22,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 16],Scripted composite; not a transcript
+Q287,S23,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 16],Scripted composite; not a transcript
+Q288,S24,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 16],Scripted composite; not a transcript
+Q289,S01,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 17]",Scripted composite; not a transcript
+Q290,S02,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 17]",Scripted composite; not a transcript
+Q291,S03,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 17]",Scripted composite; not a transcript
+Q292,S04,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 17],Scripted composite; not a transcript
+Q293,S05,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 17],Scripted composite; not a transcript
+Q294,S06,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 17],Scripted composite; not a transcript
+Q295,S07,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 17],Scripted composite; not a transcript
+Q296,S08,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 17],Scripted composite; not a transcript
+Q297,S09,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 17],Scripted composite; not a transcript
+Q298,S10,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 17],Scripted composite; not a transcript
+Q299,S11,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 17],Scripted composite; not a transcript
+Q300,S12,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 17],Scripted composite; not a transcript
+Q301,S13,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 17],Scripted composite; not a transcript
+Q302,S14,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 17],Scripted composite; not a transcript
+Q303,S15,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 17],Scripted composite; not a transcript
+Q304,S16,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 17],Scripted composite; not a transcript
+Q305,S17,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 17],Scripted composite; not a transcript
+Q306,S18,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 17],Scripted composite; not a transcript
+Q307,S19,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 18]",Scripted composite; not a transcript
+Q308,S20,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 18]",Scripted composite; not a transcript
+Q309,S21,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 18]",Scripted composite; not a transcript
+Q310,S22,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 18],Scripted composite; not a transcript
+Q311,S23,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 18],Scripted composite; not a transcript
+Q312,S24,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 18],Scripted composite; not a transcript
+Q313,S01,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 18],Scripted composite; not a transcript
+Q314,S02,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 18],Scripted composite; not a transcript
+Q315,S03,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 18],Scripted composite; not a transcript
+Q316,S04,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 18],Scripted composite; not a transcript
+Q317,S05,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 18],Scripted composite; not a transcript
+Q318,S06,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 18],Scripted composite; not a transcript
+Q319,S07,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 18],Scripted composite; not a transcript
+Q320,S08,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 18],Scripted composite; not a transcript
+Q321,S09,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 18],Scripted composite; not a transcript
+Q322,S10,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 18],Scripted composite; not a transcript
+Q323,S11,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 18],Scripted composite; not a transcript
+Q324,S12,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 18],Scripted composite; not a transcript
+Q325,S13,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 19]",Scripted composite; not a transcript
+Q326,S14,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 19]",Scripted composite; not a transcript
+Q327,S15,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 19]",Scripted composite; not a transcript
+Q328,S16,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 19],Scripted composite; not a transcript
+Q329,S17,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 19],Scripted composite; not a transcript
+Q330,S18,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 19],Scripted composite; not a transcript
+Q331,S19,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 19],Scripted composite; not a transcript
+Q332,S20,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 19],Scripted composite; not a transcript
+Q333,S21,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 19],Scripted composite; not a transcript
+Q334,S22,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 19],Scripted composite; not a transcript
+Q335,S23,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 19],Scripted composite; not a transcript
+Q336,S24,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 19],Scripted composite; not a transcript
+Q337,S01,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 19],Scripted composite; not a transcript
+Q338,S02,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 19],Scripted composite; not a transcript
+Q339,S03,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 19],Scripted composite; not a transcript
+Q340,S04,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 19],Scripted composite; not a transcript
+Q341,S05,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 19],Scripted composite; not a transcript
+Q342,S06,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 19],Scripted composite; not a transcript
+Q343,S07,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 20]",Scripted composite; not a transcript
+Q344,S08,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 20]",Scripted composite; not a transcript
+Q345,S09,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 20]",Scripted composite; not a transcript
+Q346,S10,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 20],Scripted composite; not a transcript
+Q347,S11,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 20],Scripted composite; not a transcript
+Q348,S12,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 20],Scripted composite; not a transcript
+Q349,S13,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 20],Scripted composite; not a transcript
+Q350,S14,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 20],Scripted composite; not a transcript
+Q351,S15,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 20],Scripted composite; not a transcript
+Q352,S16,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 20],Scripted composite; not a transcript
+Q353,S17,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 20],Scripted composite; not a transcript
+Q354,S18,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 20],Scripted composite; not a transcript
+Q355,S19,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 20],Scripted composite; not a transcript
+Q356,S20,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 20],Scripted composite; not a transcript
+Q357,S21,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 20],Scripted composite; not a transcript
+Q358,S22,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 20],Scripted composite; not a transcript
+Q359,S23,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 20],Scripted composite; not a transcript
+Q360,S24,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 20],Scripted composite; not a transcript
+Q361,S01,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 21]",Scripted composite; not a transcript
+Q362,S02,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 21]",Scripted composite; not a transcript
+Q363,S03,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 21]",Scripted composite; not a transcript
+Q364,S04,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 21],Scripted composite; not a transcript
+Q365,S05,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 21],Scripted composite; not a transcript
+Q366,S06,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 21],Scripted composite; not a transcript
+Q367,S07,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 21],Scripted composite; not a transcript
+Q368,S08,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 21],Scripted composite; not a transcript
+Q369,S09,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 21],Scripted composite; not a transcript
+Q370,S10,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 21],Scripted composite; not a transcript
+Q371,S11,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 21],Scripted composite; not a transcript
+Q372,S12,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 21],Scripted composite; not a transcript
+Q373,S13,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 21],Scripted composite; not a transcript
+Q374,S14,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 21],Scripted composite; not a transcript
+Q375,S15,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 21],Scripted composite; not a transcript
+Q376,S16,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 21],Scripted composite; not a transcript
+Q377,S17,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 21],Scripted composite; not a transcript
+Q378,S18,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 21],Scripted composite; not a transcript
+Q379,S19,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 22]",Scripted composite; not a transcript
+Q380,S20,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 22]",Scripted composite; not a transcript
+Q381,S21,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 22]",Scripted composite; not a transcript
+Q382,S22,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 22],Scripted composite; not a transcript
+Q383,S23,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 22],Scripted composite; not a transcript
+Q384,S24,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 22],Scripted composite; not a transcript
+Q385,S01,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 22],Scripted composite; not a transcript
+Q386,S02,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 22],Scripted composite; not a transcript
+Q387,S03,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 22],Scripted composite; not a transcript
+Q388,S04,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 22],Scripted composite; not a transcript
+Q389,S05,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 22],Scripted composite; not a transcript
+Q390,S06,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 22],Scripted composite; not a transcript
+Q391,S07,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 22],Scripted composite; not a transcript
+Q392,S08,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 22],Scripted composite; not a transcript
+Q393,S09,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 22],Scripted composite; not a transcript
+Q394,S10,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 22],Scripted composite; not a transcript
+Q395,S11,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 22],Scripted composite; not a transcript
+Q396,S12,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 22],Scripted composite; not a transcript
+Q397,S13,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 23]",Scripted composite; not a transcript
+Q398,S14,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 23]",Scripted composite; not a transcript
+Q399,S15,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 23]",Scripted composite; not a transcript
+Q400,S16,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 23],Scripted composite; not a transcript
+Q401,S17,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 23],Scripted composite; not a transcript
+Q402,S18,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 23],Scripted composite; not a transcript
+Q403,S19,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 23],Scripted composite; not a transcript
+Q404,S20,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 23],Scripted composite; not a transcript
+Q405,S21,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 23],Scripted composite; not a transcript
+Q406,S22,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 23],Scripted composite; not a transcript
+Q407,S23,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 23],Scripted composite; not a transcript
+Q408,S24,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 23],Scripted composite; not a transcript
+Q409,S01,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 23],Scripted composite; not a transcript
+Q410,S02,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 23],Scripted composite; not a transcript
+Q411,S03,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 23],Scripted composite; not a transcript
+Q412,S04,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 23],Scripted composite; not a transcript
+Q413,S05,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 23],Scripted composite; not a transcript
+Q414,S06,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 23],Scripted composite; not a transcript
+Q415,S07,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 24]",Scripted composite; not a transcript
+Q416,S08,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 24]",Scripted composite; not a transcript
+Q417,S09,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 24]",Scripted composite; not a transcript
+Q418,S10,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 24],Scripted composite; not a transcript
+Q419,S11,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 24],Scripted composite; not a transcript
+Q420,S12,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 24],Scripted composite; not a transcript
+Q421,S13,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 24],Scripted composite; not a transcript
+Q422,S14,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 24],Scripted composite; not a transcript
+Q423,S15,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 24],Scripted composite; not a transcript
+Q424,S16,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 24],Scripted composite; not a transcript
+Q425,S17,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 24],Scripted composite; not a transcript
+Q426,S18,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 24],Scripted composite; not a transcript
+Q427,S19,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 24],Scripted composite; not a transcript
+Q428,S20,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 24],Scripted composite; not a transcript
+Q429,S21,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 24],Scripted composite; not a transcript
+Q430,S22,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 24],Scripted composite; not a transcript
+Q431,S23,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 24],Scripted composite; not a transcript
+Q432,S24,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 24],Scripted composite; not a transcript
+Q433,S01,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 25]",Scripted composite; not a transcript
+Q434,S02,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 25]",Scripted composite; not a transcript
+Q435,S03,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 25]",Scripted composite; not a transcript
+Q436,S04,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 25],Scripted composite; not a transcript
+Q437,S05,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 25],Scripted composite; not a transcript
+Q438,S06,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 25],Scripted composite; not a transcript
+Q439,S07,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 25],Scripted composite; not a transcript
+Q440,S08,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 25],Scripted composite; not a transcript
+Q441,S09,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 25],Scripted composite; not a transcript
+Q442,S10,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 25],Scripted composite; not a transcript
+Q443,S11,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 25],Scripted composite; not a transcript
+Q444,S12,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 25],Scripted composite; not a transcript
+Q445,S13,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 25],Scripted composite; not a transcript
+Q446,S14,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 25],Scripted composite; not a transcript
+Q447,S15,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 25],Scripted composite; not a transcript
+Q448,S16,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 25],Scripted composite; not a transcript
+Q449,S17,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 25],Scripted composite; not a transcript
+Q450,S18,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 25],Scripted composite; not a transcript
+Q451,S19,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 26]",Scripted composite; not a transcript
+Q452,S20,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 26]",Scripted composite; not a transcript
+Q453,S21,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 26]",Scripted composite; not a transcript
+Q454,S22,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 26],Scripted composite; not a transcript
+Q455,S23,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 26],Scripted composite; not a transcript
+Q456,S24,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 26],Scripted composite; not a transcript
+Q457,S01,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 26],Scripted composite; not a transcript
+Q458,S02,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 26],Scripted composite; not a transcript
+Q459,S03,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 26],Scripted composite; not a transcript
+Q460,S04,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 26],Scripted composite; not a transcript
+Q461,S05,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 26],Scripted composite; not a transcript
+Q462,S06,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 26],Scripted composite; not a transcript
+Q463,S07,Learner focus group,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 26],Scripted composite; not a transcript
+Q464,S08,Staff key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 26],Scripted composite; not a transcript
+Q465,S09,Employer key informant,Financial support,Income interruptions made it difficult to stay enrolled. [fictional prompt variant 26],Scripted composite; not a transcript
+Q466,S10,Learner focus group,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 26],Scripted composite; not a transcript
+Q467,S11,Staff key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 26],Scripted composite; not a transcript
+Q468,S12,Employer key informant,Belonging and accessibility,Peer support helped; accessible materials were uneven. [fictional prompt variant 26],Scripted composite; not a transcript
+Q469,S13,Learner focus group,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 27]",Scripted composite; not a transcript
+Q470,S14,Staff key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 27]",Scripted composite; not a transcript
+Q471,S15,Employer key informant,Schedule flexibility,"Evening options helped me attend, but shifts changed unexpectedly. [fictional prompt variant 27]",Scripted composite; not a transcript
+Q472,S16,Learner focus group,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 27],Scripted composite; not a transcript
+Q473,S17,Staff key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 27],Scripted composite; not a transcript
+Q474,S18,Employer key informant,Career coaching,Practice interviews were useful; I wanted more employer feedback. [fictional prompt variant 27],Scripted composite; not a transcript
+Q475,S19,Learner focus group,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 27],Scripted composite; not a transcript
+Q476,S20,Staff key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 27],Scripted composite; not a transcript
+Q477,S21,Employer key informant,Transportation / connectivity,Travel or internet interruptions made attendance difficult. [fictional prompt variant 27],Scripted composite; not a transcript
+Q478,S22,Learner focus group,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 27],Scripted composite; not a transcript
+Q479,S23,Staff key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 27],Scripted composite; not a transcript
+Q480,S24,Employer key informant,Instruction and pacing,Hands-on practice helped; some units moved too quickly. [fictional prompt variant 27],Scripted composite; not a transcript
