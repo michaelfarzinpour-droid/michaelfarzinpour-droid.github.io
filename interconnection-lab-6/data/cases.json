@@ -1,0 +1,362 @@
+[
+  {
+    "title": "01 \u00b7 Jurisdiction",
+    "scenario": "A developer proposes a distribution-connected solar project selling wholesale power.",
+    "source": "S01, S14",
+    "options": [
+      "Route every distribution project to Rule 21",
+      "Verify jurisdiction and wholesale tariff applicability before routing",
+      "Promise the project is eligible for retail billing"
+    ],
+    "answer": 1,
+    "feedback": "Physical connection at distribution voltage does not itself settle regulatory jurisdiction. Request commercial arrangement and utility confirmation."
+  },
+  {
+    "title": "02 \u00b7 Rule 2",
+    "scenario": "A factory requests new three-phase service and specialized voltage.",
+    "source": "S04, S05",
+    "options": [
+      "Review service characteristics and utility requirements under Rule 2; check extensions separately",
+      "Use Rule 21 because the facility uses electricity",
+      "Assume the utility must serve every voltage configuration"
+    ],
+    "answer": 0,
+    "feedback": "Rule 2 addresses service characteristics. Determine actual utility-specific voltage, phase and equipment requirements; do not invent terms."
+  },
+  {
+    "title": "03 \u00b7 Rule 15",
+    "scenario": "A housing development requires new distribution facilities from an existing line.",
+    "source": "S03, S04",
+    "options": [
+      "Treat the entire project as generation interconnection",
+      "Apply a universal subsidy",
+      "Identify distribution line extension scope and verify applicable Rule 15 cost provisions"
+    ],
+    "answer": 2,
+    "feedback": "Separate distribution extension from customer service extension; use effective tariff and project-specific facts."
+  },
+  {
+    "title": "04 \u00b7 Rule 16",
+    "scenario": "An existing distribution line is present but a new service connection to the meter is needed.",
+    "source": "S03, S04",
+    "options": [
+      "Assess Rule 16 service extension and coordinate with Rule 2",
+      "Automatically classify as Rule 15 only",
+      "Guarantee zero customer charges"
+    ],
+    "answer": 0,
+    "feedback": "Confirm demarcation, ownership, metering, and cost responsibility in the controlling utility tariff."
+  },
+  {
+    "title": "05 \u00b7 PV plus storage",
+    "scenario": "A hybrid project has 300 kW inverter capability and proposes a 100 kW export limit.",
+    "source": "S01, S07, S09",
+    "options": [
+      "Count nameplate as always exported",
+      "Request equipment, certified control evidence, operating profile and utility review",
+      "Assume the export cap eliminates all studies"
+    ],
+    "answer": 1,
+    "feedback": "Export controls, charging load, failure behavior, protection and operating limits require evidence. Storage energy capacity (kWh) is not power (kW)."
+  },
+  {
+    "title": "06 \u00b7 ICA",
+    "scenario": "A map shows 400 kW indicative capacity; two projects each seek 250 kW.",
+    "source": "S06",
+    "options": [
+      "Approve both based on the map",
+      "Ignore the map completely",
+      "Check timestamp, queued commitments, operating conditions and engineering review"
+    ],
+    "answer": 2,
+    "feedback": "Hosting capacity is conditional, not an entitlement. Avoid double counting shared capacity and obtain utility studies where needed."
+  },
+  {
+    "title": "07 \u00b7 Smart inverter",
+    "scenario": "A proposed inverter has a listing but its exact configuration and settings are unclear.",
+    "source": "S08, S09",
+    "options": [
+      "Request exact model, certification, applicable IEEE/UL evidence and utility settings review",
+      "Treat a listing as permission to operate",
+      "Disable grid support to avoid complexity"
+    ],
+    "answer": 0,
+    "feedback": "Grid support may involve ride-through, voltage regulation and communications. Verify applicable standards and settings; never substitute the lab for a qualified review."
+  },
+  {
+    "title": "08 \u00b7 Reliability gate",
+    "scenario": "A proposed export falls below thermal headroom but may violate voltage or protection constraints.",
+    "source": "S06, S08",
+    "options": [
+      "Use thermal rating alone",
+      "Refer for engineering assessment and maintain a hold",
+      "Average the constraints and approve"
+    ],
+    "answer": 1,
+    "feedback": "The binding constraint may be voltage, thermal, protection, or operational. No numerical toy model is proof of safety."
+  },
+  {
+    "title": "09 \u00b7 Flexible export",
+    "scenario": "A storage applicant offers a reduced or time-varying export profile to avoid an upgrade.",
+    "source": "S07",
+    "options": [
+      "Automatically waive all upgrades",
+      "Reject all flexible proposals regardless of evidence",
+      "Assess tariff eligibility, profile, controls, enforceability and engineering evidence"
+    ],
+    "answer": 2,
+    "feedback": "A conditional export concept may be worth evaluating, but it is not necessarily an approved Limited Generation Profile or tariff entitlement."
+  },
+  {
+    "title": "10 \u00b7 Climate objectives",
+    "scenario": "A proposal promises more DER capacity but removes a review step protecting reliability.",
+    "source": "S10, S11, S15",
+    "options": [
+      "Retain safety gates and assess contribution to clean energy goals with evidence",
+      "Approve solely because it supports SB 100",
+      "Treat every DER kW as annual renewable MWh"
+    ],
+    "answer": 0,
+    "feedback": "Climate policy and reliability must be evaluated together. Capacity is not delivered clean energy; storage may charge from mixed sources."
+  },
+  {
+    "title": "11 \u00b7 Timeline accountability",
+    "scenario": "A utility report excludes pending and incomplete cases from completion times.",
+    "source": "S01, S05, S13",
+    "options": [
+      "Compare the published medians with no qualification",
+      "Request denominators, timestamps, pending ages and reason codes",
+      "Label every delay a tariff violation"
+    ],
+    "answer": 1,
+    "feedback": "Separate elapsed times, responsible-party intervals, censored cases, and applicable requirements. Report exceptions transparently."
+  },
+  {
+    "title": "12 \u00b7 Upgrade-cost dispute",
+    "scenario": "Developer challenges a utility estimate, citing a stale map; both disagree about scope.",
+    "source": "S01, S12",
+    "options": [
+      "Decide cost responsibility using the map alone",
+      "Promise expedited resolution applies automatically",
+      "Request itemized estimate and technical basis, facilitate exchange, verify formal dispute eligibility"
+    ],
+    "answer": 2,
+    "feedback": "Maintain a neutral issue log and protect confidential evidence. Informal dialogue does not replace authorized dispute procedures."
+  },
+  {
+    "title": "13 \u00b7 Stakeholder workshop",
+    "scenario": "An IOU, developer and consumer advocate disagree on flexible export safeguards.",
+    "source": "S08, S12",
+    "options": [
+      "Circulate common evidence questions, record consensus and dissent, preserve safety gates",
+      "Accept the most influential party\u2019s preferred approach",
+      "Suppress dissent to accelerate the meeting"
+    ],
+    "answer": 0,
+    "feedback": "A fair record clarifies areas of agreement, open questions, responsible owners and follow-up dates."
+  },
+  {
+    "title": "14 \u00b7 Legislative review",
+    "scenario": "A fictional bill requires shorter generation interconnection timelines without specifying resources.",
+    "source": "S01, S05, S11",
+    "options": [
+      "Assume it is enacted",
+      "Assess workload, cost, jurisdiction, reliability, effective date and implementation options",
+      "Apply load energization targets directly to generation"
+    ],
+    "answer": 1,
+    "feedback": "Distinguish proposal from existing law and generation from load timelines; identify implementation dependencies."
+  },
+  {
+    "title": "15 \u00b7 Commissioner briefing",
+    "scenario": "Scenario A improves review time; Scenario B adds conditional export but increases costs.",
+    "source": "S01, S07",
+    "options": [
+      "Pick highest capacity without acknowledging cost",
+      "Treat synthetic results as California forecasts",
+      "Recommend process improvements first and scoped flexible-export evaluation with conditions"
+    ],
+    "answer": 2,
+    "feedback": "The analysis is a constructed comparison; present uncertainty, cost trade-offs, safeguards and evidence needs."
+  },
+  {
+    "title": "16 \u00b7 Implementation oversight",
+    "scenario": "A pilot has a favorable median but rising tail delays in priority communities.",
+    "source": "S05, S13",
+    "options": [
+      "Monitor cohort outcomes, tail delays, cost and safety referrals; investigate disparities",
+      "Declare success based on median only",
+      "Assert discrimination without examining case mix"
+    ],
+    "answer": 0,
+    "feedback": "Define denominators, stratify by project type and complexity, and investigate\u2014not infer causality from synthetic differences."
+  },
+  {
+    "title": "17 \u00b7 Interagency coordination",
+    "scenario": "A distribution project may affect transmission operations.",
+    "source": "S01, S02",
+    "options": [
+      "Assume distribution and transmission studies never interact",
+      "Identify utility, CAISO, CPUC and CEC roles as appropriate; verify jurisdiction and impacts",
+      "Direct CEC to issue utility permission to operate"
+    ],
+    "answer": 1,
+    "feedback": "Identify decision authority and technical dependencies; share relevant information through authorized channels."
+  },
+  {
+    "title": "18 \u00b7 Final quality gate",
+    "scenario": "The briefing is due and the analyst finds one unverified tariff effective date.",
+    "source": "S04",
+    "options": [
+      "Present the date as established",
+      "Remove all source references",
+      "Flag unresolved authority, request verification and separate the draft recommendation from binding requirements"
+    ],
+    "answer": 2,
+    "feedback": "Document uncertainty and avoid claiming tariff compliance until the controlling provision is verified."
+  },
+  {
+    "title": "19 \u00b7 Tariff supersession",
+    "scenario": "An old tariff PDF and a newer advice letter conflict.",
+    "options": [
+      "Use the old PDF without review",
+      "Verify filed sheet, advice letter and effective date",
+      "Assume newest search result controls"
+    ],
+    "answer": 1,
+    "feedback": "A date printed on a sheet does not establish that it remains controlling.",
+    "source": "tariff_crosswalk.csv"
+  },
+  {
+    "title": "20 \u00b7 IEEE conformance",
+    "scenario": "A vendor cites IEEE 1547 but supplies no test report.",
+    "options": [
+      "Request exact equipment listing, test evidence and settings",
+      "Approve from vendor marketing",
+      "Apply the same firmware assumption to all models"
+    ],
+    "answer": 0,
+    "feedback": "IEEE 1547 requirements and IEEE 1547.1 testing serve different purposes.",
+    "source": "standards_crosswalk.csv"
+  },
+  {
+    "title": "21 \u00b7 Hourly import",
+    "scenario": "Battery charging raises evening net import beyond the envelope.",
+    "options": [
+      "Ignore charging",
+      "Treat an export cap as a solution to import overload",
+      "Refer for engineering review or evaluate a verified charging profile"
+    ],
+    "answer": 2,
+    "feedback": "Export limits cannot cure an import-side exceedance.",
+    "source": "methodology.md"
+  },
+  {
+    "title": "22 \u00b7 Energy balance",
+    "scenario": "A two-hour charge produces three hours of full-power discharge with no initial stored energy.",
+    "options": [
+      "Flag an energy-balance error",
+      "Treat battery power as energy",
+      "Assume energy is unlimited"
+    ],
+    "answer": 0,
+    "feedback": "Check state of charge, duration, efficiency and terminal conditions.",
+    "source": "methodology.md"
+  },
+  {
+    "title": "23 \u00b7 Queue allocation",
+    "scenario": "A later applicant relies on an old ICA value.",
+    "options": [
+      "Reserve capacity twice",
+      "Account for earlier commitments and updated engineering data",
+      "Guarantee approval from the map"
+    ],
+    "answer": 1,
+    "feedback": "Hosting capacity estimates are not reservations.",
+    "source": "V6-02"
+  },
+  {
+    "title": "24 \u00b7 Limited profiles",
+    "scenario": "A modeled hourly cap lowers referrals.",
+    "options": [
+      "Treat the model as a certified LGP",
+      "Require implementation-specific certification and engineering approval",
+      "Remove all protection requirements"
+    ],
+    "answer": 1,
+    "feedback": "The model assumes perfect curtailment; actual controls require evidence.",
+    "source": "V6-03"
+  },
+  {
+    "title": "25 \u00b7 Cost allocation",
+    "scenario": "A hypothetical upgrade benefits multiple customers.",
+    "options": [
+      "Assign full cost to the smallest customer",
+      "Socialize all costs automatically",
+      "Request itemization, causation and applicable cost-allocation authority"
+    ],
+    "answer": 2,
+    "feedback": "Costs in this lab are proxies; tariff-specific cost allocation governs actual cases.",
+    "source": "V6-01"
+  },
+  {
+    "title": "26 \u00b7 Equity audit",
+    "scenario": "Priority and other groups show different candidate rates.",
+    "options": [
+      "Conclude discrimination from the difference",
+      "Compare denominators, intake holds, technology mix and uncertainty",
+      "Relax technical gates for one group"
+    ],
+    "answer": 1,
+    "feedback": "A synthetic difference is neither causal nor observed inequity.",
+    "source": "stakeholder_matrix.csv"
+  },
+  {
+    "title": "27 \u00b7 Rulemaking record",
+    "scenario": "A stakeholder comment proposes faster review.",
+    "options": [
+      "Treat the comment as binding law",
+      "Ignore the record",
+      "Separate proposal, evidence, adopted decision and implementation"
+    ],
+    "answer": 2,
+    "feedback": "Maintain a traceable record and distinguish stakeholder claims from orders.",
+    "source": "proceeding_cases.csv"
+  },
+  {
+    "title": "28 \u00b7 Commissioner briefing",
+    "scenario": "A modeled option saves days but raises costs.",
+    "options": [
+      "Show both trade-offs and recommend a gated pilot",
+      "Hide the cost increase",
+      "Claim statewide savings"
+    ],
+    "answer": 0,
+    "feedback": "Decision-makers need costs, uncertainty and implementation conditions.",
+    "source": "proposed_decision.md"
+  },
+  {
+    "title": "29 \u00b7 Failure handling",
+    "scenario": "A curtailment control loses communications.",
+    "options": [
+      "Assume perfect control continues",
+      "Refer for engineering validation of fallback and operating safeguards",
+      "Increase export beyond the envelope"
+    ],
+    "answer": 1,
+    "feedback": "No real-world operational control design is validated by the model.",
+    "source": "standards_crosswalk.csv"
+  },
+  {
+    "title": "30 \u00b7 Interagency coordination",
+    "scenario": "Distribution changes could affect transmission or emissions analysis.",
+    "options": [
+      "Promise CAISO approval",
+      "Treat CEC as utility engineer",
+      "Identify jurisdiction, coordinate with relevant agencies and document unresolved questions"
+    ],
+    "answer": 2,
+    "feedback": "Agency roles differ; staff should document handoffs and evidence gaps.",
+    "source": "V6-01"
+  }
+]

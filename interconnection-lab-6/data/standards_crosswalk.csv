@@ -1,0 +1,7 @@
+Standard / topic,Purpose,Evidence request,Limitation,Source
+IEEE 1547-2018,DER interconnection and interoperability requirements,"Equipment settings, adopted edition and applicability",SCE Rule 21 contents B.5 identifies topic; full standard not reviewed,https://www.sce.com/sites/default/files/custom-files/PDF_Files/ELECTRIC_RULES_21.pdf
+IEEE 1547.1-2020,Conformance test procedures,"Applicable test report, model and firmware",Public scope only; no clause-level certification,https://standards.ieee.org/ieee/1547.1/6039/
+UL 1741 / SA / SB,Equipment safety and supplementary inverter certification,"Exact listing, model, firmware, scope and accepted supplement",Equipment listing is not project approval,https://v2gel.energy.ca.gov/
+IEEE 2030.5 / CSIP,Communications and interoperability,Utility-approved communications implementation and test record,Check effective Rule 21 Hh and utility guidance,https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/infrastructure/rule-21-interconnection/smart-inverter-working-group
+CEC equipment lists,Public equipment-list reference,Match exact model to current listing,Not proof of interconnection approval,https://www.energy.ca.gov/programs-and-topics/programs/solar-equipment-lists
+Power control system / limited profile,Control export within approved envelope,"Certification, failure-mode testing, site-specific approval",Model assumes ideal control; no certification,https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/infrastructure/rule-21-interconnection/limited-generation-profiles

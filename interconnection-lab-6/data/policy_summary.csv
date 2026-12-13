@@ -1,0 +1,7 @@
+policy,candidates,referrals,holds,median_days,sample_curtailed_MWh,illustrative_cost_USD,priority_candidate_pct,other_candidate_pct,baseline_breach_hours,final_breach_hours
+Baseline,1955,73,372,34.0,0.0,5304263.96,82.2,81.13,0,0
+Intake reform,1955,73,372,27.0,0.0,5304263.96,82.2,81.13,0,0
+Hourly PV curtailment,2024,4,372,34.0,91.76,3450661.27,85.33,83.89,0,0
+Managed storage,1957,71,372,34.0,0.0,7227861.97,82.34,81.19,0,0
+Combined pilot,2024,4,372,27.0,84.967,5392668.2,85.33,83.89,0,0
+Targeted assistance,1955,73,372,27.0,0.0,5618763.96,82.2,81.13,0,0

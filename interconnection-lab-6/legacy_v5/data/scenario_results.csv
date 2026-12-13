@@ -1,0 +1,1801 @@
+id,policy,feeder,technology,priority_area,status,mode,allocated_export_kw,allocated_load_kw,modeled_days,illustrative_cost_usd
+A0001,baseline,F30,Load only,1,Candidate for review,requested,0,465,19,4290
+A0002,baseline,F19,PV+storage,0,Candidate for review,requested,441,0,26,5028
+A0003,baseline,F05,Load only,0,Candidate for review,requested,0,881,41,6786
+A0004,baseline,F18,Load only,1,Candidate for review,requested,0,529,23,4674
+A0005,baseline,F11,PV,0,Documentation hold,none,0,0,,
+A0006,baseline,F25,PV,0,Candidate for review,requested,40,153,43,2738
+A0007,baseline,F02,Storage,1,Candidate for review,requested,163,0,31,2804
+A0008,baseline,F12,PV,0,Candidate for review,requested,70,0,44,2060
+A0009,baseline,F28,PV,0,Candidate for review,requested,177,0,35,2916
+A0010,baseline,F24,PV,0,Candidate for review,requested,0,0,44,1500
+A0011,baseline,F06,PV,1,Documentation hold,none,0,0,,
+A0012,baseline,F11,PV+storage,1,Candidate for review,requested,170,0,43,2860
+A0013,baseline,F36,PV+storage,1,Documentation hold,none,0,0,,
+A0014,baseline,F26,Load only,0,Candidate for review,requested,0,667,43,5502
+A0015,baseline,F19,PV+storage,0,Documentation hold,none,0,0,,
+A0016,baseline,F14,PV,0,Candidate for review,requested,129,0,17,2532
+A0017,baseline,F22,Storage,0,Documentation hold,none,0,0,,
+A0018,baseline,F35,PV,1,Engineering referral,none,0,0,97,53560
+A0019,baseline,F10,PV,1,Candidate for review,requested,0,0,43,1500
+A0020,baseline,F05,PV,1,Candidate for review,requested,38,0,41,1804
+A0021,baseline,F33,PV,0,Candidate for review,requested,0,0,26,1500
+A0022,baseline,F06,Storage,1,Candidate for review,requested,52,0,28,1916
+A0023,baseline,F26,Load only,1,Candidate for review,requested,0,541,33,4746
+A0024,baseline,F23,Storage,0,Candidate for review,requested,0,92,16,2052
+A0025,baseline,F24,PV,0,Candidate for review,requested,66,39,44,2262
+A0026,baseline,F03,Load only,0,Candidate for review,requested,0,407,40,3942
+A0027,baseline,F08,PV+storage,0,Candidate for review,requested,264,114,21,4296
+A0028,baseline,F22,Storage,0,Candidate for review,requested,0,128,24,2268
+A0029,baseline,F07,PV+storage,0,Candidate for review,requested,397,0,25,4676
+A0030,baseline,F12,Load only,0,Candidate for review,requested,0,623,29,5238
+A0031,baseline,F12,PV,0,Documentation hold,none,0,0,,
+A0032,baseline,F26,PV+storage,0,Documentation hold,none,0,0,,
+A0033,baseline,F21,PV+storage,1,Candidate for review,requested,266,189,20,4762
+A0034,baseline,F11,PV,0,Candidate for review,requested,53,204,16,3148
+A0035,baseline,F10,PV+storage,1,Candidate for review,requested,126,0,35,2508
+A0036,baseline,F25,PV,1,Candidate for review,requested,0,0,27,1500
+A0037,baseline,F21,PV,0,Documentation hold,none,0,0,,
+A0038,baseline,F29,PV,0,Candidate for review,requested,0,198,20,2688
+A0039,baseline,F02,PV+storage,0,Engineering referral,none,0,0,109,49960
+A0040,baseline,F16,PV,1,Documentation hold,none,0,0,,
+A0041,baseline,F07,PV+storage,0,Documentation hold,none,0,0,,
+A0042,baseline,F09,Storage,0,Candidate for review,requested,58,124,30,2708
+A0043,baseline,F32,PV+storage,0,Candidate for review,requested,0,0,23,1500
+A0044,baseline,F35,Storage,0,Candidate for review,requested,0,0,25,1500
+A0045,baseline,F08,PV+storage,1,Engineering referral,none,0,0,90,27280
+A0046,baseline,F18,PV+storage,0,Candidate for review,requested,87,99,25,2790
+A0047,baseline,F12,Load only,0,Engineering referral,none,0,0,101,36500
+A0048,baseline,F31,Storage,0,Documentation hold,none,0,0,,
+A0049,baseline,F05,Load only,1,Candidate for review,requested,0,73,29,1938
+A0050,baseline,F32,PV,1,Candidate for review,requested,376,0,35,4508
+A0051,baseline,F18,PV+storage,0,Engineering referral,none,0,0,99,40840
+A0052,baseline,F35,Storage,1,Documentation hold,none,0,0,,
+A0053,baseline,F34,PV,0,Documentation hold,none,0,0,,
+A0054,baseline,F17,Load only,1,Candidate for review,requested,0,51,27,1806
+A0055,baseline,F16,Load only,1,Candidate for review,requested,0,500,38,4500
+A0056,baseline,F22,Storage,0,Documentation hold,none,0,0,,
+A0057,baseline,F30,PV+storage,0,Candidate for review,requested,454,0,27,5132
+A0058,baseline,F18,PV,1,Candidate for review,requested,0,0,17,1500
+A0059,baseline,F36,PV,0,Candidate for review,requested,372,0,16,4476
+A0060,baseline,F24,PV+storage,1,Documentation hold,none,0,0,,
+A0061,baseline,F32,Load only,1,Documentation hold,none,0,0,,
+A0062,baseline,F13,PV,0,Candidate for review,requested,431,0,20,4948
+A0063,baseline,F19,Load only,0,Candidate for review,requested,0,538,43,4728
+A0064,baseline,F33,PV,0,Documentation hold,none,0,0,,
+A0065,baseline,F07,PV,0,Candidate for review,requested,418,0,34,4844
+A0066,baseline,F08,PV+storage,0,Candidate for review,requested,0,0,18,1500
+A0067,baseline,F06,Load only,0,Documentation hold,none,0,0,,
+A0068,baseline,F04,PV,0,Candidate for review,requested,218,0,15,3244
+A0069,baseline,F26,PV+storage,1,Candidate for review,requested,299,164,33,4876
+A0070,baseline,F21,PV,1,Candidate for review,requested,0,0,36,1500
+A0071,baseline,F34,Load only,0,Engineering referral,none,0,0,105,65400
+A0072,baseline,F02,PV,0,Candidate for review,requested,0,52,41,1812
+A0073,baseline,F05,PV,1,Documentation hold,none,0,0,,
+A0074,baseline,F03,PV+storage,1,Candidate for review,requested,0,0,41,1500
+A0075,baseline,F33,PV,0,Candidate for review,requested,0,0,26,1500
+A0076,baseline,F21,Load only,0,Candidate for review,requested,0,269,19,3114
+A0077,baseline,F24,PV,0,Candidate for review,requested,90,0,36,2220
+A0078,baseline,F08,Load only,1,Candidate for review,requested,0,730,25,5880
+A0079,baseline,F28,PV,1,Engineering referral,none,0,0,98,32800
+A0080,baseline,F03,PV,1,Candidate for review,requested,229,0,26,3332
+A0081,baseline,F34,PV+storage,0,Candidate for review,requested,0,156,20,2436
+A0082,baseline,F20,PV+storage,0,Candidate for review,requested,410,0,28,4780
+A0083,baseline,F24,PV+storage,1,Documentation hold,none,0,0,,
+A0084,baseline,F23,PV,0,Candidate for review,requested,0,0,40,1500
+A0085,baseline,F07,PV+storage,0,Documentation hold,none,0,0,,
+A0086,baseline,F15,PV,1,Candidate for review,requested,0,0,45,1500
+A0087,baseline,F08,PV+storage,1,Engineering referral,none,0,0,117,26560
+A0088,baseline,F09,PV,0,Candidate for review,requested,0,0,17,1500
+A0089,baseline,F08,PV+storage,0,Jurisdiction review,none,0,0,,
+A0090,baseline,F26,Load only,0,Candidate for review,requested,0,139,23,2334
+A0091,baseline,F05,Storage,1,Engineering referral,none,0,0,93,25360
+A0092,baseline,F32,Storage,0,Candidate for review,requested,0,0,28,1500
+A0093,baseline,F27,PV,0,Candidate for review,requested,0,0,28,1500
+A0094,baseline,F04,Storage,0,Candidate for review,requested,25,0,35,1700
+A0095,baseline,F02,PV,0,Candidate for review,requested,0,0,31,1500
+A0096,baseline,F35,Storage,0,Candidate for review,requested,29,185,19,2842
+A0097,baseline,F01,PV+storage,0,Candidate for review,requested,0,0,35,1500
+A0098,baseline,F20,Load only,0,Documentation hold,none,0,0,,
+A0099,baseline,F31,PV+storage,1,Candidate for review,requested,35,0,27,1780
+A0100,baseline,F16,Storage,0,Candidate for review,requested,446,0,43,5068
+A0101,baseline,F06,Storage,0,Candidate for review,requested,0,0,36,1500
+A0102,baseline,F08,PV+storage,0,Engineering referral,none,0,0,114,60880
+A0103,baseline,F36,PV+storage,1,Candidate for review,requested,518,0,20,5644
+A0104,baseline,F04,PV+storage,0,Candidate for review,requested,0,0,21,1500
+A0105,baseline,F12,Load only,0,Candidate for review,requested,0,230,32,2880
+A0106,baseline,F01,Load only,1,Candidate for review,requested,0,685,37,5610
+A0107,baseline,F18,PV,1,Candidate for review,requested,0,0,31,1500
+A0108,baseline,F10,PV,0,Jurisdiction review,none,0,0,,
+A0109,baseline,F28,PV+storage,0,Jurisdiction review,none,0,0,,
+A0110,baseline,F16,PV+storage,1,Engineering referral,none,0,0,107,34120
+A0111,baseline,F03,PV,1,Candidate for review,requested,0,0,38,1500
+A0112,baseline,F23,PV,0,Candidate for review,requested,134,0,34,2572
+A0113,baseline,F34,PV,0,Documentation hold,none,0,0,,
+A0114,baseline,F26,Storage,0,Documentation hold,none,0,0,,
+A0115,baseline,F14,Load only,0,Candidate for review,requested,0,355,24,3630
+A0116,baseline,F36,PV+storage,1,Candidate for review,requested,381,0,28,4548
+A0117,baseline,F07,Storage,1,Candidate for review,requested,9,0,35,1572
+A0118,baseline,F19,Storage,0,Candidate for review,requested,296,33,20,4066
+A0119,baseline,F27,PV,1,Candidate for review,requested,0,0,36,1500
+A0120,baseline,F29,PV+storage,0,Candidate for review,requested,126,0,27,2508
+A0121,baseline,F08,Load only,0,Candidate for review,requested,0,616,42,5196
+A0122,baseline,F21,Load only,0,Engineering referral,none,0,0,91,70000
+A0123,baseline,F36,PV,0,Engineering referral,none,0,0,104,79840
+A0124,baseline,F29,Load only,0,Candidate for review,requested,0,48,22,1788
+A0125,baseline,F34,PV,0,Candidate for review,requested,537,0,23,5796
+A0126,baseline,F06,Storage,0,Candidate for review,requested,133,0,30,2564
+A0127,baseline,F12,Load only,1,Engineering referral,none,0,0,99,69500
+A0128,baseline,F09,Storage,0,Documentation hold,none,0,0,,
+A0129,baseline,F25,PV,0,Documentation hold,none,0,0,,
+A0130,baseline,F16,Load only,1,Candidate for review,requested,0,433,17,4098
+A0131,baseline,F09,Load only,0,Documentation hold,none,0,0,,
+A0132,baseline,F03,PV,0,Candidate for review,requested,246,0,37,3468
+A0133,baseline,F10,Load only,1,Candidate for review,requested,0,125,37,2250
+A0134,baseline,F15,Storage,0,Candidate for review,requested,114,0,28,2412
+A0135,baseline,F21,PV,0,Candidate for review,requested,0,22,24,1632
+A0136,baseline,F26,Load only,0,Engineering referral,none,0,0,120,85700
+A0137,baseline,F06,Load only,0,Candidate for review,requested,0,725,41,5850
+A0138,baseline,F11,Load only,0,Candidate for review,requested,0,637,35,5322
+A0139,baseline,F06,Load only,0,Engineering referral,none,0,0,116,88200
+A0140,baseline,F35,PV,0,Candidate for review,requested,0,182,15,2592
+A0141,baseline,F04,Storage,0,Jurisdiction review,none,0,0,,
+A0142,baseline,F20,Load only,0,Candidate for review,requested,0,795,44,6270
+A0143,baseline,F04,PV,0,Engineering referral,none,0,0,94,30160
+A0144,baseline,F15,Load only,1,Engineering referral,none,0,0,114,28400
+A0145,baseline,F30,Storage,1,Engineering referral,none,0,0,106,29920
+A0146,baseline,F29,PV,0,Candidate for review,requested,0,0,41,1500
+A0147,baseline,F13,Storage,0,Candidate for review,requested,484,0,42,5372
+A0148,baseline,F10,Storage,1,Documentation hold,none,0,0,,
+A0149,baseline,F03,Load only,0,Candidate for review,requested,0,401,39,3906
+A0150,baseline,F08,PV+storage,1,Engineering referral,none,0,0,97,49360
+A0151,baseline,F13,PV+storage,1,Engineering referral,none,0,0,93,42640
+A0152,baseline,F21,PV,0,Documentation hold,none,0,0,,
+A0153,baseline,F26,PV,1,Candidate for review,requested,112,0,25,2396
+A0154,baseline,F26,PV,1,Candidate for review,requested,0,0,32,1500
+A0155,baseline,F24,PV,1,Documentation hold,none,0,0,,
+A0156,baseline,F10,Storage,1,Candidate for review,requested,109,116,32,3068
+A0157,baseline,F35,PV,1,Documentation hold,none,0,0,,
+A0158,baseline,F28,PV,1,Jurisdiction review,none,0,0,,
+A0159,baseline,F25,Storage,1,Candidate for review,requested,145,129,33,3434
+A0160,baseline,F06,Storage,0,Candidate for review,requested,127,0,24,2516
+A0161,baseline,F17,PV+storage,1,Engineering referral,none,0,0,113,53920
+A0162,baseline,F10,PV+storage,1,Engineering referral,none,0,0,99,72160
+A0163,baseline,F09,Storage,1,Candidate for review,requested,497,0,27,5476
+A0164,baseline,F30,Load only,0,Candidate for review,requested,0,117,15,2202
+A0165,baseline,F29,PV+storage,0,Candidate for review,requested,0,51,34,1806
+A0166,baseline,F16,PV,1,Engineering referral,none,0,0,92,63400
+A0167,baseline,F33,PV,1,Candidate for review,requested,222,245,42,4746
+A0168,baseline,F06,PV+storage,1,Documentation hold,none,0,0,,
+A0169,baseline,F05,PV,0,Candidate for review,requested,89,0,17,2212
+A0170,baseline,F18,PV+storage,0,Documentation hold,none,0,0,,
+A0171,baseline,F19,Load only,1,Candidate for review,requested,0,655,22,5430
+A0172,baseline,F21,Load only,0,Engineering referral,none,0,0,109,73400
+A0173,baseline,F16,Storage,0,Engineering referral,none,0,0,108,26080
+A0174,baseline,F12,PV,0,Candidate for review,requested,272,121,42,4402
+A0175,baseline,F06,Storage,0,Candidate for review,requested,126,0,37,2508
+A0176,baseline,F29,PV+storage,0,Engineering referral,none,0,0,95,58960
+A0177,baseline,F14,PV,1,Candidate for review,requested,0,78,33,1968
+A0178,baseline,F30,Load only,0,Candidate for review,requested,0,370,24,3720
+A0179,baseline,F12,PV+storage,1,Candidate for review,requested,55,0,43,1940
+A0180,baseline,F22,Storage,0,Candidate for review,requested,0,245,30,2970
+A0181,baseline,F14,Storage,0,Candidate for review,requested,140,0,44,2620
+A0182,baseline,F06,PV,0,Candidate for review,requested,141,0,45,2628
+A0183,baseline,F32,PV,0,Candidate for review,requested,34,0,25,1772
+A0184,baseline,F07,PV,1,Candidate for review,requested,118,0,36,2444
+A0185,baseline,F13,Storage,1,Engineering referral,none,0,0,100,56560
+A0186,baseline,F34,PV,0,Jurisdiction review,none,0,0,,
+A0187,baseline,F33,Storage,0,Candidate for review,requested,0,117,25,2202
+A0188,baseline,F14,PV,0,Candidate for review,requested,0,0,32,1500
+A0189,baseline,F11,Load only,1,Engineering referral,none,0,0,112,67600
+A0190,baseline,F03,Storage,0,Jurisdiction review,none,0,0,,
+A0191,baseline,F33,PV+storage,1,Candidate for review,requested,0,0,38,1500
+A0192,baseline,F29,PV+storage,0,Candidate for review,requested,0,209,31,2754
+A0193,baseline,F01,Load only,0,Engineering referral,none,0,0,114,47100
+A0194,baseline,F32,PV+storage,1,Documentation hold,none,0,0,,
+A0195,baseline,F09,PV+storage,0,Candidate for review,requested,51,0,40,1908
+A0196,baseline,F33,PV,1,Candidate for review,requested,195,0,20,3060
+A0197,baseline,F16,PV,0,Documentation hold,none,0,0,,
+A0198,baseline,F33,PV+storage,1,Candidate for review,requested,165,0,42,2820
+A0199,baseline,F10,Storage,0,Documentation hold,none,0,0,,
+A0200,baseline,F34,PV,0,Candidate for review,requested,170,44,20,3124
+A0201,baseline,F14,PV,0,Jurisdiction review,none,0,0,,
+A0202,baseline,F14,PV+storage,0,Jurisdiction review,none,0,0,,
+A0203,baseline,F07,Storage,1,Candidate for review,requested,311,0,27,3988
+A0204,baseline,F07,PV+storage,0,Engineering referral,none,0,0,107,40840
+A0205,baseline,F32,Load only,1,Candidate for review,requested,0,860,23,6660
+A0206,baseline,F11,PV,0,Candidate for review,requested,181,0,33,2948
+A0207,baseline,F27,PV,0,Documentation hold,none,0,0,,
+A0208,baseline,F21,PV,0,Candidate for review,requested,506,0,44,5548
+A0209,baseline,F23,Storage,1,Candidate for review,requested,299,171,17,4918
+A0210,baseline,F36,PV,0,Engineering referral,none,0,0,94,43000
+A0211,baseline,F01,PV+storage,0,Documentation hold,none,0,0,,
+A0212,baseline,F11,Storage,0,Engineering referral,none,0,0,104,52120
+A0213,baseline,F21,Storage,0,Jurisdiction review,none,0,0,,
+A0214,baseline,F09,Storage,0,Engineering referral,none,0,0,103,40360
+A0215,baseline,F34,Load only,0,Engineering referral,none,0,0,106,40700
+A0216,baseline,F26,Load only,0,Engineering referral,none,0,0,97,35300
+A0217,baseline,F16,Load only,0,Engineering referral,none,0,0,113,69700
+A0218,baseline,F31,PV+storage,0,Engineering referral,none,0,0,109,30640
+A0219,baseline,F16,Load only,0,Documentation hold,none,0,0,,
+A0220,baseline,F30,PV,0,Candidate for review,requested,109,89,34,2906
+A0221,baseline,F10,Load only,1,Candidate for review,requested,0,57,41,1842
+A0222,baseline,F23,PV,1,Candidate for review,requested,0,0,33,1500
+A0223,baseline,F11,Load only,0,Engineering referral,none,0,0,93,76000
+A0224,baseline,F24,Storage,0,Candidate for review,requested,99,91,37,2838
+A0225,baseline,F01,Storage,1,Candidate for review,requested,0,0,32,1500
+A0226,baseline,F29,PV+storage,1,Engineering referral,none,0,0,117,32680
+A0227,baseline,F08,PV,0,Candidate for review,requested,61,0,40,1988
+A0228,baseline,F26,Storage,0,Candidate for review,requested,0,0,20,1500
+A0229,baseline,F29,Storage,0,Candidate for review,requested,0,91,35,2046
+A0230,baseline,F04,Storage,0,Engineering referral,none,0,0,96,58960
+A0231,baseline,F28,Storage,0,Candidate for review,requested,75,0,15,2100
+A0232,baseline,F14,PV,1,Documentation hold,none,0,0,,
+A0233,baseline,F11,Load only,0,Engineering referral,none,0,0,100,40200
+A0234,baseline,F20,Storage,0,Engineering referral,none,0,0,99,42880
+A0235,baseline,F25,PV,0,Candidate for review,requested,0,110,43,2160
+A0236,baseline,F32,PV+storage,1,Candidate for review,requested,0,0,20,1500
+A0237,baseline,F12,PV,0,Candidate for review,requested,0,0,24,1500
+A0238,baseline,F19,Storage,0,Documentation hold,none,0,0,,
+A0239,baseline,F34,PV,0,Jurisdiction review,none,0,0,,
+A0240,baseline,F35,PV,1,Engineering referral,none,0,0,103,34600
+A0241,baseline,F36,Storage,0,Candidate for review,requested,0,0,18,1500
+A0242,baseline,F31,PV+storage,0,Engineering referral,none,0,0,104,42400
+A0243,baseline,F29,PV+storage,0,Documentation hold,none,0,0,,
+A0244,baseline,F07,PV,0,Documentation hold,none,0,0,,
+A0245,baseline,F02,Storage,1,Candidate for review,requested,0,0,16,1500
+A0246,baseline,F09,PV,0,Candidate for review,requested,208,0,33,3164
+A0247,baseline,F05,PV+storage,0,Candidate for review,requested,0,0,32,1500
+A0248,baseline,F21,PV,0,Candidate for review,requested,209,0,35,3172
+A0249,baseline,F14,Storage,0,Candidate for review,requested,348,0,44,4284
+A0250,baseline,F11,PV,0,Engineering referral,none,0,0,114,48880
+A0251,baseline,F06,PV+storage,0,Documentation hold,none,0,0,,
+A0252,baseline,F30,PV,1,Engineering referral,none,0,0,114,41200
+A0253,baseline,F21,PV+storage,0,Candidate for review,requested,0,0,36,1500
+A0254,baseline,F31,Storage,0,Candidate for review,requested,93,26,32,2400
+A0255,baseline,F36,PV,0,Documentation hold,none,0,0,,
+A0256,baseline,F19,PV,1,Engineering referral,none,0,0,100,48400
+A0257,baseline,F10,PV+storage,1,Engineering referral,none,0,0,109,28000
+A0258,baseline,F33,Storage,0,Candidate for review,requested,492,0,44,5436
+A0259,baseline,F13,Storage,0,Engineering referral,none,0,0,109,67480
+A0260,baseline,F06,PV+storage,0,Candidate for review,requested,23,0,16,1684
+A0261,baseline,F27,PV,1,Jurisdiction review,none,0,0,,
+A0262,baseline,F07,PV+storage,0,Candidate for review,requested,0,0,20,1500
+A0263,baseline,F23,Storage,0,Candidate for review,requested,207,0,40,3156
+A0264,baseline,F16,Load only,0,Engineering referral,none,0,0,91,27700
+A0265,baseline,F08,PV+storage,0,Engineering referral,none,0,0,114,62080
+A0266,baseline,F21,Load only,1,Engineering referral,none,0,0,100,31400
+A0267,baseline,F06,PV+storage,0,Documentation hold,none,0,0,,
+A0268,baseline,F24,Load only,0,Candidate for review,requested,0,861,30,6666
+A0269,baseline,F05,PV,0,Engineering referral,none,0,0,111,26200
+A0270,baseline,F19,PV,0,Candidate for review,requested,0,0,29,1500
+A0271,baseline,F19,PV,0,Engineering referral,none,0,0,111,27040
+A0272,baseline,F13,PV+storage,1,Candidate for review,requested,0,0,19,1500
+A0273,baseline,F28,PV+storage,0,Documentation hold,none,0,0,,
+A0274,baseline,F11,PV,0,Candidate for review,requested,0,0,36,1500
+A0275,baseline,F03,PV,0,Documentation hold,none,0,0,,
+A0276,baseline,F24,PV+storage,1,Candidate for review,requested,324,0,30,4092
+A0277,baseline,F02,Load only,0,Candidate for review,requested,0,310,40,3360
+A0278,baseline,F08,Storage,0,Candidate for review,requested,48,0,25,1884
+A0279,baseline,F33,Storage,1,Engineering referral,none,0,0,91,25720
+A0280,baseline,F07,PV,0,Engineering referral,none,0,0,93,41560
+A0281,baseline,F07,PV,1,Engineering referral,none,0,0,118,64480
+A0282,baseline,F12,Load only,1,Engineering referral,none,0,0,105,87500
+A0283,baseline,F05,PV,0,Engineering referral,none,0,0,92,40000
+A0284,baseline,F28,PV,0,Candidate for review,requested,282,0,30,3756
+A0285,baseline,F15,PV,0,Candidate for review,requested,200,0,33,3100
+A0286,baseline,F03,PV,0,Engineering referral,none,0,0,113,43840
+A0287,baseline,F26,Load only,1,Engineering referral,none,0,0,109,48200
+A0288,baseline,F35,PV,1,Candidate for review,requested,142,0,38,2636
+A0289,baseline,F10,PV,0,Candidate for review,requested,0,34,31,1704
+A0290,baseline,F12,PV,0,Candidate for review,requested,237,157,41,4338
+A0291,baseline,F33,PV,0,Engineering referral,none,0,0,111,26440
+A0292,baseline,F20,PV,0,Engineering referral,none,0,0,100,75760
+A0293,baseline,F03,PV,0,Jurisdiction review,none,0,0,,
+A0294,baseline,F20,Load only,0,Candidate for review,requested,0,588,19,5028
+A0295,baseline,F22,Storage,0,Engineering referral,none,0,0,109,38080
+A0296,baseline,F19,PV,1,Engineering referral,none,0,0,105,63160
+A0297,baseline,F17,PV+storage,1,Candidate for review,requested,84,0,26,2172
+A0298,baseline,F14,PV,1,Candidate for review,requested,66,60,32,2388
+A0299,baseline,F01,PV+storage,1,Candidate for review,requested,449,0,32,5092
+A0300,baseline,F32,Storage,0,Candidate for review,requested,396,0,20,4668
+A0301,baseline,F32,PV+storage,1,Engineering referral,none,0,0,96,43600
+A0302,baseline,F05,Storage,1,Candidate for review,requested,37,88,20,2324
+A0303,baseline,F10,PV,1,Engineering referral,none,0,0,96,65760
+A0304,baseline,F15,PV,1,Candidate for review,requested,191,0,16,3028
+A0305,baseline,F20,PV,1,Engineering referral,none,0,0,100,44920
+A0306,baseline,F14,Storage,0,Engineering referral,none,0,0,112,25840
+A0307,baseline,F33,Load only,0,Engineering referral,none,0,0,97,48800
+A0308,baseline,F24,PV,1,Candidate for review,requested,0,0,33,1500
+A0309,baseline,F32,Storage,1,Candidate for review,requested,0,232,45,2892
+A0310,baseline,F24,PV+storage,0,Engineering referral,none,0,0,94,39280
+A0311,baseline,F11,PV,0,Documentation hold,none,0,0,,
+A0312,baseline,F08,Load only,1,Engineering referral,none,0,0,90,28100
+A0313,baseline,F14,PV,0,Documentation hold,none,0,0,,
+A0314,baseline,F35,PV,0,Candidate for review,requested,0,0,17,1500
+A0315,baseline,F05,PV,0,Candidate for review,requested,320,0,21,4060
+A0316,baseline,F34,PV+storage,1,Candidate for review,requested,52,0,38,1916
+A0317,baseline,F04,Storage,0,Engineering referral,none,0,0,102,30880
+A0318,baseline,F15,PV,0,Candidate for review,requested,7,199,24,2750
+A0319,baseline,F16,Storage,1,Engineering referral,none,0,0,101,86080
+A0320,baseline,F02,Storage,0,Documentation hold,none,0,0,,
+A0321,baseline,F25,PV+storage,0,Candidate for review,requested,403,0,27,4724
+A0322,baseline,F22,PV+storage,0,Candidate for review,requested,49,0,15,1892
+A0323,baseline,F35,PV,1,Candidate for review,requested,0,0,42,1500
+A0324,baseline,F23,PV+storage,0,Candidate for review,requested,303,0,26,3924
+A0325,baseline,F08,PV+storage,0,Engineering referral,none,0,0,104,57040
+A0326,baseline,F03,PV,0,Engineering referral,none,0,0,104,37120
+A0327,baseline,F04,PV+storage,0,Engineering referral,none,0,0,92,30040
+A0328,baseline,F03,PV+storage,0,Candidate for review,requested,0,0,33,1500
+A0329,baseline,F04,PV+storage,0,Engineering referral,none,0,0,97,31000
+A0330,baseline,F15,PV+storage,0,Engineering referral,none,0,0,115,44320
+A0331,baseline,F09,PV+storage,0,Jurisdiction review,none,0,0,,
+A0332,baseline,F27,PV+storage,1,Candidate for review,requested,77,163,41,3094
+A0333,baseline,F14,PV+storage,0,Engineering referral,none,0,0,103,27280
+A0334,baseline,F19,PV+storage,0,Engineering referral,none,0,0,111,36880
+A0335,baseline,F13,Load only,0,Candidate for review,requested,0,85,22,2010
+A0336,baseline,F06,PV+storage,0,Candidate for review,requested,291,0,37,3828
+A0337,baseline,F05,PV,0,Documentation hold,none,0,0,,
+A0338,baseline,F05,Load only,0,Candidate for review,requested,0,290,27,3240
+A0339,baseline,F26,Storage,1,Documentation hold,none,0,0,,
+A0340,baseline,F07,Storage,0,Candidate for review,requested,37,0,29,1796
+A0341,baseline,F15,PV,0,Documentation hold,none,0,0,,
+A0342,baseline,F14,PV,0,Engineering referral,none,0,0,105,30160
+A0343,baseline,F07,PV+storage,0,Candidate for review,requested,0,0,22,1500
+A0344,baseline,F02,Storage,1,Candidate for review,requested,101,58,16,2656
+A0345,baseline,F11,PV+storage,1,Candidate for review,requested,0,0,34,1500
+A0346,baseline,F08,PV+storage,0,Engineering referral,none,0,0,97,61240
+A0347,baseline,F07,Load only,1,Engineering referral,none,0,0,91,62600
+A0348,baseline,F16,PV+storage,0,Engineering referral,none,0,0,109,50440
+A0349,baseline,F15,Storage,1,Candidate for review,requested,54,0,18,1932
+A0350,baseline,F31,PV,0,Candidate for review,requested,56,189,40,3082
+A0351,baseline,F05,Load only,1,Engineering referral,none,0,0,116,49400
+A0352,baseline,F32,PV+storage,0,Engineering referral,none,0,0,112,61600
+A0353,baseline,F06,PV+storage,0,Engineering referral,none,0,0,108,34120
+A0354,baseline,F26,PV,0,Candidate for review,requested,0,0,38,1500
+A0355,baseline,F12,PV,0,Candidate for review,requested,0,0,32,1500
+A0356,baseline,F36,PV,0,Engineering referral,none,0,0,95,55120
+A0357,baseline,F13,Load only,1,Candidate for review,requested,0,199,27,2694
+A0358,baseline,F20,PV+storage,0,Documentation hold,none,0,0,,
+A0359,baseline,F36,Load only,0,Candidate for review,requested,0,199,17,2694
+A0360,baseline,F01,Storage,1,Candidate for review,requested,33,0,28,1764
+A0361,baseline,F21,Storage,0,Documentation hold,none,0,0,,
+A0362,baseline,F33,PV,1,Candidate for review,requested,0,0,24,1500
+A0363,baseline,F32,PV+storage,0,Engineering referral,none,0,0,109,46120
+A0364,baseline,F09,Load only,0,Candidate for review,requested,0,525,18,4650
+A0365,baseline,F16,Storage,0,Documentation hold,none,0,0,,
+A0366,baseline,F25,Storage,0,Engineering referral,none,0,0,117,52480
+A0367,baseline,F31,Load only,0,Candidate for review,requested,0,670,39,5520
+A0368,baseline,F36,PV+storage,1,Engineering referral,none,0,0,93,75040
+A0369,baseline,F15,Storage,0,Documentation hold,none,0,0,,
+A0370,baseline,F34,PV,1,Engineering referral,none,0,0,119,26600
+A0371,baseline,F25,PV+storage,0,Documentation hold,none,0,0,,
+A0372,baseline,F18,PV+storage,0,Candidate for review,requested,168,215,30,4134
+A0373,baseline,F02,PV,1,Candidate for review,requested,89,0,22,2212
+A0374,baseline,F09,PV,0,Candidate for review,requested,0,0,15,1500
+A0375,baseline,F18,PV,0,Jurisdiction review,none,0,0,,
+A0376,baseline,F03,Storage,0,Engineering referral,none,0,0,113,67840
+A0377,baseline,F26,Storage,1,Candidate for review,requested,0,0,34,1500
+A0378,baseline,F21,PV,1,Engineering referral,none,0,0,109,32800
+A0379,baseline,F32,PV,0,Candidate for review,requested,0,0,17,1500
+A0380,baseline,F04,Storage,1,Candidate for review,requested,111,212,21,3660
+A0381,baseline,F21,PV,0,Candidate for review,requested,0,0,37,1500
+A0382,baseline,F14,PV,1,Engineering referral,none,0,0,101,34120
+A0383,baseline,F18,PV+storage,1,Jurisdiction review,none,0,0,,
+A0384,baseline,F07,PV+storage,0,Documentation hold,none,0,0,,
+A0385,baseline,F12,PV+storage,1,Jurisdiction review,none,0,0,,
+A0386,baseline,F17,Load only,0,Candidate for review,requested,0,871,38,6726
+A0387,baseline,F06,PV,0,Documentation hold,none,0,0,,
+A0388,baseline,F28,PV+storage,0,Engineering referral,none,0,0,109,60280
+A0389,baseline,F33,Storage,0,Engineering referral,none,0,0,104,45640
+A0390,baseline,F29,Load only,1,Candidate for review,requested,0,465,16,4290
+A0391,baseline,F01,Storage,0,Engineering referral,none,0,0,115,35320
+A0392,baseline,F10,PV+storage,1,Engineering referral,none,0,0,111,46120
+A0393,baseline,F35,PV,0,Engineering referral,none,0,0,93,53680
+A0394,baseline,F14,Load only,1,Candidate for review,requested,0,547,19,4782
+A0395,baseline,F24,Storage,0,Engineering referral,none,0,0,117,54160
+A0396,baseline,F18,PV,1,Documentation hold,none,0,0,,
+A0397,baseline,F15,Load only,0,Engineering referral,none,0,0,96,70200
+A0398,baseline,F26,PV+storage,0,Engineering referral,none,0,0,105,31360
+A0399,baseline,F16,PV,0,Engineering referral,none,0,0,90,81760
+A0400,baseline,F16,Load only,0,Candidate for review,requested,0,244,16,2964
+A0401,baseline,F22,Storage,1,Engineering referral,none,0,0,117,31000
+A0402,baseline,F16,Storage,0,Documentation hold,none,0,0,,
+A0403,baseline,F01,PV,1,Engineering referral,none,0,0,106,28240
+A0404,baseline,F15,PV+storage,0,Documentation hold,none,0,0,,
+A0405,baseline,F35,Storage,0,Engineering referral,none,0,0,114,45400
+A0406,baseline,F35,PV,0,Engineering referral,none,0,0,91,73600
+A0407,baseline,F20,Storage,0,Candidate for review,requested,0,0,42,1500
+A0408,baseline,F22,PV+storage,0,Documentation hold,none,0,0,,
+A0409,baseline,F02,Load only,1,Engineering referral,none,0,0,120,36800
+A0410,baseline,F08,PV,0,Candidate for review,requested,77,0,20,2116
+A0411,baseline,F18,Storage,1,Candidate for review,requested,64,96,18,2588
+A0412,baseline,F27,Load only,1,Candidate for review,requested,0,518,36,4608
+A0413,baseline,F20,PV,0,Engineering referral,none,0,0,90,38680
+A0414,baseline,F20,PV+storage,1,Engineering referral,none,0,0,112,34840
+A0415,baseline,F24,Storage,1,Engineering referral,none,0,0,101,37120
+A0416,baseline,F33,PV+storage,0,Documentation hold,none,0,0,,
+A0417,baseline,F34,PV+storage,0,Documentation hold,none,0,0,,
+A0418,baseline,F21,Storage,0,Candidate for review,requested,0,97,43,2082
+A0419,baseline,F07,PV,0,Jurisdiction review,none,0,0,,
+A0420,baseline,F19,PV,0,Engineering referral,none,0,0,115,26560
+A0421,baseline,F32,PV,1,Documentation hold,none,0,0,,
+A0422,baseline,F05,Load only,0,Engineering referral,none,0,0,90,48500
+A0423,baseline,F36,PV+storage,1,Engineering referral,none,0,0,94,86920
+A0424,baseline,F04,PV,0,Candidate for review,requested,0,210,38,2760
+A0425,baseline,F16,Storage,1,Candidate for review,requested,0,0,27,1500
+A0426,baseline,F18,Load only,0,Candidate for review,requested,0,52,41,1812
+A0427,baseline,F13,PV+storage,0,Documentation hold,none,0,0,,
+A0428,baseline,F15,Storage,0,Documentation hold,none,0,0,,
+A0429,baseline,F17,PV,1,Documentation hold,none,0,0,,
+A0430,baseline,F27,PV+storage,0,Candidate for review,requested,14,66,29,2008
+A0431,baseline,F13,Storage,1,Engineering referral,none,0,0,106,68560
+A0432,baseline,F08,Load only,0,Engineering referral,none,0,0,94,36400
+A0433,baseline,F05,Storage,1,Candidate for review,requested,45,0,25,1860
+A0434,baseline,F17,PV,0,Engineering referral,none,0,0,103,26800
+A0435,baseline,F15,Storage,1,Candidate for review,requested,0,0,21,1500
+A0436,baseline,F30,PV+storage,0,Candidate for review,requested,0,0,43,1500
+A0437,baseline,F10,Load only,1,Engineering referral,none,0,0,102,101500
+A0438,baseline,F25,PV,0,Documentation hold,none,0,0,,
+A0439,baseline,F15,PV+storage,0,Engineering referral,none,0,0,92,72520
+A0440,baseline,F26,Storage,0,Jurisdiction review,none,0,0,,
+A0441,baseline,F31,Load only,0,Candidate for review,requested,0,69,21,1914
+A0442,baseline,F09,PV,0,Candidate for review,requested,50,0,42,1900
+A0443,baseline,F29,PV+storage,0,Engineering referral,none,0,0,91,74680
+A0444,baseline,F01,PV+storage,1,Candidate for review,requested,0,0,40,1500
+A0445,baseline,F12,PV,0,Documentation hold,none,0,0,,
+A0446,baseline,F22,Load only,1,Candidate for review,requested,0,416,26,3996
+A0447,baseline,F25,PV+storage,0,Documentation hold,none,0,0,,
+A0448,baseline,F34,PV,0,Candidate for review,requested,0,0,18,1500
+A0449,baseline,F04,PV+storage,0,Engineering referral,none,0,0,108,33640
+A0450,baseline,F04,PV+storage,0,Engineering referral,none,0,0,91,65960
+A0451,baseline,F13,PV,0,Candidate for review,requested,0,0,43,1500
+A0452,baseline,F26,PV,0,Candidate for review,requested,0,0,16,1500
+A0453,baseline,F24,PV,0,Engineering referral,none,0,0,96,70240
+A0454,baseline,F16,PV,0,Engineering referral,none,0,0,95,39280
+A0455,baseline,F09,PV+storage,0,Engineering referral,none,0,0,106,69280
+A0456,baseline,F07,PV,1,Engineering referral,none,0,0,105,41920
+A0457,baseline,F19,PV,0,Documentation hold,none,0,0,,
+A0458,baseline,F33,PV,0,Documentation hold,none,0,0,,
+A0459,baseline,F05,PV,0,Candidate for review,requested,0,0,44,1500
+A0460,baseline,F26,Load only,0,Engineering referral,none,0,0,117,70100
+A0461,baseline,F04,PV+storage,1,Engineering referral,none,0,0,103,30140
+A0462,baseline,F36,Load only,1,Engineering referral,none,0,0,108,33600
+A0463,baseline,F24,PV+storage,0,Candidate for review,requested,0,0,44,1500
+A0464,baseline,F33,Load only,0,Candidate for review,requested,0,399,21,3894
+A0465,baseline,F23,PV,0,Candidate for review,requested,226,0,29,3308
+A0466,baseline,F18,Storage,0,Jurisdiction review,none,0,0,,
+A0467,baseline,F02,PV+storage,0,Candidate for review,requested,0,0,36,1500
+A0468,baseline,F15,Storage,1,Candidate for review,requested,0,0,19,1500
+A0469,baseline,F16,Load only,0,Candidate for review,requested,0,39,43,1734
+A0470,baseline,F12,PV+storage,0,Engineering referral,none,0,0,105,68800
+A0471,baseline,F30,Load only,0,Engineering referral,none,0,0,111,49900
+A0472,baseline,F16,Storage,0,Documentation hold,none,0,0,,
+A0473,baseline,F16,Load only,0,Engineering referral,none,0,0,98,94500
+A0474,baseline,F19,Storage,1,Candidate for review,requested,0,0,26,1500
+A0475,baseline,F26,PV+storage,0,Candidate for review,requested,138,0,39,2604
+A0476,baseline,F23,PV+storage,0,Candidate for review,requested,0,0,41,1500
+A0477,baseline,F20,Storage,0,Engineering referral,none,0,0,110,40360
+A0478,baseline,F29,PV+storage,0,Engineering referral,none,0,0,111,32440
+A0479,baseline,F31,PV+storage,0,Candidate for review,requested,0,0,35,1500
+A0480,baseline,F15,PV,0,Engineering referral,none,0,0,113,69520
+A0481,baseline,F20,Load only,0,Engineering referral,none,0,0,94,54300
+A0482,baseline,F27,PV+storage,0,Jurisdiction review,none,0,0,,
+A0483,baseline,F07,Load only,0,Engineering referral,none,0,0,104,55300
+A0484,baseline,F18,PV,0,Engineering referral,none,0,0,102,53440
+A0485,baseline,F06,PV,0,Candidate for review,requested,0,0,16,1500
+A0486,baseline,F30,Load only,0,Engineering referral,none,0,0,103,41600
+A0487,baseline,F31,PV,0,Engineering referral,none,0,0,105,78160
+A0488,baseline,F33,PV+storage,1,Candidate for review,requested,33,156,44,2700
+A0489,baseline,F10,PV,0,Documentation hold,none,0,0,,
+A0490,baseline,F21,PV,0,Engineering referral,none,0,0,91,34600
+A0491,baseline,F01,PV+storage,0,Engineering referral,none,0,0,110,42160
+A0492,baseline,F32,PV,0,Documentation hold,none,0,0,,
+A0493,baseline,F04,PV+storage,0,Engineering referral,none,0,0,90,34500
+A0494,baseline,F03,Load only,0,Documentation hold,none,0,0,,
+A0495,baseline,F08,PV,0,Engineering referral,none,0,0,112,45400
+A0496,baseline,F03,Load only,0,Candidate for review,requested,0,149,24,2394
+A0497,baseline,F11,PV,0,Documentation hold,none,0,0,,
+A0498,baseline,F09,Storage,0,Engineering referral,none,0,0,98,51880
+A0499,baseline,F24,Load only,0,Engineering referral,none,0,0,110,67800
+A0500,baseline,F09,Storage,1,Engineering referral,none,0,0,97,39040
+A0501,baseline,F21,PV+storage,0,Engineering referral,none,0,0,99,83920
+A0502,baseline,F25,Storage,0,Candidate for review,requested,0,0,20,1500
+A0503,baseline,F13,Load only,1,Documentation hold,none,0,0,,
+A0504,baseline,F15,PV,1,Candidate for review,requested,0,0,22,1500
+A0505,baseline,F02,PV,1,Candidate for review,requested,0,0,39,1500
+A0506,baseline,F01,Load only,0,Candidate for review,requested,0,89,15,2034
+A0507,baseline,F28,Load only,0,Candidate for review,requested,0,448,32,4188
+A0508,baseline,F28,PV+storage,1,Candidate for review,requested,0,0,26,1500
+A0509,baseline,F28,PV,0,Engineering referral,none,0,0,103,30400
+A0510,baseline,F02,Load only,0,Candidate for review,requested,0,310,24,3360
+A0511,baseline,F06,PV,0,Engineering referral,none,0,0,105,40600
+A0512,baseline,F26,PV+storage,1,Engineering referral,none,0,0,90,77560
+A0513,baseline,F32,PV+storage,0,Engineering referral,none,0,0,117,52240
+A0514,baseline,F36,PV,0,Engineering referral,none,0,0,103,25720
+A0515,baseline,F23,PV+storage,1,Engineering referral,none,0,0,107,25720
+A0516,baseline,F20,PV+storage,1,Engineering referral,none,0,0,116,85840
+A0517,baseline,F28,Storage,1,Engineering referral,none,0,0,117,69760
+A0518,baseline,F14,PV,1,Candidate for review,requested,29,0,39,1732
+A0519,baseline,F11,Load only,0,Engineering referral,none,0,0,104,38700
+A0520,baseline,F35,Storage,0,Documentation hold,none,0,0,,
+A0521,baseline,F32,Storage,0,Candidate for review,requested,0,0,25,1500
+A0522,baseline,F25,Load only,0,Engineering referral,none,0,0,105,26700
+A0523,baseline,F05,PV+storage,0,Candidate for review,requested,0,0,18,1500
+A0524,baseline,F17,Storage,1,Engineering referral,none,0,0,101,28240
+A0525,baseline,F34,Storage,0,Documentation hold,none,0,0,,
+A0526,baseline,F14,Load only,0,Candidate for review,requested,0,539,26,4734
+A0527,baseline,F21,PV+storage,1,Candidate for review,requested,0,0,22,1500
+A0528,baseline,F11,PV,0,Documentation hold,none,0,0,,
+A0529,baseline,F32,Load only,1,Engineering referral,none,0,0,97,47800
+A0530,baseline,F28,PV,0,Candidate for review,requested,0,0,18,1500
+A0531,baseline,F07,Load only,1,Candidate for review,requested,0,265,25,3090
+A0532,baseline,F16,Load only,0,Documentation hold,none,0,0,,
+A0533,baseline,F23,PV+storage,0,Candidate for review,requested,63,0,34,2004
+A0534,baseline,F05,Storage,1,Engineering referral,none,0,0,102,44320
+A0535,baseline,F21,PV,0,Engineering referral,none,0,0,104,37000
+A0536,baseline,F33,PV+storage,1,Documentation hold,none,0,0,,
+A0537,baseline,F04,PV+storage,0,Engineering referral,none,0,0,106,29920
+A0538,baseline,F26,PV+storage,0,Documentation hold,none,0,0,,
+A0539,baseline,F22,PV,0,Candidate for review,requested,79,0,37,2132
+A0540,baseline,F04,PV,0,Documentation hold,none,0,0,,
+A0541,baseline,F27,Load only,0,Engineering referral,none,0,0,109,60800
+A0542,baseline,F17,PV+storage,0,Candidate for review,requested,80,0,29,2140
+A0543,baseline,F30,PV,0,Documentation hold,none,0,0,,
+A0544,baseline,F06,PV+storage,0,Candidate for review,requested,14,0,34,1612
+A0545,baseline,F02,PV+storage,0,Candidate for review,requested,0,41,40,1746
+A0546,baseline,F20,Storage,1,Engineering referral,none,0,0,98,43240
+A0547,baseline,F20,PV+storage,0,Candidate for review,requested,11,54,34,1912
+A0548,baseline,F07,PV,1,Engineering referral,none,0,0,111,47800
+A0549,baseline,F14,Load only,1,Candidate for review,requested,0,38,24,1728
+A0550,baseline,F16,PV,1,Engineering referral,none,0,0,108,34960
+A0551,baseline,F16,Load only,0,Engineering referral,none,0,0,98,30000
+A0552,baseline,F05,Storage,1,Engineering referral,none,0,0,101,80800
+A0553,baseline,F01,Storage,0,Candidate for review,requested,0,0,36,1500
+A0554,baseline,F17,Load only,0,Candidate for review,requested,0,357,33,3642
+A0555,baseline,F14,Load only,0,Engineering referral,none,0,0,106,54100
+A0556,baseline,F10,Storage,0,Engineering referral,none,0,0,114,37120
+A0557,baseline,F31,Storage,0,Engineering referral,none,0,0,100,32680
+A0558,baseline,F22,PV,0,Candidate for review,requested,100,0,25,2300
+A0559,baseline,F20,PV+storage,0,Engineering referral,none,0,0,94,64720
+A0560,baseline,F27,PV+storage,1,Jurisdiction review,none,0,0,,
+A0561,baseline,F26,PV,1,Engineering referral,none,0,0,112,39600
+A0562,baseline,F14,PV,1,Candidate for review,requested,0,23,33,1638
+A0563,baseline,F14,PV+storage,0,Engineering referral,none,0,0,97,37960
+A0564,baseline,F14,PV,1,Documentation hold,none,0,0,,
+A0565,baseline,F27,PV,1,Candidate for review,requested,82,0,28,2156
+A0566,baseline,F02,PV,0,Documentation hold,none,0,0,,
+A0567,baseline,F09,PV+storage,0,Candidate for review,requested,0,220,36,2820
+A0568,baseline,F10,PV,0,Engineering referral,none,0,0,115,88240
+A0569,baseline,F21,PV,0,Candidate for review,requested,0,0,20,1500
+A0570,baseline,F17,Load only,0,Engineering referral,none,0,0,99,59400
+A0571,baseline,F01,PV+storage,0,Candidate for review,requested,162,0,15,2796
+A0572,baseline,F03,Storage,0,Engineering referral,none,0,0,100,58360
+A0573,baseline,F31,Load only,0,Engineering referral,none,0,0,110,25100
+A0574,baseline,F28,PV+storage,0,Jurisdiction review,none,0,0,,
+A0575,baseline,F19,PV+storage,0,Documentation hold,none,0,0,,
+A0576,baseline,F36,PV,1,Engineering referral,none,0,0,100,38680
+A0577,baseline,F09,Storage,0,Engineering referral,none,0,0,115,78400
+A0578,baseline,F16,Load only,0,Engineering referral,none,0,0,103,45800
+A0579,baseline,F17,PV,0,Engineering referral,none,0,0,104,27040
+A0580,baseline,F15,PV,0,Engineering referral,none,0,0,120,26200
+A0581,baseline,F04,PV,0,Engineering referral,none,0,0,109,56200
+A0582,baseline,F30,PV,0,Engineering referral,none,0,0,99,42160
+A0583,baseline,F33,PV,0,Engineering referral,none,0,0,103,34700
+A0584,baseline,F23,PV+storage,0,Engineering referral,none,0,0,102,65800
+A0585,baseline,F31,PV,0,Documentation hold,none,0,0,,
+A0586,baseline,F26,PV+storage,1,Engineering referral,none,0,0,108,55240
+A0587,baseline,F21,PV,0,Engineering referral,none,0,0,107,43000
+A0588,baseline,F06,Load only,1,Engineering referral,none,0,0,106,87500
+A0589,baseline,F20,PV,0,Engineering referral,none,0,0,109,28480
+A0590,baseline,F28,PV,1,Jurisdiction review,none,0,0,,
+A0591,baseline,F22,PV,0,Engineering referral,none,0,0,97,65320
+A0592,baseline,F30,PV,0,Engineering referral,none,0,0,110,53680
+A0593,baseline,F07,Storage,1,Jurisdiction review,none,0,0,,
+A0594,baseline,F27,PV+storage,0,Candidate for review,requested,257,0,25,3556
+A0595,baseline,F21,PV,0,Documentation hold,none,0,0,,
+A0596,baseline,F31,PV,1,Engineering referral,none,0,0,90,77080
+A0597,baseline,F27,PV,0,Engineering referral,none,0,0,105,62440
+A0598,baseline,F04,PV+storage,0,Candidate for review,requested,0,0,38,1500
+A0599,baseline,F10,PV,1,Documentation hold,none,0,0,,
+A0600,baseline,F30,Load only,0,Candidate for review,requested,0,66,29,1896
+A0001,process,F30,Load only,1,Candidate for review,requested,0,465,12,4290
+A0002,process,F19,PV+storage,0,Candidate for review,requested,441,0,19,5028
+A0003,process,F05,Load only,0,Candidate for review,requested,0,881,34,6786
+A0004,process,F18,Load only,1,Candidate for review,requested,0,529,16,4674
+A0005,process,F11,PV,0,Documentation hold,none,0,0,,
+A0006,process,F25,PV,0,Candidate for review,requested,40,153,36,2738
+A0007,process,F02,Storage,1,Candidate for review,requested,163,0,24,2804
+A0008,process,F12,PV,0,Candidate for review,requested,70,0,37,2060
+A0009,process,F28,PV,0,Candidate for review,requested,177,0,28,2916
+A0010,process,F24,PV,0,Candidate for review,requested,0,0,37,1500
+A0011,process,F06,PV,1,Documentation hold,none,0,0,,
+A0012,process,F11,PV+storage,1,Candidate for review,requested,170,0,36,2860
+A0013,process,F36,PV+storage,1,Documentation hold,none,0,0,,
+A0014,process,F26,Load only,0,Candidate for review,requested,0,667,36,5502
+A0015,process,F19,PV+storage,0,Documentation hold,none,0,0,,
+A0016,process,F14,PV,0,Candidate for review,requested,129,0,10,2532
+A0017,process,F22,Storage,0,Documentation hold,none,0,0,,
+A0018,process,F35,PV,1,Engineering referral,none,0,0,97,53560
+A0019,process,F10,PV,1,Candidate for review,requested,0,0,36,1500
+A0020,process,F05,PV,1,Candidate for review,requested,38,0,34,1804
+A0021,process,F33,PV,0,Candidate for review,requested,0,0,19,1500
+A0022,process,F06,Storage,1,Candidate for review,requested,52,0,21,1916
+A0023,process,F26,Load only,1,Candidate for review,requested,0,541,26,4746
+A0024,process,F23,Storage,0,Candidate for review,requested,0,92,9,2052
+A0025,process,F24,PV,0,Candidate for review,requested,66,39,37,2262
+A0026,process,F03,Load only,0,Candidate for review,requested,0,407,33,3942
+A0027,process,F08,PV+storage,0,Candidate for review,requested,264,114,14,4296
+A0028,process,F22,Storage,0,Candidate for review,requested,0,128,17,2268
+A0029,process,F07,PV+storage,0,Candidate for review,requested,397,0,18,4676
+A0030,process,F12,Load only,0,Candidate for review,requested,0,623,22,5238
+A0031,process,F12,PV,0,Documentation hold,none,0,0,,
+A0032,process,F26,PV+storage,0,Documentation hold,none,0,0,,
+A0033,process,F21,PV+storage,1,Candidate for review,requested,266,189,13,4762
+A0034,process,F11,PV,0,Candidate for review,requested,53,204,9,3148
+A0035,process,F10,PV+storage,1,Candidate for review,requested,126,0,28,2508
+A0036,process,F25,PV,1,Candidate for review,requested,0,0,20,1500
+A0037,process,F21,PV,0,Documentation hold,none,0,0,,
+A0038,process,F29,PV,0,Candidate for review,requested,0,198,13,2688
+A0039,process,F02,PV+storage,0,Engineering referral,none,0,0,109,49960
+A0040,process,F16,PV,1,Documentation hold,none,0,0,,
+A0041,process,F07,PV+storage,0,Documentation hold,none,0,0,,
+A0042,process,F09,Storage,0,Candidate for review,requested,58,124,23,2708
+A0043,process,F32,PV+storage,0,Candidate for review,requested,0,0,16,1500
+A0044,process,F35,Storage,0,Candidate for review,requested,0,0,18,1500
+A0045,process,F08,PV+storage,1,Engineering referral,none,0,0,90,27280
+A0046,process,F18,PV+storage,0,Candidate for review,requested,87,99,18,2790
+A0047,process,F12,Load only,0,Engineering referral,none,0,0,101,36500
+A0048,process,F31,Storage,0,Documentation hold,none,0,0,,
+A0049,process,F05,Load only,1,Candidate for review,requested,0,73,22,1938
+A0050,process,F32,PV,1,Candidate for review,requested,376,0,28,4508
+A0051,process,F18,PV+storage,0,Engineering referral,none,0,0,99,40840
+A0052,process,F35,Storage,1,Documentation hold,none,0,0,,
+A0053,process,F34,PV,0,Documentation hold,none,0,0,,
+A0054,process,F17,Load only,1,Candidate for review,requested,0,51,20,1806
+A0055,process,F16,Load only,1,Candidate for review,requested,0,500,31,4500
+A0056,process,F22,Storage,0,Documentation hold,none,0,0,,
+A0057,process,F30,PV+storage,0,Candidate for review,requested,454,0,20,5132
+A0058,process,F18,PV,1,Candidate for review,requested,0,0,10,1500
+A0059,process,F36,PV,0,Candidate for review,requested,372,0,9,4476
+A0060,process,F24,PV+storage,1,Documentation hold,none,0,0,,
+A0061,process,F32,Load only,1,Documentation hold,none,0,0,,
+A0062,process,F13,PV,0,Candidate for review,requested,431,0,13,4948
+A0063,process,F19,Load only,0,Candidate for review,requested,0,538,36,4728
+A0064,process,F33,PV,0,Documentation hold,none,0,0,,
+A0065,process,F07,PV,0,Candidate for review,requested,418,0,27,4844
+A0066,process,F08,PV+storage,0,Candidate for review,requested,0,0,11,1500
+A0067,process,F06,Load only,0,Documentation hold,none,0,0,,
+A0068,process,F04,PV,0,Candidate for review,requested,218,0,8,3244
+A0069,process,F26,PV+storage,1,Candidate for review,requested,299,164,26,4876
+A0070,process,F21,PV,1,Candidate for review,requested,0,0,29,1500
+A0071,process,F34,Load only,0,Engineering referral,none,0,0,105,65400
+A0072,process,F02,PV,0,Candidate for review,requested,0,52,34,1812
+A0073,process,F05,PV,1,Documentation hold,none,0,0,,
+A0074,process,F03,PV+storage,1,Candidate for review,requested,0,0,34,1500
+A0075,process,F33,PV,0,Candidate for review,requested,0,0,19,1500
+A0076,process,F21,Load only,0,Candidate for review,requested,0,269,12,3114
+A0077,process,F24,PV,0,Candidate for review,requested,90,0,29,2220
+A0078,process,F08,Load only,1,Candidate for review,requested,0,730,18,5880
+A0079,process,F28,PV,1,Engineering referral,none,0,0,98,32800
+A0080,process,F03,PV,1,Candidate for review,requested,229,0,19,3332
+A0081,process,F34,PV+storage,0,Candidate for review,requested,0,156,13,2436
+A0082,process,F20,PV+storage,0,Candidate for review,requested,410,0,21,4780
+A0083,process,F24,PV+storage,1,Documentation hold,none,0,0,,
+A0084,process,F23,PV,0,Candidate for review,requested,0,0,33,1500
+A0085,process,F07,PV+storage,0,Documentation hold,none,0,0,,
+A0086,process,F15,PV,1,Candidate for review,requested,0,0,38,1500
+A0087,process,F08,PV+storage,1,Engineering referral,none,0,0,117,26560
+A0088,process,F09,PV,0,Candidate for review,requested,0,0,10,1500
+A0089,process,F08,PV+storage,0,Jurisdiction review,none,0,0,,
+A0090,process,F26,Load only,0,Candidate for review,requested,0,139,16,2334
+A0091,process,F05,Storage,1,Engineering referral,none,0,0,93,25360
+A0092,process,F32,Storage,0,Candidate for review,requested,0,0,21,1500
+A0093,process,F27,PV,0,Candidate for review,requested,0,0,21,1500
+A0094,process,F04,Storage,0,Candidate for review,requested,25,0,28,1700
+A0095,process,F02,PV,0,Candidate for review,requested,0,0,24,1500
+A0096,process,F35,Storage,0,Candidate for review,requested,29,185,12,2842
+A0097,process,F01,PV+storage,0,Candidate for review,requested,0,0,28,1500
+A0098,process,F20,Load only,0,Documentation hold,none,0,0,,
+A0099,process,F31,PV+storage,1,Candidate for review,requested,35,0,20,1780
+A0100,process,F16,Storage,0,Candidate for review,requested,446,0,36,5068
+A0101,process,F06,Storage,0,Candidate for review,requested,0,0,29,1500
+A0102,process,F08,PV+storage,0,Engineering referral,none,0,0,114,60880
+A0103,process,F36,PV+storage,1,Candidate for review,requested,518,0,13,5644
+A0104,process,F04,PV+storage,0,Candidate for review,requested,0,0,14,1500
+A0105,process,F12,Load only,0,Candidate for review,requested,0,230,25,2880
+A0106,process,F01,Load only,1,Candidate for review,requested,0,685,30,5610
+A0107,process,F18,PV,1,Candidate for review,requested,0,0,24,1500
+A0108,process,F10,PV,0,Jurisdiction review,none,0,0,,
+A0109,process,F28,PV+storage,0,Jurisdiction review,none,0,0,,
+A0110,process,F16,PV+storage,1,Engineering referral,none,0,0,107,34120
+A0111,process,F03,PV,1,Candidate for review,requested,0,0,31,1500
+A0112,process,F23,PV,0,Candidate for review,requested,134,0,27,2572
+A0113,process,F34,PV,0,Documentation hold,none,0,0,,
+A0114,process,F26,Storage,0,Documentation hold,none,0,0,,
+A0115,process,F14,Load only,0,Candidate for review,requested,0,355,17,3630
+A0116,process,F36,PV+storage,1,Candidate for review,requested,381,0,21,4548
+A0117,process,F07,Storage,1,Candidate for review,requested,9,0,28,1572
+A0118,process,F19,Storage,0,Candidate for review,requested,296,33,13,4066
+A0119,process,F27,PV,1,Candidate for review,requested,0,0,29,1500
+A0120,process,F29,PV+storage,0,Candidate for review,requested,126,0,20,2508
+A0121,process,F08,Load only,0,Candidate for review,requested,0,616,35,5196
+A0122,process,F21,Load only,0,Engineering referral,none,0,0,91,70000
+A0123,process,F36,PV,0,Engineering referral,none,0,0,104,79840
+A0124,process,F29,Load only,0,Candidate for review,requested,0,48,15,1788
+A0125,process,F34,PV,0,Candidate for review,requested,537,0,16,5796
+A0126,process,F06,Storage,0,Candidate for review,requested,133,0,23,2564
+A0127,process,F12,Load only,1,Engineering referral,none,0,0,99,69500
+A0128,process,F09,Storage,0,Documentation hold,none,0,0,,
+A0129,process,F25,PV,0,Documentation hold,none,0,0,,
+A0130,process,F16,Load only,1,Candidate for review,requested,0,433,10,4098
+A0131,process,F09,Load only,0,Documentation hold,none,0,0,,
+A0132,process,F03,PV,0,Candidate for review,requested,246,0,30,3468
+A0133,process,F10,Load only,1,Candidate for review,requested,0,125,30,2250
+A0134,process,F15,Storage,0,Candidate for review,requested,114,0,21,2412
+A0135,process,F21,PV,0,Candidate for review,requested,0,22,17,1632
+A0136,process,F26,Load only,0,Engineering referral,none,0,0,120,85700
+A0137,process,F06,Load only,0,Candidate for review,requested,0,725,34,5850
+A0138,process,F11,Load only,0,Candidate for review,requested,0,637,28,5322
+A0139,process,F06,Load only,0,Engineering referral,none,0,0,116,88200
+A0140,process,F35,PV,0,Candidate for review,requested,0,182,8,2592
+A0141,process,F04,Storage,0,Jurisdiction review,none,0,0,,
+A0142,process,F20,Load only,0,Candidate for review,requested,0,795,37,6270
+A0143,process,F04,PV,0,Engineering referral,none,0,0,94,30160
+A0144,process,F15,Load only,1,Engineering referral,none,0,0,114,28400
+A0145,process,F30,Storage,1,Engineering referral,none,0,0,106,29920
+A0146,process,F29,PV,0,Candidate for review,requested,0,0,34,1500
+A0147,process,F13,Storage,0,Candidate for review,requested,484,0,35,5372
+A0148,process,F10,Storage,1,Documentation hold,none,0,0,,
+A0149,process,F03,Load only,0,Candidate for review,requested,0,401,32,3906
+A0150,process,F08,PV+storage,1,Engineering referral,none,0,0,97,49360
+A0151,process,F13,PV+storage,1,Engineering referral,none,0,0,93,42640
+A0152,process,F21,PV,0,Documentation hold,none,0,0,,
+A0153,process,F26,PV,1,Candidate for review,requested,112,0,18,2396
+A0154,process,F26,PV,1,Candidate for review,requested,0,0,25,1500
+A0155,process,F24,PV,1,Documentation hold,none,0,0,,
+A0156,process,F10,Storage,1,Candidate for review,requested,109,116,25,3068
+A0157,process,F35,PV,1,Documentation hold,none,0,0,,
+A0158,process,F28,PV,1,Jurisdiction review,none,0,0,,
+A0159,process,F25,Storage,1,Candidate for review,requested,145,129,26,3434
+A0160,process,F06,Storage,0,Candidate for review,requested,127,0,17,2516
+A0161,process,F17,PV+storage,1,Engineering referral,none,0,0,113,53920
+A0162,process,F10,PV+storage,1,Engineering referral,none,0,0,99,72160
+A0163,process,F09,Storage,1,Candidate for review,requested,497,0,20,5476
+A0164,process,F30,Load only,0,Candidate for review,requested,0,117,8,2202
+A0165,process,F29,PV+storage,0,Candidate for review,requested,0,51,27,1806
+A0166,process,F16,PV,1,Engineering referral,none,0,0,92,63400
+A0167,process,F33,PV,1,Candidate for review,requested,222,245,35,4746
+A0168,process,F06,PV+storage,1,Documentation hold,none,0,0,,
+A0169,process,F05,PV,0,Candidate for review,requested,89,0,10,2212
+A0170,process,F18,PV+storage,0,Documentation hold,none,0,0,,
+A0171,process,F19,Load only,1,Candidate for review,requested,0,655,15,5430
+A0172,process,F21,Load only,0,Engineering referral,none,0,0,109,73400
+A0173,process,F16,Storage,0,Engineering referral,none,0,0,108,26080
+A0174,process,F12,PV,0,Candidate for review,requested,272,121,35,4402
+A0175,process,F06,Storage,0,Candidate for review,requested,126,0,30,2508
+A0176,process,F29,PV+storage,0,Engineering referral,none,0,0,95,58960
+A0177,process,F14,PV,1,Candidate for review,requested,0,78,26,1968
+A0178,process,F30,Load only,0,Candidate for review,requested,0,370,17,3720
+A0179,process,F12,PV+storage,1,Candidate for review,requested,55,0,36,1940
+A0180,process,F22,Storage,0,Candidate for review,requested,0,245,23,2970
+A0181,process,F14,Storage,0,Candidate for review,requested,140,0,37,2620
+A0182,process,F06,PV,0,Candidate for review,requested,141,0,38,2628
+A0183,process,F32,PV,0,Candidate for review,requested,34,0,18,1772
+A0184,process,F07,PV,1,Candidate for review,requested,118,0,29,2444
+A0185,process,F13,Storage,1,Engineering referral,none,0,0,100,56560
+A0186,process,F34,PV,0,Jurisdiction review,none,0,0,,
+A0187,process,F33,Storage,0,Candidate for review,requested,0,117,18,2202
+A0188,process,F14,PV,0,Candidate for review,requested,0,0,25,1500
+A0189,process,F11,Load only,1,Engineering referral,none,0,0,112,67600
+A0190,process,F03,Storage,0,Jurisdiction review,none,0,0,,
+A0191,process,F33,PV+storage,1,Candidate for review,requested,0,0,31,1500
+A0192,process,F29,PV+storage,0,Candidate for review,requested,0,209,24,2754
+A0193,process,F01,Load only,0,Engineering referral,none,0,0,114,47100
+A0194,process,F32,PV+storage,1,Documentation hold,none,0,0,,
+A0195,process,F09,PV+storage,0,Candidate for review,requested,51,0,33,1908
+A0196,process,F33,PV,1,Candidate for review,requested,195,0,13,3060
+A0197,process,F16,PV,0,Documentation hold,none,0,0,,
+A0198,process,F33,PV+storage,1,Candidate for review,requested,165,0,35,2820
+A0199,process,F10,Storage,0,Documentation hold,none,0,0,,
+A0200,process,F34,PV,0,Candidate for review,requested,170,44,13,3124
+A0201,process,F14,PV,0,Jurisdiction review,none,0,0,,
+A0202,process,F14,PV+storage,0,Jurisdiction review,none,0,0,,
+A0203,process,F07,Storage,1,Candidate for review,requested,311,0,20,3988
+A0204,process,F07,PV+storage,0,Engineering referral,none,0,0,107,40840
+A0205,process,F32,Load only,1,Candidate for review,requested,0,860,16,6660
+A0206,process,F11,PV,0,Candidate for review,requested,181,0,26,2948
+A0207,process,F27,PV,0,Documentation hold,none,0,0,,
+A0208,process,F21,PV,0,Candidate for review,requested,506,0,37,5548
+A0209,process,F23,Storage,1,Candidate for review,requested,299,171,10,4918
+A0210,process,F36,PV,0,Engineering referral,none,0,0,94,43000
+A0211,process,F01,PV+storage,0,Documentation hold,none,0,0,,
+A0212,process,F11,Storage,0,Engineering referral,none,0,0,104,52120
+A0213,process,F21,Storage,0,Jurisdiction review,none,0,0,,
+A0214,process,F09,Storage,0,Engineering referral,none,0,0,103,40360
+A0215,process,F34,Load only,0,Engineering referral,none,0,0,106,40700
+A0216,process,F26,Load only,0,Engineering referral,none,0,0,97,35300
+A0217,process,F16,Load only,0,Engineering referral,none,0,0,113,69700
+A0218,process,F31,PV+storage,0,Engineering referral,none,0,0,109,30640
+A0219,process,F16,Load only,0,Documentation hold,none,0,0,,
+A0220,process,F30,PV,0,Candidate for review,requested,109,89,27,2906
+A0221,process,F10,Load only,1,Candidate for review,requested,0,57,34,1842
+A0222,process,F23,PV,1,Candidate for review,requested,0,0,26,1500
+A0223,process,F11,Load only,0,Engineering referral,none,0,0,93,76000
+A0224,process,F24,Storage,0,Candidate for review,requested,99,91,30,2838
+A0225,process,F01,Storage,1,Candidate for review,requested,0,0,25,1500
+A0226,process,F29,PV+storage,1,Engineering referral,none,0,0,117,32680
+A0227,process,F08,PV,0,Candidate for review,requested,61,0,33,1988
+A0228,process,F26,Storage,0,Candidate for review,requested,0,0,13,1500
+A0229,process,F29,Storage,0,Candidate for review,requested,0,91,28,2046
+A0230,process,F04,Storage,0,Engineering referral,none,0,0,96,58960
+A0231,process,F28,Storage,0,Candidate for review,requested,75,0,8,2100
+A0232,process,F14,PV,1,Documentation hold,none,0,0,,
+A0233,process,F11,Load only,0,Engineering referral,none,0,0,100,40200
+A0234,process,F20,Storage,0,Engineering referral,none,0,0,99,42880
+A0235,process,F25,PV,0,Candidate for review,requested,0,110,36,2160
+A0236,process,F32,PV+storage,1,Candidate for review,requested,0,0,13,1500
+A0237,process,F12,PV,0,Candidate for review,requested,0,0,17,1500
+A0238,process,F19,Storage,0,Documentation hold,none,0,0,,
+A0239,process,F34,PV,0,Jurisdiction review,none,0,0,,
+A0240,process,F35,PV,1,Engineering referral,none,0,0,103,34600
+A0241,process,F36,Storage,0,Candidate for review,requested,0,0,11,1500
+A0242,process,F31,PV+storage,0,Engineering referral,none,0,0,104,42400
+A0243,process,F29,PV+storage,0,Documentation hold,none,0,0,,
+A0244,process,F07,PV,0,Documentation hold,none,0,0,,
+A0245,process,F02,Storage,1,Candidate for review,requested,0,0,9,1500
+A0246,process,F09,PV,0,Candidate for review,requested,208,0,26,3164
+A0247,process,F05,PV+storage,0,Candidate for review,requested,0,0,25,1500
+A0248,process,F21,PV,0,Candidate for review,requested,209,0,28,3172
+A0249,process,F14,Storage,0,Candidate for review,requested,348,0,37,4284
+A0250,process,F11,PV,0,Engineering referral,none,0,0,114,48880
+A0251,process,F06,PV+storage,0,Documentation hold,none,0,0,,
+A0252,process,F30,PV,1,Engineering referral,none,0,0,114,41200
+A0253,process,F21,PV+storage,0,Candidate for review,requested,0,0,29,1500
+A0254,process,F31,Storage,0,Candidate for review,requested,93,26,25,2400
+A0255,process,F36,PV,0,Documentation hold,none,0,0,,
+A0256,process,F19,PV,1,Engineering referral,none,0,0,100,48400
+A0257,process,F10,PV+storage,1,Engineering referral,none,0,0,109,28000
+A0258,process,F33,Storage,0,Candidate for review,requested,492,0,37,5436
+A0259,process,F13,Storage,0,Engineering referral,none,0,0,109,67480
+A0260,process,F06,PV+storage,0,Candidate for review,requested,23,0,9,1684
+A0261,process,F27,PV,1,Jurisdiction review,none,0,0,,
+A0262,process,F07,PV+storage,0,Candidate for review,requested,0,0,13,1500
+A0263,process,F23,Storage,0,Candidate for review,requested,207,0,33,3156
+A0264,process,F16,Load only,0,Engineering referral,none,0,0,91,27700
+A0265,process,F08,PV+storage,0,Engineering referral,none,0,0,114,62080
+A0266,process,F21,Load only,1,Engineering referral,none,0,0,100,31400
+A0267,process,F06,PV+storage,0,Documentation hold,none,0,0,,
+A0268,process,F24,Load only,0,Candidate for review,requested,0,861,23,6666
+A0269,process,F05,PV,0,Engineering referral,none,0,0,111,26200
+A0270,process,F19,PV,0,Candidate for review,requested,0,0,22,1500
+A0271,process,F19,PV,0,Engineering referral,none,0,0,111,27040
+A0272,process,F13,PV+storage,1,Candidate for review,requested,0,0,12,1500
+A0273,process,F28,PV+storage,0,Documentation hold,none,0,0,,
+A0274,process,F11,PV,0,Candidate for review,requested,0,0,29,1500
+A0275,process,F03,PV,0,Documentation hold,none,0,0,,
+A0276,process,F24,PV+storage,1,Candidate for review,requested,324,0,23,4092
+A0277,process,F02,Load only,0,Candidate for review,requested,0,310,33,3360
+A0278,process,F08,Storage,0,Candidate for review,requested,48,0,18,1884
+A0279,process,F33,Storage,1,Engineering referral,none,0,0,91,25720
+A0280,process,F07,PV,0,Engineering referral,none,0,0,93,41560
+A0281,process,F07,PV,1,Engineering referral,none,0,0,118,64480
+A0282,process,F12,Load only,1,Engineering referral,none,0,0,105,87500
+A0283,process,F05,PV,0,Engineering referral,none,0,0,92,40000
+A0284,process,F28,PV,0,Candidate for review,requested,282,0,23,3756
+A0285,process,F15,PV,0,Candidate for review,requested,200,0,26,3100
+A0286,process,F03,PV,0,Engineering referral,none,0,0,113,43840
+A0287,process,F26,Load only,1,Engineering referral,none,0,0,109,48200
+A0288,process,F35,PV,1,Candidate for review,requested,142,0,31,2636
+A0289,process,F10,PV,0,Candidate for review,requested,0,34,24,1704
+A0290,process,F12,PV,0,Candidate for review,requested,237,157,34,4338
+A0291,process,F33,PV,0,Engineering referral,none,0,0,111,26440
+A0292,process,F20,PV,0,Engineering referral,none,0,0,100,75760
+A0293,process,F03,PV,0,Jurisdiction review,none,0,0,,
+A0294,process,F20,Load only,0,Candidate for review,requested,0,588,12,5028
+A0295,process,F22,Storage,0,Engineering referral,none,0,0,109,38080
+A0296,process,F19,PV,1,Engineering referral,none,0,0,105,63160
+A0297,process,F17,PV+storage,1,Candidate for review,requested,84,0,19,2172
+A0298,process,F14,PV,1,Candidate for review,requested,66,60,25,2388
+A0299,process,F01,PV+storage,1,Candidate for review,requested,449,0,25,5092
+A0300,process,F32,Storage,0,Candidate for review,requested,396,0,13,4668
+A0301,process,F32,PV+storage,1,Engineering referral,none,0,0,96,43600
+A0302,process,F05,Storage,1,Candidate for review,requested,37,88,13,2324
+A0303,process,F10,PV,1,Engineering referral,none,0,0,96,65760
+A0304,process,F15,PV,1,Candidate for review,requested,191,0,9,3028
+A0305,process,F20,PV,1,Engineering referral,none,0,0,100,44920
+A0306,process,F14,Storage,0,Engineering referral,none,0,0,112,25840
+A0307,process,F33,Load only,0,Engineering referral,none,0,0,97,48800
+A0308,process,F24,PV,1,Candidate for review,requested,0,0,26,1500
+A0309,process,F32,Storage,1,Candidate for review,requested,0,232,38,2892
+A0310,process,F24,PV+storage,0,Engineering referral,none,0,0,94,39280
+A0311,process,F11,PV,0,Documentation hold,none,0,0,,
+A0312,process,F08,Load only,1,Engineering referral,none,0,0,90,28100
+A0313,process,F14,PV,0,Documentation hold,none,0,0,,
+A0314,process,F35,PV,0,Candidate for review,requested,0,0,10,1500
+A0315,process,F05,PV,0,Candidate for review,requested,320,0,14,4060
+A0316,process,F34,PV+storage,1,Candidate for review,requested,52,0,31,1916
+A0317,process,F04,Storage,0,Engineering referral,none,0,0,102,30880
+A0318,process,F15,PV,0,Candidate for review,requested,7,199,17,2750
+A0319,process,F16,Storage,1,Engineering referral,none,0,0,101,86080
+A0320,process,F02,Storage,0,Documentation hold,none,0,0,,
+A0321,process,F25,PV+storage,0,Candidate for review,requested,403,0,20,4724
+A0322,process,F22,PV+storage,0,Candidate for review,requested,49,0,8,1892
+A0323,process,F35,PV,1,Candidate for review,requested,0,0,35,1500
+A0324,process,F23,PV+storage,0,Candidate for review,requested,303,0,19,3924
+A0325,process,F08,PV+storage,0,Engineering referral,none,0,0,104,57040
+A0326,process,F03,PV,0,Engineering referral,none,0,0,104,37120
+A0327,process,F04,PV+storage,0,Engineering referral,none,0,0,92,30040
+A0328,process,F03,PV+storage,0,Candidate for review,requested,0,0,26,1500
+A0329,process,F04,PV+storage,0,Engineering referral,none,0,0,97,31000
+A0330,process,F15,PV+storage,0,Engineering referral,none,0,0,115,44320
+A0331,process,F09,PV+storage,0,Jurisdiction review,none,0,0,,
+A0332,process,F27,PV+storage,1,Candidate for review,requested,77,163,34,3094
+A0333,process,F14,PV+storage,0,Engineering referral,none,0,0,103,27280
+A0334,process,F19,PV+storage,0,Engineering referral,none,0,0,111,36880
+A0335,process,F13,Load only,0,Candidate for review,requested,0,85,15,2010
+A0336,process,F06,PV+storage,0,Candidate for review,requested,291,0,30,3828
+A0337,process,F05,PV,0,Documentation hold,none,0,0,,
+A0338,process,F05,Load only,0,Candidate for review,requested,0,290,20,3240
+A0339,process,F26,Storage,1,Documentation hold,none,0,0,,
+A0340,process,F07,Storage,0,Candidate for review,requested,37,0,22,1796
+A0341,process,F15,PV,0,Documentation hold,none,0,0,,
+A0342,process,F14,PV,0,Engineering referral,none,0,0,105,30160
+A0343,process,F07,PV+storage,0,Candidate for review,requested,0,0,15,1500
+A0344,process,F02,Storage,1,Candidate for review,requested,101,58,9,2656
+A0345,process,F11,PV+storage,1,Candidate for review,requested,0,0,27,1500
+A0346,process,F08,PV+storage,0,Engineering referral,none,0,0,97,61240
+A0347,process,F07,Load only,1,Engineering referral,none,0,0,91,62600
+A0348,process,F16,PV+storage,0,Engineering referral,none,0,0,109,50440
+A0349,process,F15,Storage,1,Candidate for review,requested,54,0,11,1932
+A0350,process,F31,PV,0,Candidate for review,requested,56,189,33,3082
+A0351,process,F05,Load only,1,Engineering referral,none,0,0,116,49400
+A0352,process,F32,PV+storage,0,Engineering referral,none,0,0,112,61600
+A0353,process,F06,PV+storage,0,Engineering referral,none,0,0,108,34120
+A0354,process,F26,PV,0,Candidate for review,requested,0,0,31,1500
+A0355,process,F12,PV,0,Candidate for review,requested,0,0,25,1500
+A0356,process,F36,PV,0,Engineering referral,none,0,0,95,55120
+A0357,process,F13,Load only,1,Candidate for review,requested,0,199,20,2694
+A0358,process,F20,PV+storage,0,Documentation hold,none,0,0,,
+A0359,process,F36,Load only,0,Candidate for review,requested,0,199,10,2694
+A0360,process,F01,Storage,1,Candidate for review,requested,33,0,21,1764
+A0361,process,F21,Storage,0,Documentation hold,none,0,0,,
+A0362,process,F33,PV,1,Candidate for review,requested,0,0,17,1500
+A0363,process,F32,PV+storage,0,Engineering referral,none,0,0,109,46120
+A0364,process,F09,Load only,0,Candidate for review,requested,0,525,11,4650
+A0365,process,F16,Storage,0,Documentation hold,none,0,0,,
+A0366,process,F25,Storage,0,Engineering referral,none,0,0,117,52480
+A0367,process,F31,Load only,0,Candidate for review,requested,0,670,32,5520
+A0368,process,F36,PV+storage,1,Engineering referral,none,0,0,93,75040
+A0369,process,F15,Storage,0,Documentation hold,none,0,0,,
+A0370,process,F34,PV,1,Engineering referral,none,0,0,119,26600
+A0371,process,F25,PV+storage,0,Documentation hold,none,0,0,,
+A0372,process,F18,PV+storage,0,Candidate for review,requested,168,215,23,4134
+A0373,process,F02,PV,1,Candidate for review,requested,89,0,15,2212
+A0374,process,F09,PV,0,Candidate for review,requested,0,0,8,1500
+A0375,process,F18,PV,0,Jurisdiction review,none,0,0,,
+A0376,process,F03,Storage,0,Engineering referral,none,0,0,113,67840
+A0377,process,F26,Storage,1,Candidate for review,requested,0,0,27,1500
+A0378,process,F21,PV,1,Engineering referral,none,0,0,109,32800
+A0379,process,F32,PV,0,Candidate for review,requested,0,0,10,1500
+A0380,process,F04,Storage,1,Candidate for review,requested,111,212,14,3660
+A0381,process,F21,PV,0,Candidate for review,requested,0,0,30,1500
+A0382,process,F14,PV,1,Engineering referral,none,0,0,101,34120
+A0383,process,F18,PV+storage,1,Jurisdiction review,none,0,0,,
+A0384,process,F07,PV+storage,0,Documentation hold,none,0,0,,
+A0385,process,F12,PV+storage,1,Jurisdiction review,none,0,0,,
+A0386,process,F17,Load only,0,Candidate for review,requested,0,871,31,6726
+A0387,process,F06,PV,0,Documentation hold,none,0,0,,
+A0388,process,F28,PV+storage,0,Engineering referral,none,0,0,109,60280
+A0389,process,F33,Storage,0,Engineering referral,none,0,0,104,45640
+A0390,process,F29,Load only,1,Candidate for review,requested,0,465,9,4290
+A0391,process,F01,Storage,0,Engineering referral,none,0,0,115,35320
+A0392,process,F10,PV+storage,1,Engineering referral,none,0,0,111,46120
+A0393,process,F35,PV,0,Engineering referral,none,0,0,93,53680
+A0394,process,F14,Load only,1,Candidate for review,requested,0,547,12,4782
+A0395,process,F24,Storage,0,Engineering referral,none,0,0,117,54160
+A0396,process,F18,PV,1,Documentation hold,none,0,0,,
+A0397,process,F15,Load only,0,Engineering referral,none,0,0,96,70200
+A0398,process,F26,PV+storage,0,Engineering referral,none,0,0,105,31360
+A0399,process,F16,PV,0,Engineering referral,none,0,0,90,81760
+A0400,process,F16,Load only,0,Candidate for review,requested,0,244,9,2964
+A0401,process,F22,Storage,1,Engineering referral,none,0,0,117,31000
+A0402,process,F16,Storage,0,Documentation hold,none,0,0,,
+A0403,process,F01,PV,1,Engineering referral,none,0,0,106,28240
+A0404,process,F15,PV+storage,0,Documentation hold,none,0,0,,
+A0405,process,F35,Storage,0,Engineering referral,none,0,0,114,45400
+A0406,process,F35,PV,0,Engineering referral,none,0,0,91,73600
+A0407,process,F20,Storage,0,Candidate for review,requested,0,0,35,1500
+A0408,process,F22,PV+storage,0,Documentation hold,none,0,0,,
+A0409,process,F02,Load only,1,Engineering referral,none,0,0,120,36800
+A0410,process,F08,PV,0,Candidate for review,requested,77,0,13,2116
+A0411,process,F18,Storage,1,Candidate for review,requested,64,96,11,2588
+A0412,process,F27,Load only,1,Candidate for review,requested,0,518,29,4608
+A0413,process,F20,PV,0,Engineering referral,none,0,0,90,38680
+A0414,process,F20,PV+storage,1,Engineering referral,none,0,0,112,34840
+A0415,process,F24,Storage,1,Engineering referral,none,0,0,101,37120
+A0416,process,F33,PV+storage,0,Documentation hold,none,0,0,,
+A0417,process,F34,PV+storage,0,Documentation hold,none,0,0,,
+A0418,process,F21,Storage,0,Candidate for review,requested,0,97,36,2082
+A0419,process,F07,PV,0,Jurisdiction review,none,0,0,,
+A0420,process,F19,PV,0,Engineering referral,none,0,0,115,26560
+A0421,process,F32,PV,1,Documentation hold,none,0,0,,
+A0422,process,F05,Load only,0,Engineering referral,none,0,0,90,48500
+A0423,process,F36,PV+storage,1,Engineering referral,none,0,0,94,86920
+A0424,process,F04,PV,0,Candidate for review,requested,0,210,31,2760
+A0425,process,F16,Storage,1,Candidate for review,requested,0,0,20,1500
+A0426,process,F18,Load only,0,Candidate for review,requested,0,52,34,1812
+A0427,process,F13,PV+storage,0,Documentation hold,none,0,0,,
+A0428,process,F15,Storage,0,Documentation hold,none,0,0,,
+A0429,process,F17,PV,1,Documentation hold,none,0,0,,
+A0430,process,F27,PV+storage,0,Candidate for review,requested,14,66,22,2008
+A0431,process,F13,Storage,1,Engineering referral,none,0,0,106,68560
+A0432,process,F08,Load only,0,Engineering referral,none,0,0,94,36400
+A0433,process,F05,Storage,1,Candidate for review,requested,45,0,18,1860
+A0434,process,F17,PV,0,Engineering referral,none,0,0,103,26800
+A0435,process,F15,Storage,1,Candidate for review,requested,0,0,14,1500
+A0436,process,F30,PV+storage,0,Candidate for review,requested,0,0,36,1500
+A0437,process,F10,Load only,1,Engineering referral,none,0,0,102,101500
+A0438,process,F25,PV,0,Documentation hold,none,0,0,,
+A0439,process,F15,PV+storage,0,Engineering referral,none,0,0,92,72520
+A0440,process,F26,Storage,0,Jurisdiction review,none,0,0,,
+A0441,process,F31,Load only,0,Candidate for review,requested,0,69,14,1914
+A0442,process,F09,PV,0,Candidate for review,requested,50,0,35,1900
+A0443,process,F29,PV+storage,0,Engineering referral,none,0,0,91,74680
+A0444,process,F01,PV+storage,1,Candidate for review,requested,0,0,33,1500
+A0445,process,F12,PV,0,Documentation hold,none,0,0,,
+A0446,process,F22,Load only,1,Candidate for review,requested,0,416,19,3996
+A0447,process,F25,PV+storage,0,Documentation hold,none,0,0,,
+A0448,process,F34,PV,0,Candidate for review,requested,0,0,11,1500
+A0449,process,F04,PV+storage,0,Engineering referral,none,0,0,108,33640
+A0450,process,F04,PV+storage,0,Engineering referral,none,0,0,91,65960
+A0451,process,F13,PV,0,Candidate for review,requested,0,0,36,1500
+A0452,process,F26,PV,0,Candidate for review,requested,0,0,9,1500
+A0453,process,F24,PV,0,Engineering referral,none,0,0,96,70240
+A0454,process,F16,PV,0,Engineering referral,none,0,0,95,39280
+A0455,process,F09,PV+storage,0,Engineering referral,none,0,0,106,69280
+A0456,process,F07,PV,1,Engineering referral,none,0,0,105,41920
+A0457,process,F19,PV,0,Documentation hold,none,0,0,,
+A0458,process,F33,PV,0,Documentation hold,none,0,0,,
+A0459,process,F05,PV,0,Candidate for review,requested,0,0,37,1500
+A0460,process,F26,Load only,0,Engineering referral,none,0,0,117,70100
+A0461,process,F04,PV+storage,1,Engineering referral,none,0,0,103,30140
+A0462,process,F36,Load only,1,Engineering referral,none,0,0,108,33600
+A0463,process,F24,PV+storage,0,Candidate for review,requested,0,0,37,1500
+A0464,process,F33,Load only,0,Candidate for review,requested,0,399,14,3894
+A0465,process,F23,PV,0,Candidate for review,requested,226,0,22,3308
+A0466,process,F18,Storage,0,Jurisdiction review,none,0,0,,
+A0467,process,F02,PV+storage,0,Candidate for review,requested,0,0,29,1500
+A0468,process,F15,Storage,1,Candidate for review,requested,0,0,12,1500
+A0469,process,F16,Load only,0,Candidate for review,requested,0,39,36,1734
+A0470,process,F12,PV+storage,0,Engineering referral,none,0,0,105,68800
+A0471,process,F30,Load only,0,Engineering referral,none,0,0,111,49900
+A0472,process,F16,Storage,0,Documentation hold,none,0,0,,
+A0473,process,F16,Load only,0,Engineering referral,none,0,0,98,94500
+A0474,process,F19,Storage,1,Candidate for review,requested,0,0,19,1500
+A0475,process,F26,PV+storage,0,Candidate for review,requested,138,0,32,2604
+A0476,process,F23,PV+storage,0,Candidate for review,requested,0,0,34,1500
+A0477,process,F20,Storage,0,Engineering referral,none,0,0,110,40360
+A0478,process,F29,PV+storage,0,Engineering referral,none,0,0,111,32440
+A0479,process,F31,PV+storage,0,Candidate for review,requested,0,0,28,1500
+A0480,process,F15,PV,0,Engineering referral,none,0,0,113,69520
+A0481,process,F20,Load only,0,Engineering referral,none,0,0,94,54300
+A0482,process,F27,PV+storage,0,Jurisdiction review,none,0,0,,
+A0483,process,F07,Load only,0,Engineering referral,none,0,0,104,55300
+A0484,process,F18,PV,0,Engineering referral,none,0,0,102,53440
+A0485,process,F06,PV,0,Candidate for review,requested,0,0,9,1500
+A0486,process,F30,Load only,0,Engineering referral,none,0,0,103,41600
+A0487,process,F31,PV,0,Engineering referral,none,0,0,105,78160
+A0488,process,F33,PV+storage,1,Candidate for review,requested,33,156,37,2700
+A0489,process,F10,PV,0,Documentation hold,none,0,0,,
+A0490,process,F21,PV,0,Engineering referral,none,0,0,91,34600
+A0491,process,F01,PV+storage,0,Engineering referral,none,0,0,110,42160
+A0492,process,F32,PV,0,Documentation hold,none,0,0,,
+A0493,process,F04,PV+storage,0,Engineering referral,none,0,0,90,34500
+A0494,process,F03,Load only,0,Documentation hold,none,0,0,,
+A0495,process,F08,PV,0,Engineering referral,none,0,0,112,45400
+A0496,process,F03,Load only,0,Candidate for review,requested,0,149,17,2394
+A0497,process,F11,PV,0,Documentation hold,none,0,0,,
+A0498,process,F09,Storage,0,Engineering referral,none,0,0,98,51880
+A0499,process,F24,Load only,0,Engineering referral,none,0,0,110,67800
+A0500,process,F09,Storage,1,Engineering referral,none,0,0,97,39040
+A0501,process,F21,PV+storage,0,Engineering referral,none,0,0,99,83920
+A0502,process,F25,Storage,0,Candidate for review,requested,0,0,13,1500
+A0503,process,F13,Load only,1,Documentation hold,none,0,0,,
+A0504,process,F15,PV,1,Candidate for review,requested,0,0,15,1500
+A0505,process,F02,PV,1,Candidate for review,requested,0,0,32,1500
+A0506,process,F01,Load only,0,Candidate for review,requested,0,89,8,2034
+A0507,process,F28,Load only,0,Candidate for review,requested,0,448,25,4188
+A0508,process,F28,PV+storage,1,Candidate for review,requested,0,0,19,1500
+A0509,process,F28,PV,0,Engineering referral,none,0,0,103,30400
+A0510,process,F02,Load only,0,Candidate for review,requested,0,310,17,3360
+A0511,process,F06,PV,0,Engineering referral,none,0,0,105,40600
+A0512,process,F26,PV+storage,1,Engineering referral,none,0,0,90,77560
+A0513,process,F32,PV+storage,0,Engineering referral,none,0,0,117,52240
+A0514,process,F36,PV,0,Engineering referral,none,0,0,103,25720
+A0515,process,F23,PV+storage,1,Engineering referral,none,0,0,107,25720
+A0516,process,F20,PV+storage,1,Engineering referral,none,0,0,116,85840
+A0517,process,F28,Storage,1,Engineering referral,none,0,0,117,69760
+A0518,process,F14,PV,1,Candidate for review,requested,29,0,32,1732
+A0519,process,F11,Load only,0,Engineering referral,none,0,0,104,38700
+A0520,process,F35,Storage,0,Documentation hold,none,0,0,,
+A0521,process,F32,Storage,0,Candidate for review,requested,0,0,18,1500
+A0522,process,F25,Load only,0,Engineering referral,none,0,0,105,26700
+A0523,process,F05,PV+storage,0,Candidate for review,requested,0,0,11,1500
+A0524,process,F17,Storage,1,Engineering referral,none,0,0,101,28240
+A0525,process,F34,Storage,0,Documentation hold,none,0,0,,
+A0526,process,F14,Load only,0,Candidate for review,requested,0,539,19,4734
+A0527,process,F21,PV+storage,1,Candidate for review,requested,0,0,15,1500
+A0528,process,F11,PV,0,Documentation hold,none,0,0,,
+A0529,process,F32,Load only,1,Engineering referral,none,0,0,97,47800
+A0530,process,F28,PV,0,Candidate for review,requested,0,0,11,1500
+A0531,process,F07,Load only,1,Candidate for review,requested,0,265,18,3090
+A0532,process,F16,Load only,0,Documentation hold,none,0,0,,
+A0533,process,F23,PV+storage,0,Candidate for review,requested,63,0,27,2004
+A0534,process,F05,Storage,1,Engineering referral,none,0,0,102,44320
+A0535,process,F21,PV,0,Engineering referral,none,0,0,104,37000
+A0536,process,F33,PV+storage,1,Documentation hold,none,0,0,,
+A0537,process,F04,PV+storage,0,Engineering referral,none,0,0,106,29920
+A0538,process,F26,PV+storage,0,Documentation hold,none,0,0,,
+A0539,process,F22,PV,0,Candidate for review,requested,79,0,30,2132
+A0540,process,F04,PV,0,Documentation hold,none,0,0,,
+A0541,process,F27,Load only,0,Engineering referral,none,0,0,109,60800
+A0542,process,F17,PV+storage,0,Candidate for review,requested,80,0,22,2140
+A0543,process,F30,PV,0,Documentation hold,none,0,0,,
+A0544,process,F06,PV+storage,0,Candidate for review,requested,14,0,27,1612
+A0545,process,F02,PV+storage,0,Candidate for review,requested,0,41,33,1746
+A0546,process,F20,Storage,1,Engineering referral,none,0,0,98,43240
+A0547,process,F20,PV+storage,0,Candidate for review,requested,11,54,27,1912
+A0548,process,F07,PV,1,Engineering referral,none,0,0,111,47800
+A0549,process,F14,Load only,1,Candidate for review,requested,0,38,17,1728
+A0550,process,F16,PV,1,Engineering referral,none,0,0,108,34960
+A0551,process,F16,Load only,0,Engineering referral,none,0,0,98,30000
+A0552,process,F05,Storage,1,Engineering referral,none,0,0,101,80800
+A0553,process,F01,Storage,0,Candidate for review,requested,0,0,29,1500
+A0554,process,F17,Load only,0,Candidate for review,requested,0,357,26,3642
+A0555,process,F14,Load only,0,Engineering referral,none,0,0,106,54100
+A0556,process,F10,Storage,0,Engineering referral,none,0,0,114,37120
+A0557,process,F31,Storage,0,Engineering referral,none,0,0,100,32680
+A0558,process,F22,PV,0,Candidate for review,requested,100,0,18,2300
+A0559,process,F20,PV+storage,0,Engineering referral,none,0,0,94,64720
+A0560,process,F27,PV+storage,1,Jurisdiction review,none,0,0,,
+A0561,process,F26,PV,1,Engineering referral,none,0,0,112,39600
+A0562,process,F14,PV,1,Candidate for review,requested,0,23,26,1638
+A0563,process,F14,PV+storage,0,Engineering referral,none,0,0,97,37960
+A0564,process,F14,PV,1,Documentation hold,none,0,0,,
+A0565,process,F27,PV,1,Candidate for review,requested,82,0,21,2156
+A0566,process,F02,PV,0,Documentation hold,none,0,0,,
+A0567,process,F09,PV+storage,0,Candidate for review,requested,0,220,29,2820
+A0568,process,F10,PV,0,Engineering referral,none,0,0,115,88240
+A0569,process,F21,PV,0,Candidate for review,requested,0,0,13,1500
+A0570,process,F17,Load only,0,Engineering referral,none,0,0,99,59400
+A0571,process,F01,PV+storage,0,Candidate for review,requested,162,0,8,2796
+A0572,process,F03,Storage,0,Engineering referral,none,0,0,100,58360
+A0573,process,F31,Load only,0,Engineering referral,none,0,0,110,25100
+A0574,process,F28,PV+storage,0,Jurisdiction review,none,0,0,,
+A0575,process,F19,PV+storage,0,Documentation hold,none,0,0,,
+A0576,process,F36,PV,1,Engineering referral,none,0,0,100,38680
+A0577,process,F09,Storage,0,Engineering referral,none,0,0,115,78400
+A0578,process,F16,Load only,0,Engineering referral,none,0,0,103,45800
+A0579,process,F17,PV,0,Engineering referral,none,0,0,104,27040
+A0580,process,F15,PV,0,Engineering referral,none,0,0,120,26200
+A0581,process,F04,PV,0,Engineering referral,none,0,0,109,56200
+A0582,process,F30,PV,0,Engineering referral,none,0,0,99,42160
+A0583,process,F33,PV,0,Engineering referral,none,0,0,103,34700
+A0584,process,F23,PV+storage,0,Engineering referral,none,0,0,102,65800
+A0585,process,F31,PV,0,Documentation hold,none,0,0,,
+A0586,process,F26,PV+storage,1,Engineering referral,none,0,0,108,55240
+A0587,process,F21,PV,0,Engineering referral,none,0,0,107,43000
+A0588,process,F06,Load only,1,Engineering referral,none,0,0,106,87500
+A0589,process,F20,PV,0,Engineering referral,none,0,0,109,28480
+A0590,process,F28,PV,1,Jurisdiction review,none,0,0,,
+A0591,process,F22,PV,0,Engineering referral,none,0,0,97,65320
+A0592,process,F30,PV,0,Engineering referral,none,0,0,110,53680
+A0593,process,F07,Storage,1,Jurisdiction review,none,0,0,,
+A0594,process,F27,PV+storage,0,Candidate for review,requested,257,0,18,3556
+A0595,process,F21,PV,0,Documentation hold,none,0,0,,
+A0596,process,F31,PV,1,Engineering referral,none,0,0,90,77080
+A0597,process,F27,PV,0,Engineering referral,none,0,0,105,62440
+A0598,process,F04,PV+storage,0,Candidate for review,requested,0,0,31,1500
+A0599,process,F10,PV,1,Documentation hold,none,0,0,,
+A0600,process,F30,Load only,0,Candidate for review,requested,0,66,22,1896
+A0001,flex,F30,Load only,1,Candidate for review,requested,0,465,16,4290
+A0002,flex,F19,PV+storage,0,Candidate for review,requested,441,0,23,5028
+A0003,flex,F05,Load only,0,Candidate for review,requested,0,881,38,6786
+A0004,flex,F18,Load only,1,Candidate for review,requested,0,529,20,4674
+A0005,flex,F11,PV,0,Documentation hold,none,0,0,,
+A0006,flex,F25,PV,0,Candidate for review,requested,40,153,40,2738
+A0007,flex,F02,Storage,1,Candidate for review,requested,163,0,28,2804
+A0008,flex,F12,PV,0,Candidate for review,requested,70,0,41,2060
+A0009,flex,F28,PV,0,Candidate for review,requested,177,0,32,2916
+A0010,flex,F24,PV,0,Candidate for review,requested,0,0,41,1500
+A0011,flex,F06,PV,1,Documentation hold,none,0,0,,
+A0012,flex,F11,PV+storage,1,Candidate for review,requested,170,0,40,2860
+A0013,flex,F36,PV+storage,1,Documentation hold,none,0,0,,
+A0014,flex,F26,Load only,0,Candidate for review,requested,0,667,40,5502
+A0015,flex,F19,PV+storage,0,Documentation hold,none,0,0,,
+A0016,flex,F14,PV,0,Candidate for review,requested,129,0,14,2532
+A0017,flex,F22,Storage,0,Documentation hold,none,0,0,,
+A0018,flex,F35,PV,1,Engineering referral,none,0,0,97,53560
+A0019,flex,F10,PV,1,Candidate for review,requested,0,0,40,1500
+A0020,flex,F05,PV,1,Candidate for review,requested,38,0,38,1804
+A0021,flex,F33,PV,0,Candidate for review,requested,0,0,23,1500
+A0022,flex,F06,Storage,1,Candidate for review,requested,52,0,25,1916
+A0023,flex,F26,Load only,1,Candidate for review,requested,0,541,30,4746
+A0024,flex,F23,Storage,0,Candidate for review,requested,0,92,13,2052
+A0025,flex,F24,PV,0,Candidate for review,requested,66,39,41,2262
+A0026,flex,F03,Load only,0,Candidate for review,requested,0,407,37,3942
+A0027,flex,F08,PV+storage,0,Candidate for review,requested,264,114,18,4296
+A0028,flex,F22,Storage,0,Candidate for review,requested,0,128,21,2268
+A0029,flex,F07,PV+storage,0,Candidate for review,requested,397,0,22,4676
+A0030,flex,F12,Load only,0,Candidate for review,requested,0,623,26,5238
+A0031,flex,F12,PV,0,Documentation hold,none,0,0,,
+A0032,flex,F26,PV+storage,0,Documentation hold,none,0,0,,
+A0033,flex,F21,PV+storage,1,Candidate for review,requested,266,189,17,4762
+A0034,flex,F11,PV,0,Candidate for review,requested,53,204,13,3148
+A0035,flex,F10,PV+storage,1,Candidate for review,requested,126,0,32,2508
+A0036,flex,F25,PV,1,Candidate for review,requested,0,0,24,1500
+A0037,flex,F21,PV,0,Documentation hold,none,0,0,,
+A0038,flex,F29,PV,0,Candidate for review,requested,0,198,17,2688
+A0039,flex,F02,PV+storage,0,Candidate for review,conditional export,225,0,43,5800
+A0040,flex,F16,PV,1,Documentation hold,none,0,0,,
+A0041,flex,F07,PV+storage,0,Documentation hold,none,0,0,,
+A0042,flex,F09,Storage,0,Candidate for review,requested,58,124,27,2708
+A0043,flex,F32,PV+storage,0,Candidate for review,requested,0,0,20,1500
+A0044,flex,F35,Storage,0,Candidate for review,requested,0,0,22,1500
+A0045,flex,F08,PV+storage,1,Engineering referral,none,0,0,90,27280
+A0046,flex,F18,PV+storage,0,Candidate for review,requested,87,99,22,2790
+A0047,flex,F12,Load only,0,Engineering referral,none,0,0,101,36500
+A0048,flex,F31,Storage,0,Documentation hold,none,0,0,,
+A0049,flex,F05,Load only,1,Candidate for review,requested,0,73,26,1938
+A0050,flex,F32,PV,1,Candidate for review,requested,376,0,32,4508
+A0051,flex,F18,PV+storage,0,Candidate for review,conditional export,251,132,33,6800
+A0052,flex,F35,Storage,1,Documentation hold,none,0,0,,
+A0053,flex,F34,PV,0,Documentation hold,none,0,0,,
+A0054,flex,F17,Load only,1,Candidate for review,requested,0,51,24,1806
+A0055,flex,F16,Load only,1,Candidate for review,requested,0,500,35,4500
+A0056,flex,F22,Storage,0,Documentation hold,none,0,0,,
+A0057,flex,F30,PV+storage,0,Candidate for review,requested,454,0,24,5132
+A0058,flex,F18,PV,1,Candidate for review,requested,0,0,14,1500
+A0059,flex,F36,PV,0,Candidate for review,requested,372,0,13,4476
+A0060,flex,F24,PV+storage,1,Documentation hold,none,0,0,,
+A0061,flex,F32,Load only,1,Documentation hold,none,0,0,,
+A0062,flex,F13,PV,0,Candidate for review,requested,431,0,17,4948
+A0063,flex,F19,Load only,0,Candidate for review,requested,0,538,40,4728
+A0064,flex,F33,PV,0,Documentation hold,none,0,0,,
+A0065,flex,F07,PV,0,Candidate for review,requested,418,0,31,4844
+A0066,flex,F08,PV+storage,0,Candidate for review,requested,0,0,15,1500
+A0067,flex,F06,Load only,0,Documentation hold,none,0,0,,
+A0068,flex,F04,PV,0,Candidate for review,requested,218,0,12,3244
+A0069,flex,F26,PV+storage,1,Candidate for review,requested,299,164,30,4876
+A0070,flex,F21,PV,1,Candidate for review,requested,0,0,33,1500
+A0071,flex,F34,Load only,0,Engineering referral,none,0,0,105,65400
+A0072,flex,F02,PV,0,Candidate for review,requested,0,52,38,1812
+A0073,flex,F05,PV,1,Documentation hold,none,0,0,,
+A0074,flex,F03,PV+storage,1,Candidate for review,requested,0,0,38,1500
+A0075,flex,F33,PV,0,Candidate for review,requested,0,0,23,1500
+A0076,flex,F21,Load only,0,Candidate for review,requested,0,269,16,3114
+A0077,flex,F24,PV,0,Candidate for review,requested,90,0,33,2220
+A0078,flex,F08,Load only,1,Candidate for review,requested,0,730,22,5880
+A0079,flex,F28,PV,1,Engineering referral,none,0,0,98,32800
+A0080,flex,F03,PV,1,Candidate for review,requested,229,0,23,3332
+A0081,flex,F34,PV+storage,0,Candidate for review,requested,0,156,17,2436
+A0082,flex,F20,PV+storage,0,Candidate for review,requested,410,0,25,4780
+A0083,flex,F24,PV+storage,1,Documentation hold,none,0,0,,
+A0084,flex,F23,PV,0,Candidate for review,requested,0,0,37,1500
+A0085,flex,F07,PV+storage,0,Documentation hold,none,0,0,,
+A0086,flex,F15,PV,1,Candidate for review,requested,0,0,42,1500
+A0087,flex,F08,PV+storage,1,Candidate for review,conditional export,101,0,51,4808
+A0088,flex,F09,PV,0,Candidate for review,requested,0,0,14,1500
+A0089,flex,F08,PV+storage,0,Jurisdiction review,none,0,0,,
+A0090,flex,F26,Load only,0,Candidate for review,requested,0,139,20,2334
+A0091,flex,F05,Storage,1,Engineering referral,none,0,0,93,25360
+A0092,flex,F32,Storage,0,Candidate for review,requested,0,0,25,1500
+A0093,flex,F27,PV,0,Candidate for review,requested,0,0,25,1500
+A0094,flex,F04,Storage,0,Candidate for review,requested,25,0,32,1700
+A0095,flex,F02,PV,0,Candidate for review,requested,0,0,28,1500
+A0096,flex,F35,Storage,0,Candidate for review,requested,29,185,16,2842
+A0097,flex,F01,PV+storage,0,Candidate for review,requested,0,0,32,1500
+A0098,flex,F20,Load only,0,Documentation hold,none,0,0,,
+A0099,flex,F31,PV+storage,1,Candidate for review,requested,35,0,24,1780
+A0100,flex,F16,Storage,0,Candidate for review,requested,446,0,40,5068
+A0101,flex,F06,Storage,0,Candidate for review,requested,0,0,33,1500
+A0102,flex,F08,PV+storage,0,Engineering referral,none,0,0,114,73000
+A0103,flex,F36,PV+storage,1,Candidate for review,requested,518,0,17,5644
+A0104,flex,F04,PV+storage,0,Candidate for review,requested,0,0,18,1500
+A0105,flex,F12,Load only,0,Candidate for review,requested,0,230,29,2880
+A0106,flex,F01,Load only,1,Candidate for review,requested,0,685,34,5610
+A0107,flex,F18,PV,1,Candidate for review,requested,0,0,28,1500
+A0108,flex,F10,PV,0,Jurisdiction review,none,0,0,,
+A0109,flex,F28,PV+storage,0,Jurisdiction review,none,0,0,,
+A0110,flex,F16,PV+storage,1,Engineering referral,none,0,0,107,34120
+A0111,flex,F03,PV,1,Candidate for review,requested,0,0,35,1500
+A0112,flex,F23,PV,0,Candidate for review,requested,134,0,31,2572
+A0113,flex,F34,PV,0,Documentation hold,none,0,0,,
+A0114,flex,F26,Storage,0,Documentation hold,none,0,0,,
+A0115,flex,F14,Load only,0,Candidate for review,requested,0,355,21,3630
+A0116,flex,F36,PV+storage,1,Candidate for review,requested,381,0,25,4548
+A0117,flex,F07,Storage,1,Candidate for review,requested,9,0,32,1572
+A0118,flex,F19,Storage,0,Candidate for review,requested,296,33,17,4066
+A0119,flex,F27,PV,1,Candidate for review,requested,0,0,33,1500
+A0120,flex,F29,PV+storage,0,Candidate for review,requested,126,0,24,2508
+A0121,flex,F08,Load only,0,Candidate for review,requested,0,616,39,5196
+A0122,flex,F21,Load only,0,Engineering referral,none,0,0,91,70000
+A0123,flex,F36,PV,0,Engineering referral,none,0,0,104,79840
+A0124,flex,F29,Load only,0,Candidate for review,requested,0,48,19,1788
+A0125,flex,F34,PV,0,Candidate for review,requested,537,0,20,5796
+A0126,flex,F06,Storage,0,Candidate for review,requested,133,0,27,2564
+A0127,flex,F12,Load only,1,Engineering referral,none,0,0,99,69500
+A0128,flex,F09,Storage,0,Documentation hold,none,0,0,,
+A0129,flex,F25,PV,0,Documentation hold,none,0,0,,
+A0130,flex,F16,Load only,1,Candidate for review,requested,0,433,14,4098
+A0131,flex,F09,Load only,0,Documentation hold,none,0,0,,
+A0132,flex,F03,PV,0,Candidate for review,requested,246,0,34,3468
+A0133,flex,F10,Load only,1,Candidate for review,requested,0,125,34,2250
+A0134,flex,F15,Storage,0,Candidate for review,requested,114,0,25,2412
+A0135,flex,F21,PV,0,Candidate for review,requested,0,22,21,1632
+A0136,flex,F26,Load only,0,Engineering referral,none,0,0,120,85700
+A0137,flex,F06,Load only,0,Candidate for review,requested,0,725,38,5850
+A0138,flex,F11,Load only,0,Candidate for review,requested,0,637,32,5322
+A0139,flex,F06,Load only,0,Engineering referral,none,0,0,116,88200
+A0140,flex,F35,PV,0,Candidate for review,requested,0,182,12,2592
+A0141,flex,F04,Storage,0,Jurisdiction review,none,0,0,,
+A0142,flex,F20,Load only,0,Candidate for review,requested,0,795,41,6270
+A0143,flex,F04,PV,0,Engineering referral,none,0,0,94,30160
+A0144,flex,F15,Load only,1,Engineering referral,none,0,0,114,28400
+A0145,flex,F30,Storage,1,Engineering referral,none,0,0,106,29920
+A0146,flex,F29,PV,0,Candidate for review,requested,0,0,38,1500
+A0147,flex,F13,Storage,0,Candidate for review,requested,484,0,39,5372
+A0148,flex,F10,Storage,1,Documentation hold,none,0,0,,
+A0149,flex,F03,Load only,0,Candidate for review,requested,0,401,36,3906
+A0150,flex,F08,PV+storage,1,Engineering referral,none,0,0,97,61480
+A0151,flex,F13,PV+storage,1,Engineering referral,none,0,0,93,42640
+A0152,flex,F21,PV,0,Documentation hold,none,0,0,,
+A0153,flex,F26,PV,1,Candidate for review,requested,112,0,22,2396
+A0154,flex,F26,PV,1,Candidate for review,requested,0,0,29,1500
+A0155,flex,F24,PV,1,Documentation hold,none,0,0,,
+A0156,flex,F10,Storage,1,Candidate for review,requested,109,116,29,3068
+A0157,flex,F35,PV,1,Documentation hold,none,0,0,,
+A0158,flex,F28,PV,1,Jurisdiction review,none,0,0,,
+A0159,flex,F25,Storage,1,Candidate for review,requested,145,129,30,3434
+A0160,flex,F06,Storage,0,Candidate for review,requested,127,0,21,2516
+A0161,flex,F17,PV+storage,1,Candidate for review,conditional export,265,0,47,6120
+A0162,flex,F10,PV+storage,1,Engineering referral,none,0,0,99,72160
+A0163,flex,F09,Storage,1,Candidate for review,requested,497,0,24,5476
+A0164,flex,F30,Load only,0,Candidate for review,requested,0,117,12,2202
+A0165,flex,F29,PV+storage,0,Candidate for review,requested,0,51,31,1806
+A0166,flex,F16,PV,1,Engineering referral,none,0,0,92,63400
+A0167,flex,F33,PV,1,Candidate for review,requested,222,245,39,4746
+A0168,flex,F06,PV+storage,1,Documentation hold,none,0,0,,
+A0169,flex,F05,PV,0,Candidate for review,requested,89,0,14,2212
+A0170,flex,F18,PV+storage,0,Documentation hold,none,0,0,,
+A0171,flex,F19,Load only,1,Candidate for review,requested,0,655,19,5430
+A0172,flex,F21,Load only,0,Engineering referral,none,0,0,109,73400
+A0173,flex,F16,Storage,0,Candidate for review,conditional export,8,0,42,4064
+A0174,flex,F12,PV,0,Candidate for review,requested,272,121,39,4402
+A0175,flex,F06,Storage,0,Candidate for review,requested,126,0,34,2508
+A0176,flex,F29,PV+storage,0,Engineering referral,none,0,0,95,58960
+A0177,flex,F14,PV,1,Candidate for review,requested,0,78,30,1968
+A0178,flex,F30,Load only,0,Candidate for review,requested,0,370,21,3720
+A0179,flex,F12,PV+storage,1,Candidate for review,requested,55,0,40,1940
+A0180,flex,F22,Storage,0,Candidate for review,requested,0,245,27,2970
+A0181,flex,F14,Storage,0,Candidate for review,requested,140,0,41,2620
+A0182,flex,F06,PV,0,Candidate for review,requested,141,0,42,2628
+A0183,flex,F32,PV,0,Candidate for review,requested,34,0,22,1772
+A0184,flex,F07,PV,1,Candidate for review,requested,118,0,33,2444
+A0185,flex,F13,Storage,1,Engineering referral,none,0,0,100,56560
+A0186,flex,F34,PV,0,Jurisdiction review,none,0,0,,
+A0187,flex,F33,Storage,0,Candidate for review,requested,0,117,22,2202
+A0188,flex,F14,PV,0,Candidate for review,requested,0,0,29,1500
+A0189,flex,F11,Load only,1,Engineering referral,none,0,0,112,67600
+A0190,flex,F03,Storage,0,Jurisdiction review,none,0,0,,
+A0191,flex,F33,PV+storage,1,Candidate for review,requested,0,0,35,1500
+A0192,flex,F29,PV+storage,0,Candidate for review,requested,0,209,28,2754
+A0193,flex,F01,Load only,0,Engineering referral,none,0,0,114,47100
+A0194,flex,F32,PV+storage,1,Documentation hold,none,0,0,,
+A0195,flex,F09,PV+storage,0,Candidate for review,requested,51,0,37,1908
+A0196,flex,F33,PV,1,Candidate for review,requested,195,0,17,3060
+A0197,flex,F16,PV,0,Documentation hold,none,0,0,,
+A0198,flex,F33,PV+storage,1,Candidate for review,requested,165,0,39,2820
+A0199,flex,F10,Storage,0,Documentation hold,none,0,0,,
+A0200,flex,F34,PV,0,Candidate for review,requested,170,44,17,3124
+A0201,flex,F14,PV,0,Jurisdiction review,none,0,0,,
+A0202,flex,F14,PV+storage,0,Jurisdiction review,none,0,0,,
+A0203,flex,F07,Storage,1,Candidate for review,requested,311,0,24,3988
+A0204,flex,F07,PV+storage,0,Engineering referral,none,0,0,107,40840
+A0205,flex,F32,Load only,1,Candidate for review,requested,0,860,20,6660
+A0206,flex,F11,PV,0,Candidate for review,requested,181,0,30,2948
+A0207,flex,F27,PV,0,Documentation hold,none,0,0,,
+A0208,flex,F21,PV,0,Candidate for review,requested,506,0,41,5548
+A0209,flex,F23,Storage,1,Candidate for review,requested,299,171,14,4918
+A0210,flex,F36,PV,0,Engineering referral,none,0,0,94,43000
+A0211,flex,F01,PV+storage,0,Documentation hold,none,0,0,,
+A0212,flex,F11,Storage,0,Engineering referral,none,0,0,104,52120
+A0213,flex,F21,Storage,0,Jurisdiction review,none,0,0,,
+A0214,flex,F09,Storage,0,Candidate for review,conditional export,245,194,37,7124
+A0215,flex,F34,Load only,0,Engineering referral,none,0,0,106,40700
+A0216,flex,F26,Load only,0,Engineering referral,none,0,0,97,35300
+A0217,flex,F16,Load only,0,Engineering referral,none,0,0,113,69700
+A0218,flex,F31,PV+storage,0,Engineering referral,none,0,0,109,30640
+A0219,flex,F16,Load only,0,Documentation hold,none,0,0,,
+A0220,flex,F30,PV,0,Candidate for review,requested,109,89,31,2906
+A0221,flex,F10,Load only,1,Candidate for review,requested,0,57,38,1842
+A0222,flex,F23,PV,1,Candidate for review,requested,0,0,30,1500
+A0223,flex,F11,Load only,0,Engineering referral,none,0,0,93,76000
+A0224,flex,F24,Storage,0,Candidate for review,requested,99,91,34,2838
+A0225,flex,F01,Storage,1,Candidate for review,requested,0,0,29,1500
+A0226,flex,F29,PV+storage,1,Engineering referral,none,0,0,117,32680
+A0227,flex,F08,PV,0,Candidate for review,requested,61,0,37,1988
+A0228,flex,F26,Storage,0,Candidate for review,requested,0,0,17,1500
+A0229,flex,F29,Storage,0,Candidate for review,requested,0,91,32,2046
+A0230,flex,F04,Storage,0,Engineering referral,none,0,0,96,58960
+A0231,flex,F28,Storage,0,Candidate for review,requested,75,0,12,2100
+A0232,flex,F14,PV,1,Documentation hold,none,0,0,,
+A0233,flex,F11,Load only,0,Engineering referral,none,0,0,100,40200
+A0234,flex,F20,Storage,0,Engineering referral,none,0,0,99,42880
+A0235,flex,F25,PV,0,Candidate for review,requested,0,110,40,2160
+A0236,flex,F32,PV+storage,1,Candidate for review,requested,0,0,17,1500
+A0237,flex,F12,PV,0,Candidate for review,requested,0,0,21,1500
+A0238,flex,F19,Storage,0,Documentation hold,none,0,0,,
+A0239,flex,F34,PV,0,Jurisdiction review,none,0,0,,
+A0240,flex,F35,PV,1,Engineering referral,none,0,0,103,34600
+A0241,flex,F36,Storage,0,Candidate for review,requested,0,0,15,1500
+A0242,flex,F31,PV+storage,0,Engineering referral,none,0,0,104,42400
+A0243,flex,F29,PV+storage,0,Documentation hold,none,0,0,,
+A0244,flex,F07,PV,0,Documentation hold,none,0,0,,
+A0245,flex,F02,Storage,1,Candidate for review,requested,0,0,13,1500
+A0246,flex,F09,PV,0,Engineering referral,none,0,0,108,35920
+A0247,flex,F05,PV+storage,0,Candidate for review,requested,0,0,29,1500
+A0248,flex,F21,PV,0,Candidate for review,requested,209,0,32,3172
+A0249,flex,F14,Storage,0,Candidate for review,requested,348,0,41,4284
+A0250,flex,F11,PV,0,Engineering referral,none,0,0,114,48880
+A0251,flex,F06,PV+storage,0,Documentation hold,none,0,0,,
+A0252,flex,F30,PV,1,Engineering referral,none,0,0,114,41200
+A0253,flex,F21,PV+storage,0,Candidate for review,requested,0,0,33,1500
+A0254,flex,F31,Storage,0,Candidate for review,requested,93,26,29,2400
+A0255,flex,F36,PV,0,Documentation hold,none,0,0,,
+A0256,flex,F19,PV,1,Engineering referral,none,0,0,100,48400
+A0257,flex,F10,PV+storage,1,Engineering referral,none,0,0,109,28000
+A0258,flex,F33,Storage,0,Candidate for review,requested,492,0,41,5436
+A0259,flex,F13,Storage,0,Engineering referral,none,0,0,109,67480
+A0260,flex,F06,PV+storage,0,Candidate for review,requested,23,0,13,1684
+A0261,flex,F27,PV,1,Jurisdiction review,none,0,0,,
+A0262,flex,F07,PV+storage,0,Candidate for review,requested,0,0,17,1500
+A0263,flex,F23,Storage,0,Candidate for review,requested,207,0,37,3156
+A0264,flex,F16,Load only,0,Engineering referral,none,0,0,91,27700
+A0265,flex,F08,PV+storage,0,Engineering referral,none,0,0,114,74200
+A0266,flex,F21,Load only,1,Engineering referral,none,0,0,100,31400
+A0267,flex,F06,PV+storage,0,Documentation hold,none,0,0,,
+A0268,flex,F24,Load only,0,Candidate for review,requested,0,861,27,6666
+A0269,flex,F05,PV,0,Engineering referral,none,0,0,111,26200
+A0270,flex,F19,PV,0,Candidate for review,requested,0,0,26,1500
+A0271,flex,F19,PV,0,Engineering referral,none,0,0,111,27040
+A0272,flex,F13,PV+storage,1,Candidate for review,requested,0,0,16,1500
+A0273,flex,F28,PV+storage,0,Documentation hold,none,0,0,,
+A0274,flex,F11,PV,0,Candidate for review,requested,0,0,33,1500
+A0275,flex,F03,PV,0,Documentation hold,none,0,0,,
+A0276,flex,F24,PV+storage,1,Candidate for review,requested,324,0,27,4092
+A0277,flex,F02,Load only,0,Candidate for review,requested,0,310,37,3360
+A0278,flex,F08,Storage,0,Engineering referral,none,0,0,100,27520
+A0279,flex,F33,Storage,1,Candidate for review,conditional export,117,0,25,4936
+A0280,flex,F07,PV,0,Engineering referral,none,0,0,93,41560
+A0281,flex,F07,PV,1,Engineering referral,none,0,0,118,64480
+A0282,flex,F12,Load only,1,Engineering referral,none,0,0,105,87500
+A0283,flex,F05,PV,0,Engineering referral,none,0,0,92,40000
+A0284,flex,F28,PV,0,Candidate for review,requested,282,0,27,3756
+A0285,flex,F15,PV,0,Candidate for review,requested,200,0,30,3100
+A0286,flex,F03,PV,0,Engineering referral,none,0,0,113,43840
+A0287,flex,F26,Load only,1,Engineering referral,none,0,0,109,48200
+A0288,flex,F35,PV,1,Candidate for review,requested,142,0,35,2636
+A0289,flex,F10,PV,0,Candidate for review,requested,0,34,28,1704
+A0290,flex,F12,PV,0,Candidate for review,requested,237,157,38,4338
+A0291,flex,F33,PV,0,Engineering referral,none,0,0,111,40480
+A0292,flex,F20,PV,0,Engineering referral,none,0,0,100,75760
+A0293,flex,F03,PV,0,Jurisdiction review,none,0,0,,
+A0294,flex,F20,Load only,0,Candidate for review,requested,0,588,16,5028
+A0295,flex,F22,Storage,0,Candidate for review,conditional export,259,66,43,6468
+A0296,flex,F19,PV,1,Engineering referral,none,0,0,105,63160
+A0297,flex,F17,PV+storage,1,Engineering referral,none,0,0,101,32080
+A0298,flex,F14,PV,1,Candidate for review,requested,66,60,29,2388
+A0299,flex,F01,PV+storage,1,Candidate for review,requested,449,0,29,5092
+A0300,flex,F32,Storage,0,Candidate for review,requested,396,0,17,4668
+A0301,flex,F32,PV+storage,1,Engineering referral,none,0,0,96,43600
+A0302,flex,F05,Storage,1,Candidate for review,requested,37,88,17,2324
+A0303,flex,F10,PV,1,Engineering referral,none,0,0,96,65760
+A0304,flex,F15,PV,1,Candidate for review,requested,191,0,13,3028
+A0305,flex,F20,PV,1,Engineering referral,none,0,0,100,44920
+A0306,flex,F14,Storage,0,Candidate for review,conditional export,23,221,46,5510
+A0307,flex,F33,Load only,0,Engineering referral,none,0,0,97,48800
+A0308,flex,F24,PV,1,Candidate for review,requested,0,0,30,1500
+A0309,flex,F32,Storage,1,Candidate for review,requested,0,232,42,2892
+A0310,flex,F24,PV+storage,0,Candidate for review,conditional export,129,0,28,5032
+A0311,flex,F11,PV,0,Documentation hold,none,0,0,,
+A0312,flex,F08,Load only,1,Engineering referral,none,0,0,90,28100
+A0313,flex,F14,PV,0,Documentation hold,none,0,0,,
+A0314,flex,F35,PV,0,Candidate for review,requested,0,0,14,1500
+A0315,flex,F05,PV,0,Candidate for review,requested,320,0,18,4060
+A0316,flex,F34,PV+storage,1,Candidate for review,requested,52,0,35,1916
+A0317,flex,F04,Storage,0,Candidate for review,conditional export,103,0,36,4824
+A0318,flex,F15,PV,0,Candidate for review,requested,7,199,21,2750
+A0319,flex,F16,Storage,1,Engineering referral,none,0,0,101,87040
+A0320,flex,F02,Storage,0,Documentation hold,none,0,0,,
+A0321,flex,F25,PV+storage,0,Candidate for review,requested,403,0,24,4724
+A0322,flex,F22,PV+storage,0,Candidate for review,requested,49,0,12,1892
+A0323,flex,F35,PV,1,Candidate for review,requested,0,0,39,1500
+A0324,flex,F23,PV+storage,0,Candidate for review,requested,303,0,23,3924
+A0325,flex,F08,PV+storage,0,Engineering referral,none,0,0,104,63400
+A0326,flex,F03,PV,0,Engineering referral,none,0,0,104,37120
+A0327,flex,F04,PV+storage,0,Engineering referral,none,0,0,92,42400
+A0328,flex,F03,PV+storage,0,Candidate for review,requested,0,0,30,1500
+A0329,flex,F04,PV+storage,0,Engineering referral,none,0,0,97,43360
+A0330,flex,F15,PV+storage,0,Engineering referral,none,0,0,115,44320
+A0331,flex,F09,PV+storage,0,Jurisdiction review,none,0,0,,
+A0332,flex,F27,PV+storage,1,Candidate for review,requested,77,163,38,3094
+A0333,flex,F14,PV+storage,0,Engineering referral,none,0,0,103,30040
+A0334,flex,F19,PV+storage,0,Engineering referral,none,0,0,111,36880
+A0335,flex,F13,Load only,0,Candidate for review,requested,0,85,19,2010
+A0336,flex,F06,PV+storage,0,Candidate for review,requested,291,0,34,3828
+A0337,flex,F05,PV,0,Documentation hold,none,0,0,,
+A0338,flex,F05,Load only,0,Candidate for review,requested,0,290,24,3240
+A0339,flex,F26,Storage,1,Documentation hold,none,0,0,,
+A0340,flex,F07,Storage,0,Candidate for review,requested,37,0,26,1796
+A0341,flex,F15,PV,0,Documentation hold,none,0,0,,
+A0342,flex,F14,PV,0,Engineering referral,none,0,0,105,32920
+A0343,flex,F07,PV+storage,0,Candidate for review,requested,0,0,19,1500
+A0344,flex,F02,Storage,1,Engineering referral,none,0,0,91,35080
+A0345,flex,F11,PV+storage,1,Candidate for review,requested,0,0,31,1500
+A0346,flex,F08,PV+storage,0,Engineering referral,none,0,0,97,67600
+A0347,flex,F07,Load only,1,Engineering referral,none,0,0,91,62600
+A0348,flex,F16,PV+storage,0,Engineering referral,none,0,0,109,51400
+A0349,flex,F15,Storage,1,Candidate for review,requested,54,0,15,1932
+A0350,flex,F31,PV,0,Candidate for review,requested,56,189,37,3082
+A0351,flex,F05,Load only,1,Engineering referral,none,0,0,116,49400
+A0352,flex,F32,PV+storage,0,Engineering referral,none,0,0,112,61600
+A0353,flex,F06,PV+storage,0,Candidate for review,conditional export,233,0,42,5864
+A0354,flex,F26,PV,0,Candidate for review,requested,0,0,35,1500
+A0355,flex,F12,PV,0,Candidate for review,requested,0,0,29,1500
+A0356,flex,F36,PV,0,Engineering referral,none,0,0,95,55120
+A0357,flex,F13,Load only,1,Candidate for review,requested,0,199,24,2694
+A0358,flex,F20,PV+storage,0,Documentation hold,none,0,0,,
+A0359,flex,F36,Load only,0,Candidate for review,requested,0,199,14,2694
+A0360,flex,F01,Storage,1,Candidate for review,requested,33,0,25,1764
+A0361,flex,F21,Storage,0,Documentation hold,none,0,0,,
+A0362,flex,F33,PV,1,Candidate for review,requested,0,0,21,1500
+A0363,flex,F32,PV+storage,0,Engineering referral,none,0,0,109,46120
+A0364,flex,F09,Load only,0,Candidate for review,requested,0,525,15,4650
+A0365,flex,F16,Storage,0,Documentation hold,none,0,0,,
+A0366,flex,F25,Storage,0,Engineering referral,none,0,0,117,52480
+A0367,flex,F31,Load only,0,Candidate for review,requested,0,670,36,5520
+A0368,flex,F36,PV+storage,1,Engineering referral,none,0,0,93,75040
+A0369,flex,F15,Storage,0,Documentation hold,none,0,0,,
+A0370,flex,F34,PV,1,Engineering referral,none,0,0,119,26600
+A0371,flex,F25,PV+storage,0,Documentation hold,none,0,0,,
+A0372,flex,F18,PV+storage,0,Candidate for review,conditional export,84,215,39,5962
+A0373,flex,F02,PV,1,Engineering referral,none,0,0,97,33640
+A0374,flex,F09,PV,0,Candidate for review,requested,0,0,12,1500
+A0375,flex,F18,PV,0,Jurisdiction review,none,0,0,,
+A0376,flex,F03,Storage,0,Engineering referral,none,0,0,113,67840
+A0377,flex,F26,Storage,1,Candidate for review,requested,0,0,31,1500
+A0378,flex,F21,PV,1,Engineering referral,none,0,0,109,32800
+A0379,flex,F32,PV,0,Candidate for review,requested,0,0,14,1500
+A0380,flex,F04,Storage,1,Engineering referral,none,0,0,96,31720
+A0381,flex,F21,PV,0,Candidate for review,requested,0,0,34,1500
+A0382,flex,F14,PV,1,Engineering referral,none,0,0,101,36880
+A0383,flex,F18,PV+storage,1,Jurisdiction review,none,0,0,,
+A0384,flex,F07,PV+storage,0,Documentation hold,none,0,0,,
+A0385,flex,F12,PV+storage,1,Jurisdiction review,none,0,0,,
+A0386,flex,F17,Load only,0,Candidate for review,requested,0,871,35,6726
+A0387,flex,F06,PV,0,Documentation hold,none,0,0,,
+A0388,flex,F28,PV+storage,0,Engineering referral,none,0,0,109,60280
+A0389,flex,F33,Storage,0,Engineering referral,none,0,0,104,59680
+A0390,flex,F29,Load only,1,Candidate for review,requested,0,465,13,4290
+A0391,flex,F01,Storage,0,Engineering referral,none,0,0,115,35320
+A0392,flex,F10,PV+storage,1,Engineering referral,none,0,0,111,46120
+A0393,flex,F35,PV,0,Engineering referral,none,0,0,93,53680
+A0394,flex,F14,Load only,1,Candidate for review,requested,0,547,16,4782
+A0395,flex,F24,Storage,0,Engineering referral,none,0,0,117,69640
+A0396,flex,F18,PV,1,Documentation hold,none,0,0,,
+A0397,flex,F15,Load only,0,Engineering referral,none,0,0,96,70200
+A0398,flex,F26,PV+storage,0,Candidate for review,conditional export,146,0,39,5168
+A0399,flex,F16,PV,0,Engineering referral,none,0,0,90,82720
+A0400,flex,F16,Load only,0,Candidate for review,requested,0,244,13,2964
+A0401,flex,F22,Storage,1,Engineering referral,none,0,0,117,62080
+A0402,flex,F16,Storage,0,Documentation hold,none,0,0,,
+A0403,flex,F01,PV,1,Engineering referral,none,0,0,106,28240
+A0404,flex,F15,PV+storage,0,Documentation hold,none,0,0,,
+A0405,flex,F35,Storage,0,Engineering referral,none,0,0,114,45400
+A0406,flex,F35,PV,0,Engineering referral,none,0,0,91,73600
+A0407,flex,F20,Storage,0,Candidate for review,requested,0,0,39,1500
+A0408,flex,F22,PV+storage,0,Documentation hold,none,0,0,,
+A0409,flex,F02,Load only,1,Engineering referral,none,0,0,120,31000
+A0410,flex,F08,PV,0,Engineering referral,none,0,0,95,31000
+A0411,flex,F18,Storage,1,Candidate for review,conditional export,32,96,27,4832
+A0412,flex,F27,Load only,1,Candidate for review,requested,0,518,33,4608
+A0413,flex,F20,PV,0,Engineering referral,none,0,0,90,38680
+A0414,flex,F20,PV+storage,1,Engineering referral,none,0,0,112,34840
+A0415,flex,F24,Storage,1,Engineering referral,none,0,0,101,52600
+A0416,flex,F33,PV+storage,0,Documentation hold,none,0,0,,
+A0417,flex,F34,PV+storage,0,Documentation hold,none,0,0,,
+A0418,flex,F21,Storage,0,Candidate for review,requested,0,97,40,2082
+A0419,flex,F07,PV,0,Jurisdiction review,none,0,0,,
+A0420,flex,F19,PV,0,Engineering referral,none,0,0,115,26560
+A0421,flex,F32,PV,1,Documentation hold,none,0,0,,
+A0422,flex,F05,Load only,0,Engineering referral,none,0,0,90,48500
+A0423,flex,F36,PV+storage,1,Engineering referral,none,0,0,94,86920
+A0424,flex,F04,PV,0,Candidate for review,requested,0,210,35,2760
+A0425,flex,F16,Storage,1,Candidate for review,requested,0,0,24,1500
+A0426,flex,F18,Load only,0,Candidate for review,requested,0,52,38,1812
+A0427,flex,F13,PV+storage,0,Documentation hold,none,0,0,,
+A0428,flex,F15,Storage,0,Documentation hold,none,0,0,,
+A0429,flex,F17,PV,1,Documentation hold,none,0,0,,
+A0430,flex,F27,PV+storage,0,Candidate for review,requested,14,66,26,2008
+A0431,flex,F13,Storage,1,Engineering referral,none,0,0,106,68560
+A0432,flex,F08,Load only,0,Engineering referral,none,0,0,94,36400
+A0433,flex,F05,Storage,1,Candidate for review,requested,45,0,22,1860
+A0434,flex,F17,PV,0,Engineering referral,none,0,0,103,48520
+A0435,flex,F15,Storage,1,Candidate for review,requested,0,0,18,1500
+A0436,flex,F30,PV+storage,0,Candidate for review,requested,0,0,40,1500
+A0437,flex,F10,Load only,1,Engineering referral,none,0,0,102,101500
+A0438,flex,F25,PV,0,Documentation hold,none,0,0,,
+A0439,flex,F15,PV+storage,0,Engineering referral,none,0,0,92,72520
+A0440,flex,F26,Storage,0,Jurisdiction review,none,0,0,,
+A0441,flex,F31,Load only,0,Candidate for review,requested,0,69,18,1914
+A0442,flex,F09,PV,0,Candidate for review,requested,50,0,39,1900
+A0443,flex,F29,PV+storage,0,Engineering referral,none,0,0,91,74680
+A0444,flex,F01,PV+storage,1,Candidate for review,requested,0,0,37,1500
+A0445,flex,F12,PV,0,Documentation hold,none,0,0,,
+A0446,flex,F22,Load only,1,Candidate for review,requested,0,416,23,3996
+A0447,flex,F25,PV+storage,0,Documentation hold,none,0,0,,
+A0448,flex,F34,PV,0,Candidate for review,requested,0,0,15,1500
+A0449,flex,F04,PV+storage,0,Engineering referral,none,0,0,108,32680
+A0450,flex,F04,PV+storage,0,Engineering referral,none,0,0,91,60400
+A0451,flex,F13,PV,0,Candidate for review,requested,0,0,40,1500
+A0452,flex,F26,PV,0,Candidate for review,requested,0,0,13,1500
+A0453,flex,F24,PV,0,Engineering referral,none,0,0,96,85720
+A0454,flex,F16,PV,0,Engineering referral,none,0,0,95,40240
+A0455,flex,F09,PV+storage,0,Engineering referral,none,0,0,106,73720
+A0456,flex,F07,PV,1,Engineering referral,none,0,0,105,41920
+A0457,flex,F19,PV,0,Documentation hold,none,0,0,,
+A0458,flex,F33,PV,0,Documentation hold,none,0,0,,
+A0459,flex,F05,PV,0,Candidate for review,requested,0,0,41,1500
+A0460,flex,F26,Load only,0,Engineering referral,none,0,0,117,70100
+A0461,flex,F04,PV+storage,1,Engineering referral,none,0,0,103,26080
+A0462,flex,F36,Load only,1,Engineering referral,none,0,0,108,33600
+A0463,flex,F24,PV+storage,0,Candidate for review,requested,0,0,41,1500
+A0464,flex,F33,Load only,0,Candidate for review,requested,0,399,18,3894
+A0465,flex,F23,PV,0,Candidate for review,requested,226,0,26,3308
+A0466,flex,F18,Storage,0,Jurisdiction review,none,0,0,,
+A0467,flex,F02,PV+storage,0,Candidate for review,requested,0,0,33,1500
+A0468,flex,F15,Storage,1,Candidate for review,requested,0,0,16,1500
+A0469,flex,F16,Load only,0,Candidate for review,requested,0,39,40,1734
+A0470,flex,F12,PV+storage,0,Engineering referral,none,0,0,105,68800
+A0471,flex,F30,Load only,0,Engineering referral,none,0,0,111,49900
+A0472,flex,F16,Storage,0,Documentation hold,none,0,0,,
+A0473,flex,F16,Load only,0,Engineering referral,none,0,0,98,94500
+A0474,flex,F19,Storage,1,Candidate for review,requested,0,0,23,1500
+A0475,flex,F26,PV+storage,0,Candidate for review,conditional export,69,0,48,4552
+A0476,flex,F23,PV+storage,0,Candidate for review,requested,0,0,38,1500
+A0477,flex,F20,Storage,0,Engineering referral,none,0,0,110,40360
+A0478,flex,F29,PV+storage,0,Engineering referral,none,0,0,111,32440
+A0479,flex,F31,PV+storage,0,Candidate for review,requested,0,0,32,1500
+A0480,flex,F15,PV,0,Engineering referral,none,0,0,113,69520
+A0481,flex,F20,Load only,0,Engineering referral,none,0,0,94,54300
+A0482,flex,F27,PV+storage,0,Jurisdiction review,none,0,0,,
+A0483,flex,F07,Load only,0,Engineering referral,none,0,0,104,55300
+A0484,flex,F18,PV,0,Engineering referral,none,0,0,102,69640
+A0485,flex,F06,PV,0,Candidate for review,requested,0,0,13,1500
+A0486,flex,F30,Load only,0,Engineering referral,none,0,0,103,41600
+A0487,flex,F31,PV,0,Engineering referral,none,0,0,105,78160
+A0488,flex,F33,PV+storage,1,Candidate for review,requested,33,156,41,2700
+A0489,flex,F10,PV,0,Documentation hold,none,0,0,,
+A0490,flex,F21,PV,0,Engineering referral,none,0,0,91,34600
+A0491,flex,F01,PV+storage,0,Candidate for review,conditional export,253,114,44,6708
+A0492,flex,F32,PV,0,Documentation hold,none,0,0,,
+A0493,flex,F04,PV+storage,0,Engineering referral,none,0,0,90,33040
+A0494,flex,F03,Load only,0,Documentation hold,none,0,0,,
+A0495,flex,F08,PV,0,Engineering referral,none,0,0,112,42520
+A0496,flex,F03,Load only,0,Candidate for review,requested,0,149,21,2394
+A0497,flex,F11,PV,0,Documentation hold,none,0,0,,
+A0498,flex,F09,Storage,0,Engineering referral,none,0,0,98,56320
+A0499,flex,F24,Load only,0,Engineering referral,none,0,0,110,67800
+A0500,flex,F09,Storage,1,Engineering referral,none,0,0,97,43480
+A0501,flex,F21,PV+storage,0,Engineering referral,none,0,0,99,83920
+A0502,flex,F25,Storage,0,Candidate for review,requested,0,0,17,1500
+A0503,flex,F13,Load only,1,Documentation hold,none,0,0,,
+A0504,flex,F15,PV,1,Candidate for review,requested,0,0,19,1500
+A0505,flex,F02,PV,1,Candidate for review,requested,0,0,36,1500
+A0506,flex,F01,Load only,0,Candidate for review,requested,0,89,12,2034
+A0507,flex,F28,Load only,0,Candidate for review,requested,0,448,29,4188
+A0508,flex,F28,PV+storage,1,Candidate for review,requested,0,0,23,1500
+A0509,flex,F28,PV,0,Engineering referral,none,0,0,103,30400
+A0510,flex,F02,Load only,0,Candidate for review,requested,0,310,21,3360
+A0511,flex,F06,PV,0,Engineering referral,none,0,0,105,57160
+A0512,flex,F26,PV+storage,1,Engineering referral,none,0,0,90,86800
+A0513,flex,F32,PV+storage,0,Engineering referral,none,0,0,117,52240
+A0514,flex,F36,PV,0,Engineering referral,none,0,0,103,25720
+A0515,flex,F23,PV+storage,1,Engineering referral,none,0,0,107,25720
+A0516,flex,F20,PV+storage,1,Engineering referral,none,0,0,116,85840
+A0517,flex,F28,Storage,1,Engineering referral,none,0,0,117,69760
+A0518,flex,F14,PV,1,Engineering referral,none,0,0,114,26440
+A0519,flex,F11,Load only,0,Engineering referral,none,0,0,104,38700
+A0520,flex,F35,Storage,0,Documentation hold,none,0,0,,
+A0521,flex,F32,Storage,0,Candidate for review,requested,0,0,22,1500
+A0522,flex,F25,Load only,0,Engineering referral,none,0,0,105,26700
+A0523,flex,F05,PV+storage,0,Candidate for review,requested,0,0,15,1500
+A0524,flex,F17,Storage,1,Engineering referral,none,0,0,101,49960
+A0525,flex,F34,Storage,0,Documentation hold,none,0,0,,
+A0526,flex,F14,Load only,0,Candidate for review,requested,0,539,23,4734
+A0527,flex,F21,PV+storage,1,Candidate for review,requested,0,0,19,1500
+A0528,flex,F11,PV,0,Documentation hold,none,0,0,,
+A0529,flex,F32,Load only,1,Engineering referral,none,0,0,97,47800
+A0530,flex,F28,PV,0,Candidate for review,requested,0,0,15,1500
+A0531,flex,F07,Load only,1,Candidate for review,requested,0,265,22,3090
+A0532,flex,F16,Load only,0,Documentation hold,none,0,0,,
+A0533,flex,F23,PV+storage,0,Candidate for review,requested,63,0,31,2004
+A0534,flex,F05,Storage,1,Engineering referral,none,0,0,102,44320
+A0535,flex,F21,PV,0,Engineering referral,none,0,0,104,37000
+A0536,flex,F33,PV+storage,1,Documentation hold,none,0,0,,
+A0537,flex,F04,PV+storage,0,Candidate for review,conditional export,44,0,40,4352
+A0538,flex,F26,PV+storage,0,Documentation hold,none,0,0,,
+A0539,flex,F22,PV,0,Candidate for review,requested,79,0,34,2132
+A0540,flex,F04,PV,0,Documentation hold,none,0,0,,
+A0541,flex,F27,Load only,0,Engineering referral,none,0,0,109,60800
+A0542,flex,F17,PV+storage,0,Engineering referral,none,0,0,104,31600
+A0543,flex,F30,PV,0,Documentation hold,none,0,0,,
+A0544,flex,F06,PV+storage,0,Candidate for review,requested,14,0,31,1612
+A0545,flex,F02,PV+storage,0,Candidate for review,requested,0,41,37,1746
+A0546,flex,F20,Storage,1,Engineering referral,none,0,0,98,43240
+A0547,flex,F20,PV+storage,0,Candidate for review,requested,11,54,31,1912
+A0548,flex,F07,PV,1,Engineering referral,none,0,0,111,47800
+A0549,flex,F14,Load only,1,Candidate for review,requested,0,38,21,1728
+A0550,flex,F16,PV,1,Engineering referral,none,0,0,108,35920
+A0551,flex,F16,Load only,0,Engineering referral,none,0,0,98,30000
+A0552,flex,F05,Storage,1,Engineering referral,none,0,0,101,80800
+A0553,flex,F01,Storage,0,Candidate for review,requested,0,0,33,1500
+A0554,flex,F17,Load only,0,Candidate for review,requested,0,357,30,3642
+A0555,flex,F14,Load only,0,Engineering referral,none,0,0,106,76200
+A0556,flex,F10,Storage,0,Engineering referral,none,0,0,114,37120
+A0557,flex,F31,Storage,0,Engineering referral,none,0,0,100,32680
+A0558,flex,F22,PV,0,Engineering referral,none,0,0,100,34240
+A0559,flex,F20,PV+storage,0,Engineering referral,none,0,0,94,64720
+A0560,flex,F27,PV+storage,1,Jurisdiction review,none,0,0,,
+A0561,flex,F26,PV,1,Engineering referral,none,0,0,112,41760
+A0562,flex,F14,PV,1,Candidate for review,requested,0,23,30,1638
+A0563,flex,F14,PV+storage,0,Engineering referral,none,0,0,97,37240
+A0564,flex,F14,PV,1,Documentation hold,none,0,0,,
+A0565,flex,F27,PV,1,Candidate for review,requested,82,0,25,2156
+A0566,flex,F02,PV,0,Documentation hold,none,0,0,,
+A0567,flex,F09,PV+storage,0,Candidate for review,requested,0,220,33,2820
+A0568,flex,F10,PV,0,Engineering referral,none,0,0,115,88240
+A0569,flex,F21,PV,0,Candidate for review,requested,0,0,17,1500
+A0570,flex,F17,Load only,0,Engineering referral,none,0,0,99,59400
+A0571,flex,F01,PV+storage,0,Candidate for review,conditional export,81,0,24,4648
+A0572,flex,F03,Storage,0,Engineering referral,none,0,0,100,58360
+A0573,flex,F31,Load only,0,Engineering referral,none,0,0,110,25100
+A0574,flex,F28,PV+storage,0,Jurisdiction review,none,0,0,,
+A0575,flex,F19,PV+storage,0,Documentation hold,none,0,0,,
+A0576,flex,F36,PV,1,Engineering referral,none,0,0,100,38680
+A0577,flex,F09,Storage,0,Engineering referral,none,0,0,115,82840
+A0578,flex,F16,Load only,0,Engineering referral,none,0,0,103,45800
+A0579,flex,F17,PV,0,Engineering referral,none,0,0,104,39160
+A0580,flex,F15,PV,0,Engineering referral,none,0,0,120,26200
+A0581,flex,F04,PV,0,Engineering referral,none,0,0,109,60520
+A0582,flex,F30,PV,0,Engineering referral,none,0,0,99,42160
+A0583,flex,F33,PV,0,Engineering referral,none,0,0,103,43460
+A0584,flex,F23,PV+storage,0,Engineering referral,none,0,0,102,65800
+A0585,flex,F31,PV,0,Documentation hold,none,0,0,,
+A0586,flex,F26,PV+storage,1,Engineering referral,none,0,0,108,64480
+A0587,flex,F21,PV,0,Engineering referral,none,0,0,107,43000
+A0588,flex,F06,Load only,1,Engineering referral,none,0,0,106,87500
+A0589,flex,F20,PV,0,Engineering referral,none,0,0,109,28480
+A0590,flex,F28,PV,1,Jurisdiction review,none,0,0,,
+A0591,flex,F22,PV,0,Engineering referral,none,0,0,97,84400
+A0592,flex,F30,PV,0,Engineering referral,none,0,0,110,53680
+A0593,flex,F07,Storage,1,Jurisdiction review,none,0,0,,
+A0594,flex,F27,PV+storage,0,Candidate for review,requested,257,0,22,3556
+A0595,flex,F21,PV,0,Documentation hold,none,0,0,,
+A0596,flex,F31,PV,1,Engineering referral,none,0,0,90,77080
+A0597,flex,F27,PV,0,Engineering referral,none,0,0,105,62440
+A0598,flex,F04,PV+storage,0,Candidate for review,requested,0,0,35,1500
+A0599,flex,F10,PV,1,Documentation hold,none,0,0,,
+A0600,flex,F30,Load only,0,Candidate for review,requested,0,66,26,1896

@@ -1,0 +1,19 @@
+ID,Source,URL,Use,Boundary
+V6-01,CPUC Rule 21,https://www.cpuc.ca.gov/Rule21,"Jurisdiction, timelines, dispute process",Reviewed public source; check effective law/tariff and latest docket before real use
+V6-02,Regulatory history,https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/infrastructure/rule-21-interconnection/rulemaking-and-regulatory-history,Historical decision summaries,Reviewed public source; check effective law/tariff and latest docket before real use
+V6-03,Limited Generation Profiles,https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/infrastructure/rule-21-interconnection/limited-generation-profiles,Implementation history,Reviewed public source; check effective law/tariff and latest docket before real use
+V6-04,SCE tariff book,https://www.sce.com/regulatory/regulatory-information/tariff-books?web=1,Utility index,Reviewed public source; check effective law/tariff and latest docket before real use
+V6-05,PG&E tariff book,https://www.pge.com/tariffs/en.html,Utility index,Reviewed public source; check effective law/tariff and latest docket before real use
+V6-06,SDG&E tariff book,https://www.sdge.com/rates-and-regulations/current-and-effective-tariffs,Utility index,Reviewed public source; check effective law/tariff and latest docket before real use
+V6-07,Smart Inverter Working Group,https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/infrastructure/rule-21-interconnection/smart-inverter-working-group,Communications and inverter context,Reviewed public source; check effective law/tariff and latest docket before real use
+V6-08,IEEE conformance testing,https://standards.ieee.org/ieee/1547.1/6039/,Public scope,Reviewed public source; check effective law/tariff and latest docket before real use
+V6-09,CEC equipment list,https://www.energy.ca.gov/programs-and-topics/programs/solar-equipment-lists,Equipment documentation,Reviewed public source; check effective law/tariff and latest docket before real use
+V6-10,SB 350,https://www.cpuc.ca.gov/sb350/,Historical 50% RPS and efficiency goals,Reviewed public source; check effective law/tariff and latest docket before real use
+V6-11,SB 100,https://www.energy.ca.gov/sb100,2045 clean electricity objective,Reviewed public source; check effective law/tariff and latest docket before real use
+V6-12,CEC V2GEL,https://v2gel.energy.ca.gov/,UL 1741 supplements context,Reviewed public source; check effective law/tariff and latest docket before real use
+T-PG&E-2,PG&E Rule 2,https://www.pge.com/tariffs/assets/pdf/tariffbook/ELEC_RULES_2.pdf,"Service availability, voltage classes and normal delivery configuration",Sheet 1 date printed 2023-12-03; no current validity guarantee
+T-PG&E-15,PG&E Rule 15,https://www.pge.com/tariffs/assets/pdf/tariffbook/ELEC_RULES_15.pdf,Permanent distribution extensions; design and change control,Sheet 1 date printed 2024-02-28; no current validity guarantee
+T-PG&E-16,PG&E Rule 16,https://www.pge.com/tariffs/assets/pdf/tariffbook/ELEC_RULES_16.pdf,Service facilities and applicant design option; extension design conditions,Sheet 1 date printed 2025-05-17; no current validity guarantee
+T-SCE-15,SCE Rule 15,https://www.sce.com/sites/default/files/inline-files/Rule15.pdf,Historical sheet: distribution extension design and ownership,Sheet 1 date printed 1998-07-01; no current validity guarantee
+T-SCE-16,SCE Rule 16,https://www.sce.com/sites/default/files/inline-files/Rule16.pdf,Historical sheet: service delivery facilities; added facilities reference Rule 2,Sheet 1 date printed 1998-07-01; no current validity guarantee
+T-SCE-21,SCE Rule 21,https://www.sce.com/sites/default/files/custom-files/PDF_Files/ELECTRIC_RULES_21.pdf,"Index identifies storage charging, IEEE 1547 and timeline provisions; not text of these provisions",Sheet 1 date printed 2023-08-29; no current validity guarantee

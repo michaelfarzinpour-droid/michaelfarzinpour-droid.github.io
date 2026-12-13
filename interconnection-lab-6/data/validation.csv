@@ -1,0 +1,199 @@
+check,status
+Baseline reconciles all applications,PASS
+Baseline no incremental envelope breaches,PASS
+Baseline nonnegative costs,PASS
+Baseline status count,PASS
+Intake reform reconciles all applications,PASS
+Intake reform no incremental envelope breaches,PASS
+Intake reform nonnegative costs,PASS
+Intake reform status count,PASS
+Hourly PV curtailment reconciles all applications,PASS
+Hourly PV curtailment no incremental envelope breaches,PASS
+Hourly PV curtailment nonnegative costs,PASS
+Hourly PV curtailment status count,PASS
+Managed storage reconciles all applications,PASS
+Managed storage no incremental envelope breaches,PASS
+Managed storage nonnegative costs,PASS
+Managed storage status count,PASS
+Combined pilot reconciles all applications,PASS
+Combined pilot no incremental envelope breaches,PASS
+Combined pilot nonnegative costs,PASS
+Combined pilot status count,PASS
+Targeted assistance reconciles all applications,PASS
+Targeted assistance no incremental envelope breaches,PASS
+Targeted assistance nonnegative costs,PASS
+Targeted assistance status count,PASS
+sensitivity 1 reconciliation,PASS
+sensitivity 1 nonincremental breaches,PASS
+sensitivity 2 reconciliation,PASS
+sensitivity 2 nonincremental breaches,PASS
+sensitivity 3 reconciliation,PASS
+sensitivity 3 nonincremental breaches,PASS
+sensitivity 4 reconciliation,PASS
+sensitivity 4 nonincremental breaches,PASS
+sensitivity 5 reconciliation,PASS
+sensitivity 5 nonincremental breaches,PASS
+sensitivity 6 reconciliation,PASS
+sensitivity 6 nonincremental breaches,PASS
+sensitivity 7 reconciliation,PASS
+sensitivity 7 nonincremental breaches,PASS
+sensitivity 8 reconciliation,PASS
+sensitivity 8 nonincremental breaches,PASS
+sensitivity 9 reconciliation,PASS
+sensitivity 9 nonincremental breaches,PASS
+sensitivity 10 reconciliation,PASS
+sensitivity 10 nonincremental breaches,PASS
+sensitivity 11 reconciliation,PASS
+sensitivity 11 nonincremental breaches,PASS
+sensitivity 12 reconciliation,PASS
+sensitivity 12 nonincremental breaches,PASS
+sensitivity 13 reconciliation,PASS
+sensitivity 13 nonincremental breaches,PASS
+sensitivity 14 reconciliation,PASS
+sensitivity 14 nonincremental breaches,PASS
+sensitivity 15 reconciliation,PASS
+sensitivity 15 nonincremental breaches,PASS
+sensitivity 16 reconciliation,PASS
+sensitivity 16 nonincremental breaches,PASS
+sensitivity 17 reconciliation,PASS
+sensitivity 17 nonincremental breaches,PASS
+sensitivity 18 reconciliation,PASS
+sensitivity 18 nonincremental breaches,PASS
+sensitivity 19 reconciliation,PASS
+sensitivity 19 nonincremental breaches,PASS
+sensitivity 20 reconciliation,PASS
+sensitivity 20 nonincremental breaches,PASS
+sensitivity 21 reconciliation,PASS
+sensitivity 21 nonincremental breaches,PASS
+sensitivity 22 reconciliation,PASS
+sensitivity 22 nonincremental breaches,PASS
+sensitivity 23 reconciliation,PASS
+sensitivity 23 nonincremental breaches,PASS
+sensitivity 24 reconciliation,PASS
+sensitivity 24 nonincremental breaches,PASS
+sensitivity 25 reconciliation,PASS
+sensitivity 25 nonincremental breaches,PASS
+sensitivity 26 reconciliation,PASS
+sensitivity 26 nonincremental breaches,PASS
+sensitivity 27 reconciliation,PASS
+sensitivity 27 nonincremental breaches,PASS
+sensitivity 28 reconciliation,PASS
+sensitivity 28 nonincremental breaches,PASS
+sensitivity 29 reconciliation,PASS
+sensitivity 29 nonincremental breaches,PASS
+sensitivity 30 reconciliation,PASS
+sensitivity 30 nonincremental breaches,PASS
+sensitivity 31 reconciliation,PASS
+sensitivity 31 nonincremental breaches,PASS
+sensitivity 32 reconciliation,PASS
+sensitivity 32 nonincremental breaches,PASS
+sensitivity 33 reconciliation,PASS
+sensitivity 33 nonincremental breaches,PASS
+sensitivity 34 reconciliation,PASS
+sensitivity 34 nonincremental breaches,PASS
+sensitivity 35 reconciliation,PASS
+sensitivity 35 nonincremental breaches,PASS
+sensitivity 36 reconciliation,PASS
+sensitivity 36 nonincremental breaches,PASS
+sensitivity 37 reconciliation,PASS
+sensitivity 37 nonincremental breaches,PASS
+sensitivity 38 reconciliation,PASS
+sensitivity 38 nonincremental breaches,PASS
+sensitivity 39 reconciliation,PASS
+sensitivity 39 nonincremental breaches,PASS
+sensitivity 40 reconciliation,PASS
+sensitivity 40 nonincremental breaches,PASS
+sensitivity 41 reconciliation,PASS
+sensitivity 41 nonincremental breaches,PASS
+sensitivity 42 reconciliation,PASS
+sensitivity 42 nonincremental breaches,PASS
+sensitivity 43 reconciliation,PASS
+sensitivity 43 nonincremental breaches,PASS
+sensitivity 44 reconciliation,PASS
+sensitivity 44 nonincremental breaches,PASS
+sensitivity 45 reconciliation,PASS
+sensitivity 45 nonincremental breaches,PASS
+sensitivity 46 reconciliation,PASS
+sensitivity 46 nonincremental breaches,PASS
+sensitivity 47 reconciliation,PASS
+sensitivity 47 nonincremental breaches,PASS
+sensitivity 48 reconciliation,PASS
+sensitivity 48 nonincremental breaches,PASS
+sensitivity 49 reconciliation,PASS
+sensitivity 49 nonincremental breaches,PASS
+sensitivity 50 reconciliation,PASS
+sensitivity 50 nonincremental breaches,PASS
+sensitivity 51 reconciliation,PASS
+sensitivity 51 nonincremental breaches,PASS
+sensitivity 52 reconciliation,PASS
+sensitivity 52 nonincremental breaches,PASS
+sensitivity 53 reconciliation,PASS
+sensitivity 53 nonincremental breaches,PASS
+sensitivity 54 reconciliation,PASS
+sensitivity 54 nonincremental breaches,PASS
+sensitivity 55 reconciliation,PASS
+sensitivity 55 nonincremental breaches,PASS
+sensitivity 56 reconciliation,PASS
+sensitivity 56 nonincremental breaches,PASS
+sensitivity 57 reconciliation,PASS
+sensitivity 57 nonincremental breaches,PASS
+sensitivity 58 reconciliation,PASS
+sensitivity 58 nonincremental breaches,PASS
+sensitivity 59 reconciliation,PASS
+sensitivity 59 nonincremental breaches,PASS
+sensitivity 60 reconciliation,PASS
+sensitivity 60 nonincremental breaches,PASS
+sensitivity 61 reconciliation,PASS
+sensitivity 61 nonincremental breaches,PASS
+sensitivity 62 reconciliation,PASS
+sensitivity 62 nonincremental breaches,PASS
+sensitivity 63 reconciliation,PASS
+sensitivity 63 nonincremental breaches,PASS
+sensitivity 64 reconciliation,PASS
+sensitivity 64 nonincremental breaches,PASS
+sensitivity 65 reconciliation,PASS
+sensitivity 65 nonincremental breaches,PASS
+sensitivity 66 reconciliation,PASS
+sensitivity 66 nonincremental breaches,PASS
+sensitivity 67 reconciliation,PASS
+sensitivity 67 nonincremental breaches,PASS
+sensitivity 68 reconciliation,PASS
+sensitivity 68 nonincremental breaches,PASS
+sensitivity 69 reconciliation,PASS
+sensitivity 69 nonincremental breaches,PASS
+sensitivity 70 reconciliation,PASS
+sensitivity 70 nonincremental breaches,PASS
+sensitivity 71 reconciliation,PASS
+sensitivity 71 nonincremental breaches,PASS
+sensitivity 72 reconciliation,PASS
+sensitivity 72 nonincremental breaches,PASS
+sensitivity 73 reconciliation,PASS
+sensitivity 73 nonincremental breaches,PASS
+sensitivity 74 reconciliation,PASS
+sensitivity 74 nonincremental breaches,PASS
+sensitivity 75 reconciliation,PASS
+sensitivity 75 nonincremental breaches,PASS
+sensitivity 76 reconciliation,PASS
+sensitivity 76 nonincremental breaches,PASS
+sensitivity 77 reconciliation,PASS
+sensitivity 77 nonincremental breaches,PASS
+sensitivity 78 reconciliation,PASS
+sensitivity 78 nonincremental breaches,PASS
+sensitivity 79 reconciliation,PASS
+sensitivity 79 nonincremental breaches,PASS
+sensitivity 80 reconciliation,PASS
+sensitivity 80 nonincremental breaches,PASS
+sensitivity 81 reconciliation,PASS
+sensitivity 81 nonincremental breaches,PASS
+unique applications,PASS
+60 feeders,PASS
+40 applications each,PASS
+81 sensitivities,PASS
+14400 scenarios,PASS
+103680 hourly records,PASS
+energy balance by day,PASS
+no simultaneous charging and discharging,PASS
+intake reform same candidate count,PASS
+fixed cap nonnegative curtailment,PASS
+exact baseline sensitivity,PASS
+all application data fictional,PASS

@@ -1,0 +1,4 @@
+policy,applications,candidates,referrals,holds,jurisdiction_review,conditional,allocated_export_kw,allocated_load_kw,median_days,timed_cases,cost_usd,priority_candidate_pct,other_candidate_pct
+baseline,600,280,199,96,25,0,21527,29767,41,479,10558638,50.0,45.1
+process,600,280,199,96,25,0,21527,29767,34,479,10558638,50.0,45.1
+flex,600,285,194,96,25,19,22736,30224,39,479,10762232,48.96,46.81
