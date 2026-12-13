@@ -1,0 +1,17 @@
+row_id,issue
+R00001,unknown_site
+R00002,unknown_site
+R00003,unknown_site
+R00004,unknown_site
+R00005,invalid_cohort
+R00006,invalid_cohort
+R00007,invalid_cohort
+R00008,invalid_cohort
+R00009,credential_without_completion
+R00010,credential_without_completion
+R00011,credential_without_completion
+R00012,credential_without_completion
+D00012,duplicate_learner
+D00013,duplicate_learner
+D00014,duplicate_learner
+D00015,duplicate_learner

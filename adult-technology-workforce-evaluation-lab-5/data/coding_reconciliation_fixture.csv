@@ -1,0 +1,97 @@
+excerpt_id,reference_theme,coder_A_fixture,coder_B_fixture,agreement,adjudicated_fixture
+V5Q440,Follow-up,Follow-up,Follow-up,True,Follow-up
+V5Q233,Employer alignment,Employer alignment,Employer alignment,True,Employer alignment
+V5Q113,Digital access,Digital access,Digital access,True,Digital access
+V5Q261,Financial stability,Financial stability,Financial stability,True,Financial stability
+V5Q296,Financial stability,Financial stability,Financial stability,True,Financial stability
+V5Q285,Financial stability,Financial stability,Financial stability,True,Financial stability
+V5Q351,Credential value,Credential value,Credential value,True,Credential value
+V5Q338,Credential value,Credential value,Credential value,True,Credential value
+V5Q398,Belonging,Belonging,Credential value,False,Belonging
+V5Q466,Follow-up,Follow-up,Follow-up,True,Follow-up
+V5Q284,Financial stability,Financial stability,Financial stability,True,Financial stability
+V5Q248,Financial stability,Financial stability,Financial stability,True,Financial stability
+V5Q101,Digital access,Digital access,Digital access,True,Digital access
+V5Q052,Schedule,Schedule,Schedule,True,Schedule
+V5Q311,Credential value,Credential value,Credential value,True,Credential value
+V5Q197,Employer alignment,Employer alignment,Employer alignment,True,Employer alignment
+V5Q331,Credential value,Credential value,Credential value,True,Credential value
+V5Q450,Follow-up,Follow-up,Follow-up,True,Follow-up
+V5Q047,Schedule,Schedule,Schedule,True,Schedule
+V5Q452,Follow-up,Follow-up,Follow-up,True,Follow-up
+V5Q428,Follow-up,Follow-up,Follow-up,True,Follow-up
+V5Q249,Financial stability,Financial stability,Financial stability,True,Financial stability
+V5Q471,Follow-up,Follow-up,Follow-up,True,Follow-up
+V5Q234,Employer alignment,Employer alignment,Employer alignment,True,Employer alignment
+V5Q182,Employer alignment,Employer alignment,Employer alignment,True,Employer alignment
+V5Q026,Schedule,Schedule,Schedule,True,Schedule
+V5Q370,Belonging,Belonging,Belonging,True,Belonging
+V5Q145,Coaching,Coaching,Coaching,True,Coaching
+V5Q473,Follow-up,Follow-up,Coaching,False,Follow-up
+V5Q130,Coaching,Coaching,Coaching,True,Coaching
+V5Q169,Coaching,Coaching,Coaching,True,Coaching
+V5Q446,Follow-up,Follow-up,Follow-up,True,Follow-up
+V5Q114,Digital access,Digital access,Digital access,True,Digital access
+V5Q163,Coaching,Coaching,Coaching,True,Coaching
+V5Q143,Coaching,Coaching,Coaching,True,Coaching
+V5Q164,Coaching,Coaching,Coaching,True,Coaching
+V5Q050,Schedule,Schedule,Schedule,True,Schedule
+V5Q040,Schedule,Schedule,Schedule,True,Schedule
+V5Q401,Belonging,Belonging,Digital access,False,Belonging
+V5Q383,Belonging,Belonging,Belonging,True,Belonging
+V5Q294,Financial stability,Financial stability,Financial stability,True,Financial stability
+V5Q117,Digital access,Digital access,Digital access,True,Digital access
+V5Q260,Financial stability,Financial stability,Financial stability,True,Financial stability
+V5Q084,Digital access,Digital access,Digital access,True,Digital access
+V5Q124,Coaching,Coaching,Coaching,True,Coaching
+V5Q033,Schedule,Schedule,Belonging,False,Schedule
+V5Q434,Follow-up,Follow-up,Follow-up,True,Follow-up
+V5Q180,Coaching,Coaching,Financial stability,False,Coaching
+V5Q054,Schedule,Schedule,Schedule,True,Schedule
+V5Q469,Follow-up,Follow-up,Financial stability,False,Follow-up
+V5Q456,Follow-up,Follow-up,Financial stability,False,Follow-up
+V5Q435,Follow-up,Follow-up,Digital access,False,Follow-up
+V5Q354,Credential value,Credential value,Credential value,True,Credential value
+V5Q091,Digital access,Digital access,Digital access,True,Digital access
+V5Q083,Digital access,Digital access,Digital access,True,Digital access
+V5Q228,Employer alignment,Employer alignment,Employer alignment,True,Employer alignment
+V5Q078,Digital access,Digital access,Coaching,False,Digital access
+V5Q229,Employer alignment,Employer alignment,Employer alignment,True,Employer alignment
+V5Q364,Belonging,Belonging,Belonging,True,Belonging
+V5Q011,Schedule,Schedule,Schedule,True,Schedule
+V5Q037,Schedule,Schedule,Digital access,False,Schedule
+V5Q431,Follow-up,Follow-up,Follow-up,True,Follow-up
+V5Q063,Digital access,Digital access,Digital access,True,Digital access
+V5Q289,Financial stability,Financial stability,Financial stability,True,Financial stability
+V5Q403,Belonging,Belonging,Follow-up,False,Belonging
+V5Q326,Credential value,Credential value,Digital access,False,Credential value
+V5Q095,Digital access,Digital access,Financial stability,False,Digital access
+V5Q128,Coaching,Coaching,Coaching,True,Coaching
+V5Q293,Financial stability,Financial stability,Financial stability,True,Financial stability
+V5Q056,Schedule,Schedule,Schedule,True,Schedule
+V5Q327,Credential value,Credential value,Credential value,True,Credential value
+V5Q420,Belonging,Belonging,Belonging,True,Belonging
+V5Q002,Schedule,Schedule,Schedule,True,Schedule
+V5Q258,Financial stability,Financial stability,Financial stability,True,Financial stability
+V5Q356,Credential value,Credential value,Credential value,True,Credential value
+V5Q367,Belonging,Belonging,Belonging,True,Belonging
+V5Q189,Employer alignment,Employer alignment,Employer alignment,True,Employer alignment
+V5Q038,Schedule,Schedule,Schedule,True,Schedule
+V5Q395,Belonging,Belonging,Belonging,True,Belonging
+V5Q479,Follow-up,Follow-up,Coaching,False,Follow-up
+V5Q172,Coaching,Coaching,Coaching,True,Coaching
+V5Q266,Financial stability,Financial stability,Financial stability,True,Financial stability
+V5Q447,Follow-up,Follow-up,Follow-up,True,Follow-up
+V5Q323,Credential value,Credential value,Credential value,True,Credential value
+V5Q015,Schedule,Schedule,Belonging,False,Schedule
+V5Q346,Credential value,Credential value,Credential value,True,Credential value
+V5Q041,Schedule,Schedule,Schedule,True,Schedule
+V5Q236,Employer alignment,Employer alignment,Financial stability,False,Employer alignment
+V5Q094,Digital access,Digital access,Employer alignment,False,Digital access
+V5Q244,Financial stability,Financial stability,Financial stability,True,Financial stability
+V5Q131,Coaching,Coaching,Coaching,True,Coaching
+V5Q423,Follow-up,Follow-up,Follow-up,True,Follow-up
+V5Q221,Employer alignment,Employer alignment,Digital access,False,Employer alignment
+V5Q381,Belonging,Belonging,Belonging,True,Belonging
+V5Q127,Coaching,Coaching,Coaching,True,Coaching
+V5Q213,Employer alignment,Employer alignment,Employer alignment,True,Employer alignment
