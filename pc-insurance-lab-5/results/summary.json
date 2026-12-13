@@ -1,0 +1,762 @@
+{
+  "raw_rows": 24002,
+  "clean_rows": 23992,
+  "quarantined": 10,
+  "training_rows": 17992,
+  "holdout_rows": 6000,
+  "event_count": 54219,
+  "trials": 20000,
+  "checks": 34,
+  "passed": 34,
+  "noncat": 11148947.752652349,
+  "premium": 11380063.71,
+  "metrics": [
+    {
+      "model": "Constant frequency",
+      "target": "Frequency",
+      "deviance": 0.7053754051506723,
+      "mae": 0.27264766576669025,
+      "observed": 842.0,
+      "predicted": 689.2847216937665
+    },
+    {
+      "model": "Poisson GLM",
+      "target": "Frequency",
+      "deviance": 0.6908720334111054,
+      "mae": 0.292861809485164,
+      "observed": 842.0,
+      "predicted": 840.9019712147038
+    },
+    {
+      "model": "Spline Poisson (GAM-style)",
+      "target": "Frequency",
+      "deviance": 0.6952871952977783,
+      "mae": 0.27753997727808793,
+      "observed": 842.0,
+      "predicted": 730.2253223474356
+    },
+    {
+      "model": "Boosted trees",
+      "target": "Frequency",
+      "deviance": 0.6979406677952159,
+      "mae": 0.2785528299495873,
+      "observed": 842.0,
+      "predicted": 741.6640326044841
+    },
+    {
+      "model": "Random forest",
+      "target": "Frequency",
+      "deviance": 0.700222338366503,
+      "mae": 0.2755953576879256,
+      "observed": 842.0,
+      "predicted": 722.950886182509
+    },
+    {
+      "model": "Constant severity",
+      "target": "Severity",
+      "deviance": 0.5562139665743165,
+      "mae": 6723.909644096175,
+      "observed": 10660553.260000002,
+      "predicted": 9945393.050662797
+    },
+    {
+      "model": "Gamma GLM",
+      "target": "Severity",
+      "deviance": 0.5354934436988845,
+      "mae": 6774.220281865361,
+      "observed": 10660553.260000002,
+      "predicted": 11135160.528904364
+    }
+  ],
+  "regions": [
+    {
+      "region": "Central valley",
+      "policies": 1033,
+      "exposure": 848.8387,
+      "premium": 1913647.48,
+      "actual_claims": 144,
+      "predicted_claims": 141.27970987500967,
+      "actual_loss": 1735720.9,
+      "predicted_loss": 1836916.9797271304,
+      "insured_value": 589516676.49,
+      "claim_oe": 1.0192546412177443,
+      "loss_oe": 0.944909823990977
+    },
+    {
+      "region": "Coastal urban",
+      "policies": 1480,
+      "exposure": 1225.5883,
+      "premium": 2524561.12,
+      "actual_claims": 186,
+      "predicted_claims": 183.3578711684961,
+      "actual_loss": 2208807.27,
+      "predicted_loss": 2227703.6148306667,
+      "insured_value": 861694140.06,
+      "claim_oe": 1.0144096831767637,
+      "loss_oe": 0.9915175678196747
+    },
+    {
+      "region": "Foothill",
+      "policies": 861,
+      "exposure": 707.413,
+      "premium": 1829726.7,
+      "actual_claims": 149,
+      "predicted_claims": 147.5520123859579,
+      "actual_loss": 1949093.26,
+      "predicted_loss": 2204805.232534157,
+      "insured_value": 482929052.42,
+      "claim_oe": 1.009813404714905,
+      "loss_oe": 0.8840206070083355
+    },
+    {
+      "region": "Inland urban",
+      "policies": 1181,
+      "exposure": 974.5661,
+      "premium": 2064110.9,
+      "actual_claims": 135,
+      "predicted_claims": 141.0278943518427,
+      "actual_loss": 1538439.91,
+      "predicted_loss": 1595034.444447826,
+      "insured_value": 674223865.37,
+      "claim_oe": 0.9572574320878391,
+      "loss_oe": 0.9645182994982795
+    },
+    {
+      "region": "Mountain",
+      "policies": 598,
+      "exposure": 492.618,
+      "premium": 1377836.89,
+      "actual_claims": 113,
+      "predicted_claims": 105.56669781009082,
+      "actual_loss": 1662604.67,
+      "predicted_loss": 1551632.6012683536,
+      "insured_value": 347791883.62,
+      "claim_oe": 1.0704133248847219,
+      "loss_oe": 1.0715195521420047
+    },
+    {
+      "region": "Southern inland",
+      "policies": 847,
+      "exposure": 698.422,
+      "premium": 1670180.62,
+      "actual_claims": 115,
+      "predicted_claims": 122.11778562330674,
+      "actual_loss": 1565887.25,
+      "predicted_loss": 1732854.8798442152,
+      "insured_value": 498080724.64,
+      "claim_oe": 0.9417137676794863,
+      "loss_oe": 0.9036459245454959
+    }
+  ],
+  "calibration": [
+    {
+      "score_band": 1,
+      "exposure": 496.5501,
+      "actual": 57,
+      "predicted": 54.361521424530814,
+      "oe": 1.0485357750542752
+    },
+    {
+      "score_band": 2,
+      "exposure": 491.4137,
+      "actual": 71,
+      "predicted": 62.13903631699774,
+      "oe": 1.1425989878214189
+    },
+    {
+      "score_band": 3,
+      "exposure": 495.3848,
+      "actual": 70,
+      "predicted": 68.56632129905861,
+      "oe": 1.0209093717408035
+    },
+    {
+      "score_band": 4,
+      "exposure": 493.4828,
+      "actual": 69,
+      "predicted": 73.47830491750922,
+      "oe": 0.9390526915048352
+    },
+    {
+      "score_band": 5,
+      "exposure": 495.0086,
+      "actual": 93,
+      "predicted": 78.92899652056613,
+      "oe": 1.1782741970597264
+    },
+    {
+      "score_band": 6,
+      "exposure": 494.4489,
+      "actual": 82,
+      "predicted": 84.03426954592476,
+      "oe": 0.9757923814068137
+    },
+    {
+      "score_band": 7,
+      "exposure": 498.3509,
+      "actual": 82,
+      "predicted": 90.30326096947931,
+      "oe": 0.9080513717850605
+    },
+    {
+      "score_band": 8,
+      "exposure": 496.5812,
+      "actual": 94,
+      "predicted": 96.97127775932022,
+      "oe": 0.9693591976100919
+    },
+    {
+      "score_band": 9,
+      "exposure": 492.2145,
+      "actual": 97,
+      "predicted": 105.94619630754372,
+      "oe": 0.9155590609258455
+    },
+    {
+      "score_band": 10,
+      "exposure": 494.0106,
+      "actual": 127,
+      "predicted": 126.17278615377337,
+      "oe": 1.0065561986181273
+    }
+  ],
+  "scenarios": [
+    {
+      "factor": 0.8,
+      "attachment": 0,
+      "limit": 0,
+      "ceded_premium": 0,
+      "aal": 10984360.194461914,
+      "aal_mc_se": 85884.94962956653,
+      "expected_recovery": 0.0,
+      "illustrative_ncor": 0.0,
+      "retained_aal": 10984360.194461914,
+      "gross_aep_100": 56751726.467068344,
+      "gross_oep_100": 41236891.77358006,
+      "net_aep_100": 56751726.467068344,
+      "indicated_premium": 31619011.353020377,
+      "earned_premium": 11380063.71,
+      "rate_change": 1.7784564444253341
+    },
+    {
+      "factor": 0.8,
+      "attachment": 5000000.0,
+      "limit": 10000000.0,
+      "ceded_premium": 3000000.0,
+      "aal": 10984360.194461914,
+      "aal_mc_se": 85884.94962956653,
+      "expected_recovery": 2630461.333636531,
+      "illustrative_ncor": 369538.66636346886,
+      "retained_aal": 8353898.860825383,
+      "gross_aep_100": 56751726.467068344,
+      "gross_oep_100": 41236891.77358006,
+      "net_aep_100": 42174619.56582602,
+      "indicated_premium": 32146923.733539622,
+      "earned_premium": 11380063.71,
+      "rate_change": 1.8248456733411045
+    },
+    {
+      "factor": 0.8,
+      "attachment": 10000000.0,
+      "limit": 20000000.0,
+      "ceded_premium": 4000000.0,
+      "aal": 10984360.194461914,
+      "aal_mc_se": 85884.94962956653,
+      "expected_recovery": 1534323.1745447298,
+      "illustrative_ncor": 2465676.8254552702,
+      "retained_aal": 9450037.019917183,
+      "gross_aep_100": 56751726.467068344,
+      "gross_oep_100": 41236891.77358006,
+      "net_aep_100": 38172816.25870511,
+      "indicated_premium": 35141406.81795648,
+      "earned_premium": 11380063.71,
+      "rate_change": 2.087979796376419
+    },
+    {
+      "factor": 0.8,
+      "attachment": 20000000.0,
+      "limit": 40000000.0,
+      "ceded_premium": 5000000.0,
+      "aal": 10984360.194461914,
+      "aal_mc_se": 85884.94962956653,
+      "expected_recovery": 640308.064997495,
+      "illustrative_ncor": 4359691.935002505,
+      "retained_aal": 10344052.129464418,
+      "gross_aep_100": 56751726.467068344,
+      "gross_oep_100": 41236891.77358006,
+      "net_aep_100": 42738979.37099617,
+      "indicated_premium": 37847142.68873824,
+      "earned_premium": 11380063.71,
+      "rate_change": 2.325740844093942
+    },
+    {
+      "factor": 1,
+      "attachment": 0,
+      "limit": 0,
+      "ceded_premium": 0,
+      "aal": 13730450.243077392,
+      "aal_mc_se": 107356.18703695814,
+      "expected_recovery": 0.0,
+      "illustrative_ncor": 0.0,
+      "retained_aal": 13730450.243077392,
+      "gross_aep_100": 70939658.08383542,
+      "gross_oep_100": 51546114.71697507,
+      "net_aep_100": 70939658.08383542,
+      "indicated_premium": 35541997.13675678,
+      "earned_premium": 11380063.71,
+      "rate_change": 2.1231808575487117
+    },
+    {
+      "factor": 1,
+      "attachment": 5000000.0,
+      "limit": 10000000.0,
+      "ceded_premium": 3000000.0,
+      "aal": 13730450.243077392,
+      "aal_mc_se": 107356.18703695814,
+      "expected_recovery": 3639621.507397182,
+      "illustrative_ncor": -639621.5073971818,
+      "retained_aal": 10090828.73568021,
+      "gross_aep_100": 70939658.08383542,
+      "gross_oep_100": 51546114.71697507,
+      "net_aep_100": 55307082.43643318,
+      "indicated_premium": 34628252.12618937,
+      "earned_premium": 11380063.71,
+      "rate_change": 2.0428873694055416
+    },
+    {
+      "factor": 1,
+      "attachment": 10000000.0,
+      "limit": 20000000.0,
+      "ceded_premium": 4000000.0,
+      "aal": 13730450.243077392,
+      "aal_mc_se": 107356.18703695814,
+      "expected_recovery": 2369382.365570265,
+      "illustrative_ncor": 1630617.6344297351,
+      "retained_aal": 11361067.877507126,
+      "gross_aep_100": 70939658.08383542,
+      "gross_oep_100": 51546114.71697507,
+      "net_aep_100": 47896605.830921546,
+      "indicated_premium": 37871450.90022782,
+      "earned_premium": 11380063.71,
+      "rate_change": 2.327876878839356
+    },
+    {
+      "factor": 1,
+      "attachment": 20000000.0,
+      "limit": 40000000.0,
+      "ceded_premium": 5000000.0,
+      "aal": 13730450.243077392,
+      "aal_mc_se": 107356.18703695814,
+      "expected_recovery": 1098810.9058416148,
+      "illustrative_ncor": 3901189.094158385,
+      "retained_aal": 12631639.337235775,
+      "gross_aep_100": 70939658.08383542,
+      "gross_oep_100": 51546114.71697507,
+      "net_aep_100": 51131776.18188181,
+      "indicated_premium": 41115124.4141259,
+      "earned_premium": 11380063.71,
+      "rate_change": 2.6129081050747383
+    },
+    {
+      "factor": 1.25,
+      "attachment": 0,
+      "limit": 0,
+      "ceded_premium": 0,
+      "aal": 17163062.80384674,
+      "aal_mc_se": 134195.2337961977,
+      "expected_recovery": 0.0,
+      "illustrative_ncor": 0.0,
+      "retained_aal": 17163062.80384674,
+      "gross_aep_100": 88674572.60479428,
+      "gross_oep_100": 64432643.396218844,
+      "net_aep_100": 88674572.60479428,
+      "indicated_premium": 40445729.366427265,
+      "earned_premium": 11380063.71,
+      "rate_change": 2.554086373952933
+    },
+    {
+      "factor": 1.25,
+      "attachment": 5000000.0,
+      "limit": 10000000.0,
+      "ceded_premium": 3000000.0,
+      "aal": 17163062.80384674,
+      "aal_mc_se": 134195.2337961977,
+      "expected_recovery": 4870300.327573894,
+      "illustrative_ncor": -1870300.3275738936,
+      "retained_aal": 12292762.476272844,
+      "gross_aep_100": 88674572.60479428,
+      "gross_oep_100": 64432643.396218844,
+      "net_aep_100": 71624512.07033195,
+      "indicated_premium": 37773871.75560742,
+      "earned_premium": 11380063.71,
+      "rate_change": 2.3193023095656655
+    },
+    {
+      "factor": 1.25,
+      "attachment": 10000000.0,
+      "limit": 20000000.0,
+      "ceded_premium": 4000000.0,
+      "aal": 17163062.80384674,
+      "aal_mc_se": 134195.2337961977,
+      "expected_recovery": 3526886.080401593,
+      "illustrative_ncor": 473113.9195984071,
+      "retained_aal": 13636176.723445145,
+      "gross_aep_100": 88674572.60479428,
+      "gross_oep_100": 64432643.396218844,
+      "net_aep_100": 62251000.180971205,
+      "indicated_premium": 41121606.394425,
+      "earned_premium": 11380063.71,
+      "rate_change": 2.6134776959368176
+    },
+    {
+      "factor": 1.25,
+      "attachment": 20000000.0,
+      "limit": 40000000.0,
+      "ceded_premium": 5000000.0,
+      "aal": 17163062.80384674,
+      "aal_mc_se": 134195.2337961977,
+      "expected_recovery": 1824331.6125306098,
+      "illustrative_ncor": 3175668.3874693904,
+      "retained_aal": 15338731.191316128,
+      "gross_aep_100": 88674572.60479428,
+      "gross_oep_100": 64432643.396218844,
+      "net_aep_100": 61453674.52388254,
+      "indicated_premium": 44982398.49138354,
+      "earned_premium": 11380063.71,
+      "rate_change": 2.9527369650713085
+    },
+    {
+      "factor": 1.5,
+      "attachment": 0,
+      "limit": 0,
+      "ceded_premium": 0,
+      "aal": 20595675.36461608,
+      "aal_mc_se": 161034.28055543723,
+      "expected_recovery": 0.0,
+      "illustrative_ncor": 0.0,
+      "retained_aal": 20595675.36461608,
+      "gross_aep_100": 106409487.12575315,
+      "gross_oep_100": 77319172.07546261,
+      "net_aep_100": 106409487.12575315,
+      "indicated_premium": 45349461.59609776,
+      "earned_premium": 11380063.71,
+      "rate_change": 2.9849918903571546
+    },
+    {
+      "factor": 1.5,
+      "attachment": 5000000.0,
+      "limit": 10000000.0,
+      "ceded_premium": 3000000.0,
+      "aal": 20595675.36461608,
+      "aal_mc_se": 161034.28055543723,
+      "expected_recovery": 6006521.58097265,
+      "illustrative_ncor": -3006521.58097265,
+      "retained_aal": 14589153.783643436,
+      "gross_aep_100": 106409487.12575315,
+      "gross_oep_100": 77319172.07546261,
+      "net_aep_100": 88858702.11453801,
+      "indicated_premium": 41054430.76613683,
+      "earned_premium": 11380063.71,
+      "rate_change": 2.6075747739497346
+    },
+    {
+      "factor": 1.5,
+      "attachment": 10000000.0,
+      "limit": 20000000.0,
+      "ceded_premium": 4000000.0,
+      "aal": 20595675.36461608,
+      "aal_mc_se": 161034.28055543723,
+      "expected_recovery": 4757935.032511739,
+      "illustrative_ncor": -757935.0325117391,
+      "retained_aal": 15837740.332104346,
+      "gross_aep_100": 106409487.12575315,
+      "gross_oep_100": 77319172.07546261,
+      "net_aep_100": 78230006.46282354,
+      "indicated_premium": 44266697.26393813,
+      "earned_premium": 11380063.71,
+      "rate_change": 2.88984617239354
+    },
+    {
+      "factor": 1.5,
+      "attachment": 20000000.0,
+      "limit": 40000000.0,
+      "ceded_premium": 5000000.0,
+      "aal": 20595675.36461608,
+      "aal_mc_se": 161034.28055543723,
+      "expected_recovery": 2689864.5389669915,
+      "illustrative_ncor": 2310135.4610330085,
+      "retained_aal": 17905810.825649098,
+      "gross_aep_100": 106409487.12575315,
+      "gross_oep_100": 77319172.07546261,
+      "net_aep_100": 71883260.17505112,
+      "indicated_premium": 48649655.1118592,
+      "earned_premium": 11380063.71,
+      "rate_change": 3.2749896970356414
+    }
+  ],
+  "perils": [
+    {
+      "factor": 0.8,
+      "peril": "Wildfire",
+      "aal": 4491588.263658995,
+      "aep_100": 28447162.590897862
+    },
+    {
+      "factor": 0.8,
+      "peril": "Fire following earthquake",
+      "aal": 740865.9686369089,
+      "aep_100": 10023537.220928442
+    },
+    {
+      "factor": 0.8,
+      "peril": "Earthquake",
+      "aal": 3760308.370447257,
+      "aep_100": 43893219.64760726
+    },
+    {
+      "factor": 0.8,
+      "peril": "Flood",
+      "aal": 1991597.5917187512,
+      "aep_100": 13971075.83362345
+    },
+    {
+      "factor": 1,
+      "peril": "Wildfire",
+      "aal": 5614485.329573744,
+      "aep_100": 35558953.23862233
+    },
+    {
+      "factor": 1,
+      "peril": "Fire following earthquake",
+      "aal": 926082.4607961361,
+      "aep_100": 12529421.526160551
+    },
+    {
+      "factor": 1,
+      "peril": "Earthquake",
+      "aal": 4700385.463059071,
+      "aep_100": 54866524.55950906
+    },
+    {
+      "factor": 1,
+      "peril": "Flood",
+      "aal": 2489496.989648439,
+      "aep_100": 17463844.792029314
+    },
+    {
+      "factor": 1.25,
+      "peril": "Wildfire",
+      "aal": 7018106.661967182,
+      "aep_100": 44448691.54827791
+    },
+    {
+      "factor": 1.25,
+      "peril": "Fire following earthquake",
+      "aal": 1157603.0759951703,
+      "aep_100": 15661776.90770069
+    },
+    {
+      "factor": 1.25,
+      "peril": "Earthquake",
+      "aal": 5875481.828823839,
+      "aep_100": 68583155.69938631
+    },
+    {
+      "factor": 1.25,
+      "peril": "Flood",
+      "aal": 3111871.2370605483,
+      "aep_100": 21829805.99003664
+    },
+    {
+      "factor": 1.5,
+      "peril": "Wildfire",
+      "aal": 8421727.994360616,
+      "aep_100": 53338429.857933484
+    },
+    {
+      "factor": 1.5,
+      "peril": "Fire following earthquake",
+      "aal": 1389123.6911942041,
+      "aep_100": 18794132.28924083
+    },
+    {
+      "factor": 1.5,
+      "peril": "Earthquake",
+      "aal": 7050578.194588608,
+      "aep_100": 82299786.83926359
+    },
+    {
+      "factor": 1.5,
+      "peril": "Flood",
+      "aal": 3734245.4844726576,
+      "aep_100": 26195767.18804397
+    }
+  ],
+  "curves": [
+    {
+      "attachment": 0,
+      "return_period": 2,
+      "gross_aep": 9457189.045681722,
+      "gross_oep": 5533667.504480595,
+      "net_aep": 9457189.045681722
+    },
+    {
+      "attachment": 0,
+      "return_period": 5,
+      "gross_aep": 21952106.10452937,
+      "gross_oep": 12479592.660356542,
+      "net_aep": 21952106.10452937
+    },
+    {
+      "attachment": 0,
+      "return_period": 10,
+      "gross_aep": 31361513.013988517,
+      "gross_oep": 18778891.38416622,
+      "net_aep": 31361513.013988517
+    },
+    {
+      "attachment": 0,
+      "return_period": 20,
+      "gross_aep": 41132616.12340441,
+      "gross_oep": 26369604.701736797,
+      "net_aep": 41132616.12340441
+    },
+    {
+      "attachment": 0,
+      "return_period": 50,
+      "gross_aep": 56885671.93126427,
+      "gross_oep": 38800647.446019016,
+      "net_aep": 56885671.93126427
+    },
+    {
+      "attachment": 0,
+      "return_period": 100,
+      "gross_aep": 70939658.08383542,
+      "gross_oep": 51546114.71697507,
+      "net_aep": 70939658.08383542
+    },
+    {
+      "attachment": 0,
+      "return_period": 200,
+      "gross_aep": 86952893.8179152,
+      "gross_oep": 64909068.86739201,
+      "net_aep": 86952893.8179152
+    },
+    {
+      "attachment": 0,
+      "return_period": 500,
+      "gross_aep": 109517652.70817688,
+      "gross_oep": 89817056.29916897,
+      "net_aep": 109517652.70817688
+    },
+    {
+      "attachment": 10000000.0,
+      "return_period": 2,
+      "gross_aep": 9457189.045681722,
+      "gross_oep": 5533667.504480595,
+      "net_aep": 9457189.045681722
+    },
+    {
+      "attachment": 10000000.0,
+      "return_period": 5,
+      "gross_aep": 21952106.10452937,
+      "gross_oep": 12479592.660356542,
+      "net_aep": 18053813.022944085
+    },
+    {
+      "attachment": 10000000.0,
+      "return_period": 10,
+      "gross_aep": 31361513.013988517,
+      "gross_oep": 18778891.38416622,
+      "net_aep": 24051590.45665376
+    },
+    {
+      "attachment": 10000000.0,
+      "return_period": 20,
+      "gross_aep": 41132616.12340441,
+      "gross_oep": 26369604.701736797,
+      "net_aep": 29776257.27279776
+    },
+    {
+      "attachment": 10000000.0,
+      "return_period": 50,
+      "gross_aep": 56885671.93126427,
+      "gross_oep": 38800647.446019016,
+      "net_aep": 38797195.006059416
+    },
+    {
+      "attachment": 10000000.0,
+      "return_period": 100,
+      "gross_aep": 70939658.08383542,
+      "gross_oep": 51546114.71697507,
+      "net_aep": 47896605.830921546
+    },
+    {
+      "attachment": 10000000.0,
+      "return_period": 200,
+      "gross_aep": 86952893.8179152,
+      "gross_oep": 64909068.86739201,
+      "net_aep": 61726352.58884384
+    },
+    {
+      "attachment": 10000000.0,
+      "return_period": 500,
+      "gross_aep": 109517652.70817688,
+      "gross_oep": 89817056.29916897,
+      "net_aep": 85189605.51798284
+    }
+  ],
+  "base": {
+    "factor": 1,
+    "attachment": 10000000.0,
+    "limit": 20000000.0,
+    "ceded_premium": 4000000.0,
+    "aal": 13730450.243077392,
+    "aal_mc_se": 107356.18703695814,
+    "expected_recovery": 2369382.365570265,
+    "illustrative_ncor": 1630617.6344297351,
+    "retained_aal": 11361067.877507126,
+    "gross_aep_100": 70939658.08383542,
+    "gross_oep_100": 51546114.71697507,
+    "net_aep_100": 47896605.830921546,
+    "indicated_premium": 37871450.90022782,
+    "earned_premium": 11380063.71,
+    "rate_change": 2.327876878839356
+  },
+  "qa": {
+    "raw row count": true,
+    "quarantine count": true,
+    "clean unique keys": true,
+    "clean count": true,
+    "chronological split": true,
+    "positive exposure": true,
+    "claim and loss nonnegative": true,
+    "zero claims zero loss": true,
+    "holdout region totals": true,
+    "calibration totals": true,
+    "gross less recovery equals net": true,
+    "annual recovery cap": true,
+    "nonnegative net": true,
+    "trial count": true,
+    "event gross nonnegative": true,
+    "event and annual totals reconcile": true,
+    "rate bridge 0.8/0": true,
+    "rate bridge 0.8/5000000.0": true,
+    "rate bridge 0.8/10000000.0": true,
+    "rate bridge 0.8/20000000.0": true,
+    "rate bridge 1/0": true,
+    "rate bridge 1/5000000.0": true,
+    "rate bridge 1/10000000.0": true,
+    "rate bridge 1/20000000.0": true,
+    "rate bridge 1.25/0": true,
+    "rate bridge 1.25/5000000.0": true,
+    "rate bridge 1.25/10000000.0": true,
+    "rate bridge 1.25/20000000.0": true,
+    "rate bridge 1.5/0": true,
+    "rate bridge 1.5/5000000.0": true,
+    "rate bridge 1.5/10000000.0": true,
+    "rate bridge 1.5/20000000.0": true,
+    "base AEP at least OEP": true,
+    "no reinsurance recovery": true
+  }
+}
