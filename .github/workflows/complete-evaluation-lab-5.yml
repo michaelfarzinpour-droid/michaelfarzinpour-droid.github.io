@@ -1,0 +1,37 @@
+name: Complete evaluation lab 5.0 publication
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'adult-technology-workforce-evaluation-lab-5/.publication-transfer/ready.json'
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and restore original files
+        run: |
+          python - <<'PY'
+          import pathlib, json, base64, hashlib, zipfile, io
+          root = pathlib.Path('adult-technology-workforce-evaluation-lab-5')
+          transfer = root / '.publication-transfer'
+          metadata = json.loads((transfer / 'ready.json').read_text())
+          data = base64.b64decode(''.join((transfer / f'part-{i:03d}.txt').read_text().strip() for i in range(metadata['parts'])), validate=True)
+          assert hashlib.sha256(data).hexdigest() == metadata['archive_sha256']
+          allowed = {'data/browser_data.js','data/crm_quarantine_pass.csv','data/crm_staging.csv','data/followups.csv','data/learners.csv','data/synthetic_crm.sqlite','data/tableau_learner_12m.csv','data/tableau_longitudinal.csv'}
+          with zipfile.ZipFile(io.BytesIO(data)) as z:
+              assert set(z.namelist()) == allowed
+              assert z.testzip() is None
+              for name in z.namelist():
+                  blob = z.read(name)
+                  assert hashlib.sha256(blob).hexdigest() == metadata['files'][name]
+                  (root / name).write_bytes(blob)
+          print('All eight original files restored and SHA-256 verified.')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add adult-technology-workforce-evaluation-lab-5/data
+          git commit -m 'Restore and verify original Version 5.0 datasets'
+          git push origin main
