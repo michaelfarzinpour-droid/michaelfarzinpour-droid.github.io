@@ -25,11 +25,11 @@ jobs:
           make -j2
           make install
           echo "LD_LIBRARY_PATH=/tmp/sqlite-original/lib" >> "$GITHUB_ENV"
-      - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 scikit-learn==1.8.0
+      - run: pip install numpy==2.3.5 pandas==2.2.3
       - name: Reproduce and verify database
         run: |
           python -c "import sqlite3; print(sqlite3.sqlite_version); assert sqlite3.sqlite_version == '3.46.1'"
-          python adult-technology-workforce-evaluation-lab-5/.publication-transfer/regenerate.py
+          python adult-technology-workforce-evaluation-lab-5/.publication-transfer/rebuild_sqlite.py
           echo '9a54c1d90855f7e91d3d6394922fbe97141b6336b47c4af47335947ff777346b  adult-technology-workforce-evaluation-lab-5/data/synthetic_crm.sqlite' | sha256sum -c -
       - name: Commit only verified SQLite database
         run: |
