@@ -1,1 +1,1 @@
-Run database-only CSV reconstruction with strict original SHA-256 verification.
+Restore via Debian 13 packaged SQLite, matching verified local environment; SHA-256 required.
