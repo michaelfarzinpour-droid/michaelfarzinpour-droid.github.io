@@ -1,0 +1,11 @@
+policy_year_id,year,region,exposure,insured_value,hazard,mitigation,building_age,deductible,noncat_claim_count,noncat_paid_loss,earned_premium,reason
+P000000,2022,Coastal urban,-1.0,639730.25,0.14197,0,2,5000,0,0.0,1417.27,exposure
+P000001,2022,Foothill,0.9271,0.0,0.69417,1,76,1000,0,0.0,1997.05,insured_value
+P000002,2022,Foothill,0.6754,457392.64,0.63628,0,26,1000,-1,0.0,1493.89,claim_count
+P000003,2022,Southern inland,0.6662,954268.35,0.35119,0,25,1000,1,19469.04,-10.0,premium
+P000004,2022,Coastal urban,0.7909,408261.57,1.5,0,45,2500,0,0.0,1295.38,hazard
+P000005,2022,UNKNOWN,0.6534,523518.17,0.71058,0,47,1000,0,0.0,1534.55,region
+P000006,2022,Inland urban,0.9933,419730.5,0.57734,0,10,2500,0,-50.0,2104.01,loss
+P000007,2022,Inland urban,0.7993,1199823.5,0.0,2,39,1000,0,0.0,1782.3,mitigation
+P000008,2022,Inland urban,0.7905,597808.99,0.23508,1,12,5000,0,0.0,1463.32,duplicate
+P000009,2022,Mountain,0.8941,459166.03,0.63262,0,65,5000,0,0.0,1976.1,duplicate
