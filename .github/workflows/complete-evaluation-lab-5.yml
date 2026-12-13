@@ -9,29 +9,20 @@ permissions:
 jobs:
   restore:
     runs-on: ubuntu-24.04
-    env:
-      OPENBLAS_NUM_THREADS: '1'
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - name: Install exact original SQLite library
+      - name: Reproduce database in original Debian 13 environment
         run: |
-          curl --fail --silent --show-error --location https://www.sqlite.org/2024/sqlite-autoconf-3460100.tar.gz -o /tmp/sqlite.tar.gz
-          tar -xzf /tmp/sqlite.tar.gz -C /tmp
-          cd /tmp/sqlite-autoconf-3460100
-          ./configure --prefix=/tmp/sqlite-original --disable-static
-          make -j2
-          make install
-          echo "LD_LIBRARY_PATH=/tmp/sqlite-original/lib" >> "$GITHUB_ENV"
-      - run: pip install numpy==2.3.5 pandas==2.2.3
-      - name: Reproduce and verify database
-        run: |
-          python -c "import sqlite3; print(sqlite3.sqlite_version); assert sqlite3.sqlite_version == '3.46.1'"
-          python adult-technology-workforce-evaluation-lab-5/.publication-transfer/rebuild_sqlite.py
+          docker run --rm -v "$PWD:/work" -w /work debian:13-slim sh -ec '
+            apt-get update -qq
+            apt-get install -y -qq python3 python3-venv libsqlite3-0
+            python3 -m venv /tmp/lab-env
+            /tmp/lab-env/bin/pip install numpy==2.3.5 pandas==2.2.3
+            /tmp/lab-env/bin/python -c "import sqlite3; print(sqlite3.sqlite_version); assert sqlite3.sqlite_version == \"3.46.1\""
+            /tmp/lab-env/bin/python adult-technology-workforce-evaluation-lab-5/.publication-transfer/rebuild_sqlite.py
+          '
           echo '9a54c1d90855f7e91d3d6394922fbe97141b6336b47c4af47335947ff777346b  adult-technology-workforce-evaluation-lab-5/data/synthetic_crm.sqlite' | sha256sum -c -
-      - name: Commit only verified SQLite database
+      - name: Commit only byte-identical database
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
