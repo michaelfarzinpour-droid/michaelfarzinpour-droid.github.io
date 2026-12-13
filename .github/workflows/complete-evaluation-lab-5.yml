@@ -8,14 +8,14 @@ permissions:
   contents: write
 jobs:
   restore:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       OPENBLAS_NUM_THREADS: '1'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.13.5'
+          python-version: '3.11'
       - name: Install exact original SQLite library
         run: |
           curl --fail --silent --show-error --location https://www.sqlite.org/2024/sqlite-autoconf-3460100.tar.gz -o /tmp/sqlite.tar.gz
