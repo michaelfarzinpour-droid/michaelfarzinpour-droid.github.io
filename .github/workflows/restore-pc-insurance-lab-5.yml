@@ -1,0 +1,65 @@
+name: Restore P&C insurance lab 5.0 datasets
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/restore-pc-insurance-lab-5.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: restore-pc-insurance-lab-5
+  cancel-in-progress: false
+jobs:
+  restore:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - name: Install reproducible dependencies
+        run: python -m pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 scikit-learn==1.8.0 joblib==1.5.3 threadpoolctl==3.6.0
+      - name: Rebuild in temporary directory and verify original hashes
+        shell: bash
+        run: |
+          set -euo pipefail
+          rebuild="$(mktemp -d)"
+          mkdir -p "$rebuild/src"
+          cp pc-insurance-lab-5/src/run_lab.py "$rebuild/src/"
+          python "$rebuild/src/run_lab.py"
+          cd "$rebuild"
+          cat > expected.sha256 <<'EOF'
+          82d74676cc06929eb0d67e5179b22be0db72f85058213090486dd002993c1755  data/policy_year_raw.csv
+          f6c8cddd02dd1a2911513bfadda88492e537ba748e908c04507cf557482c294f  data/policy_year_clean.csv
+          7ce4a98f2f883c288e2d1668073bc235af889b68aab606b8e77b744d0b2fc8c0  data/synthetic_event_catalog.csv
+          58551bed1b15f2e5e4702cd75c7957695e175490048b545eda93b0cb88997d8e  results/annual_trials_base.csv
+          3ecbce625f0a45338aeb0d2245ac8d865fdac44edeb951717a473c54dd381d1c  results/holdout_predictions.csv
+          52240cd043ed164cf4b3fbbb409cfea28d92e390d986e20bd500ec32034f81d3  results/review.sqlite
+          EOF
+          sha256sum -c expected.sha256
+          while read -r hash file; do
+            target="$GITHUB_WORKSPACE/pc-insurance-lab-5/$file"
+            if [ -e "$target" ]; then
+              test "$(sha256sum "$target" | cut -d ' ' -f 1)" = "$hash"
+            else
+              cp "$file" "$target"
+            fi
+          done < expected.sha256
+      - name: Commit only verified original datasets
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add pc-insurance-lab-5/data/policy_year_raw.csv pc-insurance-lab-5/data/policy_year_clean.csv pc-insurance-lab-5/data/synthetic_event_catalog.csv pc-insurance-lab-5/results/annual_trials_base.csv pc-insurance-lab-5/results/holdout_predictions.csv pc-insurance-lab-5/results/review.sqlite
+          if git diff --cached --quiet; then
+            echo 'All six files already present.'
+          else
+            git commit -m 'Restore six SHA-256 verified Lab 5.0 datasets'
+            git push origin HEAD:main
+          fi
