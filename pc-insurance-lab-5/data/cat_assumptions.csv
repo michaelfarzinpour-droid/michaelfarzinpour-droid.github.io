@@ -1,0 +1,5 @@
+peril,base_events_per_region_year,base_damage_fraction
+Wildfire,0.19,0.012
+Fire following earthquake,0.045,0.008
+Earthquake,0.055,0.03
+Flood,0.16,0.006
