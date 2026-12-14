@@ -1,0 +1,22 @@
+PASS: 16 modules, 48 valid questions, 32 draft/revision pairs
+PASS: 6 named cases and all module case references resolve
+PASS: 8 rubric weights each sum to 100
+PASS: 12 simulated excerpts with 72 paired ratings
+PASS: 15 weeks; 3 demonstrations each covering 20 minutes
+PASS: PowerPoint package contains 75 slides
+PASS: Overview renders
+PASS: All 16 modules and 48 correct feedback paths tested
+PASS: Draft and reflection persist across modules
+PASS: All 12 calibration selections and weighted scoring verified
+PASS: All eight rubric tables render
+PASS: Analytics match independent calculations
+PASS: Export contains saved practice, drafts and all ratings
+PASS: Reset clears local practice
+PASS: Six business case panels render
+PASS: Three teaching demos render
+PASS: Mobile module fits viewport
+PASS: No browser JavaScript errors
+
+18 checks passed. Synthetic rating exact agreement 83.3%; mean absolute difference 3.3 percentage points.
+Chromium via injected HTML only; file and HTTPS navigation blocked by policy, so persistence across reload (export download itself passed). No formal accessibility, other browser, classroom, or external reference-link validation. All 75 slides rendered to PDF; slides 1 and 54 visually inspected. Extracted text block bounds checked on every page; 0 pages had out-of-page text blocks. Full slide-by-slide visual inspection not performed.
+
