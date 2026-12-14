@@ -1,0 +1,3 @@
+evidence_id,cohort,assigned_customers,completed_customers,ticket_events,recorded_cost_usd,assignment_method
+E1,pilot,100,78,30,4800,self-selected
+E2,comparison,100,60,40,,self-selected
