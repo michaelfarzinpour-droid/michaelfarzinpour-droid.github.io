@@ -1,0 +1,73 @@
+portfolio_id,fictional_case,criterion,weight,anchor_rating_pct,second_rater_pct
+S01,Northstar,Audience and purpose,20,40,40
+S01,Northstar,Organization and genre,20,40,60
+S01,Northstar,Evidence and interpretation,25,40,40
+S01,Northstar,Reasoning and recommendation,15,40,40
+S01,Northstar,"Style, mechanics and accessibility",10,60,60
+S01,Northstar,Revision and integrity,10,40,40
+S02,Northstar,Audience and purpose,20,60,60
+S02,Northstar,Organization and genre,20,60,60
+S02,Northstar,Evidence and interpretation,25,60,40
+S02,Northstar,Reasoning and recommendation,15,40,40
+S02,Northstar,"Style, mechanics and accessibility",10,60,60
+S02,Northstar,Revision and integrity,10,60,60
+S03,Northstar,Audience and purpose,20,80,80
+S03,Northstar,Organization and genre,20,80,80
+S03,Northstar,Evidence and interpretation,25,80,80
+S03,Northstar,Reasoning and recommendation,15,60,80
+S03,Northstar,"Style, mechanics and accessibility",10,80,80
+S03,Northstar,Revision and integrity,10,80,80
+S04,Northstar,Audience and purpose,20,100,100
+S04,Northstar,Organization and genre,20,80,80
+S04,Northstar,Evidence and interpretation,25,100,100
+S04,Northstar,Reasoning and recommendation,15,80,80
+S04,Northstar,"Style, mechanics and accessibility",10,100,80
+S04,Northstar,Revision and integrity,10,80,80
+S05,Harborline,Audience and purpose,20,40,40
+S05,Harborline,Organization and genre,20,40,40
+S05,Harborline,Evidence and interpretation,25,40,40
+S05,Harborline,Reasoning and recommendation,15,40,40
+S05,Harborline,"Style, mechanics and accessibility",10,60,60
+S05,Harborline,Revision and integrity,10,40,60
+S06,Harborline,Audience and purpose,20,60,40
+S06,Harborline,Organization and genre,20,60,60
+S06,Harborline,Evidence and interpretation,25,60,60
+S06,Harborline,Reasoning and recommendation,15,40,40
+S06,Harborline,"Style, mechanics and accessibility",10,60,60
+S06,Harborline,Revision and integrity,10,60,60
+S07,Meridian,Audience and purpose,20,80,80
+S07,Meridian,Organization and genre,20,80,100
+S07,Meridian,Evidence and interpretation,25,80,80
+S07,Meridian,Reasoning and recommendation,15,60,60
+S07,Meridian,"Style, mechanics and accessibility",10,80,80
+S07,Meridian,Revision and integrity,10,80,80
+S08,Cedarworks,Audience and purpose,20,60,60
+S08,Cedarworks,Organization and genre,20,60,60
+S08,Cedarworks,Evidence and interpretation,25,60,40
+S08,Cedarworks,Reasoning and recommendation,15,40,40
+S08,Cedarworks,"Style, mechanics and accessibility",10,60,60
+S08,Cedarworks,Revision and integrity,10,60,60
+S09,Clearwater,Audience and purpose,20,80,80
+S09,Clearwater,Organization and genre,20,80,80
+S09,Clearwater,Evidence and interpretation,25,80,80
+S09,Clearwater,Reasoning and recommendation,15,60,80
+S09,Clearwater,"Style, mechanics and accessibility",10,80,80
+S09,Clearwater,Revision and integrity,10,80,80
+S10,Juniper,Audience and purpose,20,40,40
+S10,Juniper,Organization and genre,20,40,40
+S10,Juniper,Evidence and interpretation,25,40,40
+S10,Juniper,Reasoning and recommendation,15,40,40
+S10,Juniper,"Style, mechanics and accessibility",10,60,40
+S10,Juniper,Revision and integrity,10,40,40
+S11,Cedarworks,Audience and purpose,20,100,100
+S11,Cedarworks,Organization and genre,20,80,80
+S11,Cedarworks,Evidence and interpretation,25,100,100
+S11,Cedarworks,Reasoning and recommendation,15,80,80
+S11,Cedarworks,"Style, mechanics and accessibility",10,100,100
+S11,Cedarworks,Revision and integrity,10,80,100
+S12,Northstar,Audience and purpose,20,100,80
+S12,Northstar,Organization and genre,20,80,80
+S12,Northstar,Evidence and interpretation,25,100,100
+S12,Northstar,Reasoning and recommendation,15,80,80
+S12,Northstar,"Style, mechanics and accessibility",10,100,100
+S12,Northstar,Revision and integrity,10,80,80
