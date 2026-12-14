@@ -1299,66 +1299,66 @@
           "name": "Audience and purpose",
           "weight": 20,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Explicit decision, appropriate register and reader needs; major revision needed.",
-            "60": "Partially meets target: Explicit decision, appropriate register and reader needs; an important element is missing or unclear.",
+            "100": "Explicit decision, appropriate register and reader needs",
             "80": "Mostly meets target: Explicit decision, appropriate register and reader needs; one minor omission.",
-            "100": "Explicit decision, appropriate register and reader needs"
+            "60": "Partially meets target: Explicit decision, appropriate register and reader needs; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Explicit decision, appropriate register and reader needs; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Organization and genre",
           "weight": 20,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Decision first; coherent sections; genre conventions; major revision needed.",
-            "60": "Partially meets target: Decision first; coherent sections; genre conventions; an important element is missing or unclear.",
+            "100": "Decision first; coherent sections; genre conventions",
             "80": "Mostly meets target: Decision first; coherent sections; genre conventions; one minor omission.",
-            "100": "Decision first; coherent sections; genre conventions"
+            "60": "Partially meets target: Decision first; coherent sections; genre conventions; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Decision first; coherent sections; genre conventions; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Evidence and interpretation",
           "weight": 25,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Accurate numbers, traceable claims, limitations and alternatives; major revision needed.",
-            "60": "Partially meets target: Accurate numbers, traceable claims, limitations and alternatives; an important element is missing or unclear.",
+            "100": "Accurate numbers, traceable claims, limitations and alternatives",
             "80": "Mostly meets target: Accurate numbers, traceable claims, limitations and alternatives; one minor omission.",
-            "100": "Accurate numbers, traceable claims, limitations and alternatives"
+            "60": "Partially meets target: Accurate numbers, traceable claims, limitations and alternatives; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Accurate numbers, traceable claims, limitations and alternatives; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Reasoning and recommendation",
           "weight": 15,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Feasible action, trade-offs, counterargument and review gate; major revision needed.",
-            "60": "Partially meets target: Feasible action, trade-offs, counterargument and review gate; an important element is missing or unclear.",
+            "100": "Feasible action, trade-offs, counterargument and review gate",
             "80": "Mostly meets target: Feasible action, trade-offs, counterargument and review gate; one minor omission.",
-            "100": "Feasible action, trade-offs, counterargument and review gate"
+            "60": "Partially meets target: Feasible action, trade-offs, counterargument and review gate; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Feasible action, trade-offs, counterargument and review gate; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Style, mechanics and accessibility",
           "weight": 10,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Clear, concise, readable and inclusive; accessible labels; major revision needed.",
-            "60": "Partially meets target: Clear, concise, readable and inclusive; accessible labels; an important element is missing or unclear.",
+            "100": "Clear, concise, readable and inclusive; accessible labels",
             "80": "Mostly meets target: Clear, concise, readable and inclusive; accessible labels; one minor omission.",
-            "100": "Clear, concise, readable and inclusive; accessible labels"
+            "60": "Partially meets target: Clear, concise, readable and inclusive; accessible labels; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Clear, concise, readable and inclusive; accessible labels; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Revision and integrity",
           "weight": 10,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Documented substantive revision, traceable sources and AI disclosure; major revision needed.",
-            "60": "Partially meets target: Documented substantive revision, traceable sources and AI disclosure; an important element is missing or unclear.",
+            "100": "Documented substantive revision, traceable sources and AI disclosure",
             "80": "Mostly meets target: Documented substantive revision, traceable sources and AI disclosure; one minor omission.",
-            "100": "Documented substantive revision, traceable sources and AI disclosure"
+            "60": "Partially meets target: Documented substantive revision, traceable sources and AI disclosure; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Documented substantive revision, traceable sources and AI disclosure; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         }
       ]
@@ -1370,44 +1370,44 @@
           "name": "Action and subject",
           "weight": 30,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Specific action and deadline are visible in subject/opening; major revision needed.",
-            "60": "Partially meets target: Specific action and deadline are visible in subject/opening; an important element is missing or unclear.",
+            "100": "Specific action and deadline are visible in subject/opening",
             "80": "Mostly meets target: Specific action and deadline are visible in subject/opening; one minor omission.",
-            "100": "Specific action and deadline are visible in subject/opening"
+            "60": "Partially meets target: Specific action and deadline are visible in subject/opening; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Specific action and deadline are visible in subject/opening; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Audience and tone",
           "weight": 25,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Register fits relationship and respects constraints; major revision needed.",
-            "60": "Partially meets target: Register fits relationship and respects constraints; an important element is missing or unclear.",
+            "100": "Register fits relationship and respects constraints",
             "80": "Mostly meets target: Register fits relationship and respects constraints; one minor omission.",
-            "100": "Register fits relationship and respects constraints"
+            "60": "Partially meets target: Register fits relationship and respects constraints; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Register fits relationship and respects constraints; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Context and accuracy",
           "weight": 25,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Status and relevant details are correct; major revision needed.",
-            "60": "Partially meets target: Status and relevant details are correct; an important element is missing or unclear.",
+            "100": "Status and relevant details are correct",
             "80": "Mostly meets target: Status and relevant details are correct; one minor omission.",
-            "100": "Status and relevant details are correct"
+            "60": "Partially meets target: Status and relevant details are correct; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Status and relevant details are correct; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Concision and mechanics",
           "weight": 20,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Readable, concise and correct; major revision needed.",
-            "60": "Partially meets target: Readable, concise and correct; an important element is missing or unclear.",
+            "100": "Readable, concise and correct",
             "80": "Mostly meets target: Readable, concise and correct; one minor omission.",
-            "100": "Readable, concise and correct"
+            "60": "Partially meets target: Readable, concise and correct; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Readable, concise and correct; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         }
       ]
@@ -1419,44 +1419,44 @@
           "name": "Decision and genre",
           "weight": 25,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Decision first with useful headings; major revision needed.",
-            "60": "Partially meets target: Decision first with useful headings; an important element is missing or unclear.",
+            "100": "Decision first with useful headings",
             "80": "Mostly meets target: Decision first with useful headings; one minor omission.",
-            "100": "Decision first with useful headings"
+            "60": "Partially meets target: Decision first with useful headings; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Decision first with useful headings; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Evidence",
           "weight": 30,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Traceable evidence and material limitations; major revision needed.",
-            "60": "Partially meets target: Traceable evidence and material limitations; an important element is missing or unclear.",
+            "100": "Traceable evidence and material limitations",
             "80": "Mostly meets target: Traceable evidence and material limitations; one minor omission.",
-            "100": "Traceable evidence and material limitations"
+            "60": "Partially meets target: Traceable evidence and material limitations; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Traceable evidence and material limitations; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Options and reasoning",
           "weight": 30,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Alternatives and trade-offs support recommendation; major revision needed.",
-            "60": "Partially meets target: Alternatives and trade-offs support recommendation; an important element is missing or unclear.",
+            "100": "Alternatives and trade-offs support recommendation",
             "80": "Mostly meets target: Alternatives and trade-offs support recommendation; one minor omission.",
-            "100": "Alternatives and trade-offs support recommendation"
+            "60": "Partially meets target: Alternatives and trade-offs support recommendation; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Alternatives and trade-offs support recommendation; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Style",
           "weight": 15,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Plain language and accessible formatting; major revision needed.",
-            "60": "Partially meets target: Plain language and accessible formatting; an important element is missing or unclear.",
+            "100": "Plain language and accessible formatting",
             "80": "Mostly meets target: Plain language and accessible formatting; one minor omission.",
-            "100": "Plain language and accessible formatting"
+            "60": "Partially meets target: Plain language and accessible formatting; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Plain language and accessible formatting; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         }
       ]
@@ -1468,44 +1468,44 @@
           "name": "Claim accuracy",
           "weight": 30,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Claims match units, denominators and sources; major revision needed.",
-            "60": "Partially meets target: Claims match units, denominators and sources; an important element is missing or unclear.",
+            "100": "Claims match units, denominators and sources",
             "80": "Mostly meets target: Claims match units, denominators and sources; one minor omission.",
-            "100": "Claims match units, denominators and sources"
+            "60": "Partially meets target: Claims match units, denominators and sources; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Claims match units, denominators and sources; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Limitations",
           "weight": 30,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Material design limits and uncertainty stated; major revision needed.",
-            "60": "Partially meets target: Material design limits and uncertainty stated; an important element is missing or unclear.",
+            "100": "Material design limits and uncertainty stated",
             "80": "Mostly meets target: Material design limits and uncertainty stated; one minor omission.",
-            "100": "Material design limits and uncertainty stated"
+            "60": "Partially meets target: Material design limits and uncertainty stated; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Material design limits and uncertainty stated; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Source ledger",
           "weight": 25,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Each factual claim traceable to a source; major revision needed.",
-            "60": "Partially meets target: Each factual claim traceable to a source; an important element is missing or unclear.",
+            "100": "Each factual claim traceable to a source",
             "80": "Mostly meets target: Each factual claim traceable to a source; one minor omission.",
-            "100": "Each factual claim traceable to a source"
+            "60": "Partially meets target: Each factual claim traceable to a source; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Each factual claim traceable to a source; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Presentation",
           "weight": 15,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Readable comparison and labels; major revision needed.",
-            "60": "Partially meets target: Readable comparison and labels; an important element is missing or unclear.",
+            "100": "Readable comparison and labels",
             "80": "Mostly meets target: Readable comparison and labels; one minor omission.",
-            "100": "Readable comparison and labels"
+            "60": "Partially meets target: Readable comparison and labels; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Readable comparison and labels; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         }
       ]
@@ -1517,44 +1517,44 @@
           "name": "Audience adaptation",
           "weight": 30,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Preferences requested without stereotypes; major revision needed.",
-            "60": "Partially meets target: Preferences requested without stereotypes; an important element is missing or unclear.",
+            "100": "Preferences requested without stereotypes",
             "80": "Mostly meets target: Preferences requested without stereotypes; one minor omission.",
-            "100": "Preferences requested without stereotypes"
+            "60": "Partially meets target: Preferences requested without stereotypes; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Preferences requested without stereotypes; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Clarity and logistics",
           "weight": 25,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Dates, time zones and actions unambiguous; major revision needed.",
-            "60": "Partially meets target: Dates, time zones and actions unambiguous; an important element is missing or unclear.",
+            "100": "Dates, time zones and actions unambiguous",
             "80": "Mostly meets target: Dates, time zones and actions unambiguous; one minor omission.",
-            "100": "Dates, time zones and actions unambiguous"
+            "60": "Partially meets target: Dates, time zones and actions unambiguous; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Dates, time zones and actions unambiguous; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Evidence and context",
           "weight": 25,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Comparisons qualified and relevant; major revision needed.",
-            "60": "Partially meets target: Comparisons qualified and relevant; an important element is missing or unclear.",
+            "100": "Comparisons qualified and relevant",
             "80": "Mostly meets target: Comparisons qualified and relevant; one minor omission.",
-            "100": "Comparisons qualified and relevant"
+            "60": "Partially meets target: Comparisons qualified and relevant; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Comparisons qualified and relevant; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Register and access",
           "weight": 20,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Inclusive plain language and translation options; major revision needed.",
-            "60": "Partially meets target: Inclusive plain language and translation options; an important element is missing or unclear.",
+            "100": "Inclusive plain language and translation options",
             "80": "Mostly meets target: Inclusive plain language and translation options; one minor omission.",
-            "100": "Inclusive plain language and translation options"
+            "60": "Partially meets target: Inclusive plain language and translation options; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Inclusive plain language and translation options; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         }
       ]
@@ -1566,44 +1566,44 @@
           "name": "Task sequencing",
           "weight": 30,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Steps ordered with entry and exit conditions; major revision needed.",
-            "60": "Partially meets target: Steps ordered with entry and exit conditions; an important element is missing or unclear.",
+            "100": "Steps ordered with entry and exit conditions",
             "80": "Mostly meets target: Steps ordered with entry and exit conditions; one minor omission.",
-            "100": "Steps ordered with entry and exit conditions"
+            "60": "Partially meets target: Steps ordered with entry and exit conditions; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Steps ordered with entry and exit conditions; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Data definitions",
           "weight": 25,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Fields, units and missing values specified; major revision needed.",
-            "60": "Partially meets target: Fields, units and missing values specified; an important element is missing or unclear.",
+            "100": "Fields, units and missing values specified",
             "80": "Mostly meets target: Fields, units and missing values specified; one minor omission.",
-            "100": "Fields, units and missing values specified"
+            "60": "Partially meets target: Fields, units and missing values specified; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Fields, units and missing values specified; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Usability",
           "weight": 25,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Testable instructions, exception and escalation path; major revision needed.",
-            "60": "Partially meets target: Testable instructions, exception and escalation path; an important element is missing or unclear.",
+            "100": "Testable instructions, exception and escalation path",
             "80": "Mostly meets target: Testable instructions, exception and escalation path; one minor omission.",
-            "100": "Testable instructions, exception and escalation path"
+            "60": "Partially meets target: Testable instructions, exception and escalation path; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Testable instructions, exception and escalation path; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Accessible presentation",
           "weight": 20,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Scannable headings and meaningful labels; major revision needed.",
-            "60": "Partially meets target: Scannable headings and meaningful labels; an important element is missing or unclear.",
+            "100": "Scannable headings and meaningful labels",
             "80": "Mostly meets target: Scannable headings and meaningful labels; one minor omission.",
-            "100": "Scannable headings and meaningful labels"
+            "60": "Partially meets target: Scannable headings and meaningful labels; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Scannable headings and meaningful labels; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         }
       ]
@@ -1615,44 +1615,44 @@
           "name": "Diagnosis",
           "weight": 25,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Identifies higher-order rhetorical concerns; major revision needed.",
-            "60": "Partially meets target: Identifies higher-order rhetorical concerns; an important element is missing or unclear.",
+            "100": "Identifies higher-order rhetorical concerns",
             "80": "Mostly meets target: Identifies higher-order rhetorical concerns; one minor omission.",
-            "100": "Identifies higher-order rhetorical concerns"
+            "60": "Partially meets target: Identifies higher-order rhetorical concerns; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Identifies higher-order rhetorical concerns; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Actionable feedback",
           "weight": 25,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Specific, respectful comments tied to criteria; major revision needed.",
-            "60": "Partially meets target: Specific, respectful comments tied to criteria; an important element is missing or unclear.",
+            "100": "Specific, respectful comments tied to criteria",
             "80": "Mostly meets target: Specific, respectful comments tied to criteria; one minor omission.",
-            "100": "Specific, respectful comments tied to criteria"
+            "60": "Partially meets target: Specific, respectful comments tied to criteria; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Specific, respectful comments tied to criteria; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Substantive revision",
           "weight": 30,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Revision improves evidence and organization; major revision needed.",
-            "60": "Partially meets target: Revision improves evidence and organization; an important element is missing or unclear.",
+            "100": "Revision improves evidence and organization",
             "80": "Mostly meets target: Revision improves evidence and organization; one minor omission.",
-            "100": "Revision improves evidence and organization"
+            "60": "Partially meets target: Revision improves evidence and organization; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Revision improves evidence and organization; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Reflection",
           "weight": 20,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Explains changes with concrete examples; major revision needed.",
-            "60": "Partially meets target: Explains changes with concrete examples; an important element is missing or unclear.",
+            "100": "Explains changes with concrete examples",
             "80": "Mostly meets target: Explains changes with concrete examples; one minor omission.",
-            "100": "Explains changes with concrete examples"
+            "60": "Partially meets target: Explains changes with concrete examples; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Explains changes with concrete examples; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         }
       ]
@@ -1664,44 +1664,44 @@
           "name": "Decision and audience",
           "weight": 25,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Opens with actionable decision; major revision needed.",
-            "60": "Partially meets target: Opens with actionable decision; an important element is missing or unclear.",
+            "100": "Opens with actionable decision",
             "80": "Mostly meets target: Opens with actionable decision; one minor omission.",
-            "100": "Opens with actionable decision"
+            "60": "Partially meets target: Opens with actionable decision; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Opens with actionable decision; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Evidence accuracy",
           "weight": 30,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Correct measures and limits stated orally; major revision needed.",
-            "60": "Partially meets target: Correct measures and limits stated orally; an important element is missing or unclear.",
+            "100": "Correct measures and limits stated orally",
             "80": "Mostly meets target: Correct measures and limits stated orally; one minor omission.",
-            "100": "Correct measures and limits stated orally"
+            "60": "Partially meets target: Correct measures and limits stated orally; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Correct measures and limits stated orally; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Delivery and timing",
           "weight": 20,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Clear structure within allotted time; major revision needed.",
-            "60": "Partially meets target: Clear structure within allotted time; an important element is missing or unclear.",
+            "100": "Clear structure within allotted time",
             "80": "Mostly meets target: Clear structure within allotted time; one minor omission.",
-            "100": "Clear structure within allotted time"
+            "60": "Partially meets target: Clear structure within allotted time; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Clear structure within allotted time; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         },
         {
           "name": "Questions and integrity",
           "weight": 25,
           "anchors": {
-            "0": "Not demonstrated in submitted work.",
-            "40": "Limited evidence of target: Responds accurately and admits unknowns; major revision needed.",
-            "60": "Partially meets target: Responds accurately and admits unknowns; an important element is missing or unclear.",
+            "100": "Responds accurately and admits unknowns",
             "80": "Mostly meets target: Responds accurately and admits unknowns; one minor omission.",
-            "100": "Responds accurately and admits unknowns"
+            "60": "Partially meets target: Responds accurately and admits unknowns; an important element is missing or unclear.",
+            "40": "Limited evidence of target: Responds accurately and admits unknowns; major revision needed.",
+            "0": "Not demonstrated in submitted work."
           }
         }
       ]
