@@ -1,0 +1,2 @@
+claim_id,claim,evidence_id_or_source_url,denominator_or_unit,limitation,verified_wording,verification_status
+C1,Completion difference,E1;E2,customers in each cohort,nonrandom groups,18 percentage points higher in pilot,verified against fictional case
