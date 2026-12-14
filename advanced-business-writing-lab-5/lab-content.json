@@ -1,0 +1,1821 @@
+{
+  "modules": [
+    {
+      "title": "Audience & rhetorical situation",
+      "outcome": "Identify the decision maker, purpose, constraints and secondary readers.",
+      "scenario": "The operations director needs a decision on whether to extend a fictional onboarding pilot; finance needs costs and support needs staffing implications.",
+      "draft": "Our onboarding initiative has demonstrated many positive attributes, and the findings are presented below for your consideration.",
+      "revision": "Please approve a four-week extension of the onboarding pilot, capped at $6,000, so we can test whether completion improves across a broader customer group. Finance should confirm the cap before launch.",
+      "annotation": "Names a reader action, spending limit, duration and reason. Separates decision maker from secondary reviewer.",
+      "assignment": "Write a 100–150-word audience brief for the director, finance and customer support. Identify one question each reader must answer.",
+      "questions": [
+        [
+          "Which opening serves the director best?",
+          [
+            "A history of the project",
+            "A bounded decision request and rationale",
+            "A detailed methods appendix"
+          ],
+          1,
+          "Put the requested decision first; background belongs where it helps the decision."
+        ],
+        [
+          "What should change for the finance reader?",
+          [
+            "Add an unsupported ROI forecast",
+            "Remove all limitations",
+            "Specify the cost cap and what it includes"
+          ],
+          2,
+          "Finance needs assumptions and cost exposure, not a stronger claim."
+        ],
+        [
+          "What is the secondary audience’s role?",
+          [
+            "Ignore all other readers",
+            "Confirm feasibility and constraints",
+            "Approve without authority"
+          ],
+          1,
+          "Secondary readers provide operational or financial checks."
+        ]
+      ],
+      "case": "Northstar",
+      "sample2": [
+        "Finance will like this project.",
+        "Finance needs a spending cap, cost assumptions and an approval decision; support needs a staffing plan.",
+        "Identify reader-specific needs rather than predicting agreement."
+      ]
+    },
+    {
+      "title": "Professional email & correspondence",
+      "outcome": "Write concise, actionable workplace emails with a clear subject and courteous tone.",
+      "scenario": "Customer support must confirm capacity for a potential pilot extension by Friday. No extension has been approved.",
+      "draft": "Subject: Update\nHi, just checking if you have any thoughts on the onboarding project. We need to move forward soon. Thanks.",
+      "revision": "Subject: Support capacity for proposed pilot extension — reply Friday\nHi Jordan,\nCould you confirm by Friday whether your team can cover two additional training sessions next month? The extension is still pending approval, so please flag staffing constraints rather than reserve time yet.\nThank you,\nPilot team",
+      "annotation": "Specific subject, one actionable request, deadline, and approval status. Avoids implying authority not yet granted.",
+      "assignment": "Draft a 120–180-word email to support and a 60-word follow-up if there is no reply.",
+      "questions": [
+        [
+          "What belongs in the subject line?",
+          [
+            "The requested action and deadline",
+            "Urgent!!!",
+            "An entire project history"
+          ],
+          0,
+          "A reader can triage the message without opening it."
+        ],
+        [
+          "How should you refer to the extension?",
+          [
+            "As confirmed",
+            "As pending approval",
+            "As guaranteed by finance"
+          ],
+          1,
+          "Do not turn a proposal into an authorization."
+        ],
+        [
+          "What makes a follow-up useful?",
+          [
+            "Repeat urgency only",
+            "Add unrelated history",
+            "Restate the action and invite a constraint"
+          ],
+          2,
+          "A concise follow-up helps the recipient act."
+        ]
+      ],
+      "case": "Northstar",
+      "sample2": [
+        "Can you do this ASAP?",
+        "Please confirm availability for two sessions by Friday; if staffing is limited, suggest another date.",
+        "Specify an action, deadline and fallback."
+      ]
+    },
+    {
+      "title": "Memo structure & plain language",
+      "outcome": "Organize a decision memo around purpose, evidence, options and next steps.",
+      "scenario": "The director has five minutes before a meeting. The case evidence includes only two nonrandom cohorts.",
+      "draft": "The operationalization of the onboarding intervention was associated with an optimization of user engagement outcomes, which warrants robust scaling.",
+      "revision": "Decision requested: extend the pilot for four weeks, rather than roll it out company-wide. Completion was 78% in the pilot group and 60% in the comparison group; the groups were not randomly assigned. A limited extension would test whether the pattern recurs before a larger commitment.",
+      "annotation": "Replaces jargon with a clear decision and concrete outcome. Identifies the comparison and preserves the design limitation.",
+      "assignment": "Write a 250–350-word memo with To, From, Date, Subject, decision, evidence, alternatives and next steps.",
+      "questions": [
+        [
+          "What is the best heading for the first section?",
+          [
+            "Introduction and general observations",
+            "Decision requested",
+            "Miscellaneous information"
+          ],
+          1,
+          "A decision-oriented heading helps a time-constrained reader."
+        ],
+        [
+          "Which phrase best replaces “optimization of user engagement outcomes”?",
+          [
+            "Revolutionized outcomes",
+            "Synergized engagement",
+            "Higher onboarding completion"
+          ],
+          2,
+          "Name the measured outcome, not a broader construct."
+        ],
+        [
+          "Where should detailed method notes go?",
+          [
+            "After the decision and essential evidence",
+            "Before the subject line",
+            "Omit them entirely"
+          ],
+          0,
+          "Layer detail for reader needs."
+        ]
+      ],
+      "case": "Northstar",
+      "sample2": [
+        "In conclusion, we may perhaps want to consider an extension.",
+        "Decision requested: authorize planning for a four-week extension, subject to finance and support review.",
+        "Put the decision first and clarify approval status."
+      ]
+    },
+    {
+      "title": "Evidence & business research",
+      "outcome": "Distinguish measured results, inference and unsupported causal claims; maintain a source ledger.",
+      "scenario": "The pilot completed onboarding for 78 of 100 customers; the comparison completed it for 60 of 100. Groups were self-selected and support-ticket counts were events, not unique customers.",
+      "draft": "The pilot caused an 18% rise in customer success and reduced customer problems by 25%.",
+      "revision": "Onboarding completion was 18 percentage points higher in the pilot group (78% versus 60%). Support-ticket counts were 30 versus 40 per 100 customers. Neither comparison isolates the effect of the pilot because assignment was not random.",
+      "annotation": "Corrects percent versus percentage points; specifies denominators and measured constructs. Removes causation and distinguishes events from people.",
+      "assignment": "Create a five-row claim ledger: claim, evidence ID, denominator, limitation, wording. Rewrite two misleading claims.",
+      "questions": [
+        [
+          "How large is the absolute completion difference?",
+          [
+            "18 percentage points",
+            "18% relative increase",
+            "30 percentage points"
+          ],
+          0,
+          "78% minus 60% is 18 percentage points; relative increase is 30%."
+        ],
+        [
+          "Can these cohorts establish causality?",
+          [
+            "Yes, because n=200",
+            "Yes, because the difference is positive",
+            "No, because selection and other differences may explain the pattern"
+          ],
+          2,
+          "Sample size does not eliminate confounding."
+        ],
+        [
+          "What is the relative completion difference?",
+          [
+            "18%",
+            "30%",
+            "78%"
+          ],
+          1,
+          "(78−60)/60 = 30%; this is descriptive."
+        ]
+      ],
+      "case": "Northstar",
+      "sample2": [
+        "Tickets declined by ten customers.",
+        "The pilot recorded ten fewer ticket events; repeated contacts may occur.",
+        "Avoid changing events into people."
+      ]
+    },
+    {
+      "title": "Persuasion & decision recommendations",
+      "outcome": "Construct a defensible recommendation using evidence, counterarguments and a proportionate request.",
+      "scenario": "Finance asks whether the company should expand immediately. Extension costs $6,000; the larger rollout has no verified cost estimate.",
+      "draft": "We should scale immediately because the pilot was a success and waiting would be irresponsible.",
+      "revision": "I recommend a limited extension with a $6,000 cap. The completion difference is encouraging, but selection bias and unmeasured implementation costs make a full rollout premature. An extension would let the team collect a comparable baseline and track costs; return to the director with a go/no-go memo at week four.",
+      "annotation": "Provides a claim, evidence, warrant, counterargument and review point. Does not manufacture financial returns.",
+      "assignment": "Write a 300-word proposal comparing stop, extend and full rollout. Explain a trade-off and address a credible objection.",
+      "questions": [
+        [
+          "Which recommendation matches the evidence?",
+          [
+            "Full rollout with guaranteed savings",
+            "Limited extension with a decision gate",
+            "Stop because observational evidence is useless"
+          ],
+          1,
+          "A bounded experiment is proportionate; other options may be defensible with reasons."
+        ],
+        [
+          "What strengthens the counterargument?",
+          [
+            "Acknowledge cost and uncertainty directly",
+            "Describe critics as resistant",
+            "Hide the missing rollout estimate"
+          ],
+          0,
+          "Fairly representing objections improves decision quality."
+        ],
+        [
+          "Which review criterion should be stated?",
+          [
+            "Guaranteed profit",
+            "Popularity of the writer",
+            "Completion, costs and cohort comparability"
+          ],
+          2,
+          "A decision gate requires observable criteria."
+        ]
+      ],
+      "case": "Northstar",
+      "sample2": [
+        "Finance cannot object because the results are obvious.",
+        "Finance may prefer stopping to avoid additional costs; a capped extension offers a limited test if capacity permits.",
+        "Address a credible objection rather than dismissing it."
+      ]
+    },
+    {
+      "title": "Global & intercultural communication",
+      "outcome": "Adapt register, dates, terminology and requests for multilingual and cross-border readers without stereotypes.",
+      "scenario": "A fictional partner in Mexico City is reviewing the proposed extension. The team uses English as a shared working language; meeting availability is not yet confirmed.",
+      "draft": "Let’s touch base ASAP next Friday at 9 and circle back after we get the green light.",
+      "revision": "Could you confirm whether 9:00 a.m. Pacific time on Friday, 15 January 2027, works for your team? We will discuss the proposed extension and identify local implementation constraints. No approval is assumed; please suggest another time if needed.",
+      "annotation": "Removes idioms and ambiguous dates, specifies time zone and invites clarification. Does not infer preferences from nationality.",
+      "assignment": "Draft a 150-word partner message and a short note explaining three language or accessibility decisions.",
+      "questions": [
+        [
+          "What makes scheduling clearer?",
+          [
+            "Use “next Friday” only",
+            "Use local slang",
+            "Provide date, time zone and an invitation to confirm"
+          ],
+          2,
+          "Dates and time zones reduce coordination errors."
+        ],
+        [
+          "How should you determine a partner’s preferred formality?",
+          [
+            "Ask or observe the established organizational convention",
+            "Assume all readers in a country share one preference",
+            "Use stereotypes as a guide"
+          ],
+          0,
+          "Adapt to actual readers and context, not national generalizations."
+        ],
+        [
+          "Which practice reduces ambiguity?",
+          [
+            "Specify date, time zone and action",
+            "Use local slang",
+            "Assume the same work calendar"
+          ],
+          0,
+          "Explicit scheduling and plain language help across contexts."
+        ]
+      ],
+      "case": "Northstar",
+      "sample2": [
+        "We assume you can join at 9 our time.",
+        "Could you confirm a suitable meeting time and time zone, and whether translated materials would be useful?",
+        "Clarify time and language preferences without assumptions."
+      ]
+    },
+    {
+      "title": "Technical writing & information design",
+      "outcome": "Explain procedures and metrics accurately to nontechnical readers; make instructions usable.",
+      "scenario": "Support needs to log completion and ticket events consistently during the extension.",
+      "draft": "Monitor success daily and track all relevant engagement data in the dashboard.",
+      "revision": "At the end of each business day, record the number of customers whose assigned onboarding checklist is complete and the number of customers assigned to that cohort. Calculate completion as completed ÷ assigned. Record support tickets separately as events, including repeat tickets. If a count is missing, mark it unavailable rather than entering zero.",
+      "annotation": "Defines the numerator, denominator, unit, frequency and missing-value rule. Distinguishes count of events from count of customers.",
+      "assignment": "Write a 200–300-word standard operating procedure and a caption explaining the completion metric to a nontechnical manager.",
+      "questions": [
+        [
+          "How should a missing count be recorded?",
+          [
+            "As zero",
+            "As unavailable and flagged for follow-up",
+            "As the previous day’s value without disclosure"
+          ],
+          1,
+          "Missing and zero mean different things."
+        ],
+        [
+          "Which instruction is reproducible?",
+          [
+            "Track engagement",
+            "Record relevant metrics as needed",
+            "Divide completed checklists by assigned customers; record tickets separately"
+          ],
+          2,
+          "Operational definitions reduce inconsistent measurement."
+        ],
+        [
+          "How should a missing completion record be coded?",
+          [
+            "Complete",
+            "Missing, flagged for review",
+            "Zero without documentation"
+          ],
+          1,
+          "Missing is not automatically failure."
+        ]
+      ],
+      "case": "Northstar",
+      "sample2": [
+        "Record successes and problems as appropriate.",
+        "For each assigned customer, record checklist status as complete, incomplete or missing; record ticket events separately.",
+        "Define fields and missing-data handling."
+      ]
+    },
+    {
+      "title": "Composition workshop & peer review",
+      "outcome": "Use planning, drafting, substantive revision, editing and reflection; offer actionable feedback.",
+      "scenario": "A fictional student submits a memo with good numbers but a weak decision request and overclaiming.",
+      "draft": "The pilot is excellent. It is clear that customers enjoyed the new process. The data shows that 78 people finished compared to 60. We should proceed.",
+      "revision": "Recommend a four-week extension, subject to the $6,000 cap. Completion was 78/100 for the pilot and 60/100 for the comparison group. We did not measure enjoyment, and assignment was not random. Before scaling, collect comparable completion and cost data.",
+      "annotation": "Prioritize purpose and claim accuracy before sentence mechanics. Feedback: name one strength, one higher-order concern and one revision action.",
+      "assignment": "Reverse-outline the draft, provide two peer comments and revise it. Submit a 100-word revision rationale showing what changed and why.",
+      "questions": [
+        [
+          "Which feedback should come first?",
+          [
+            "Fix the verb agreement before discussing the argument",
+            "Clarify the requested decision and remove the enjoyment claim",
+            "Rewrite the memo for the student"
+          ],
+          1,
+          "Start with purpose and evidence; then address mechanics."
+        ],
+        [
+          "Which peer comment is most useful?",
+          [
+            "“Good job!”",
+            "“This is bad.”",
+            "“Replace enjoyment with completion because the case contains no satisfaction measure.”"
+          ],
+          2,
+          "Specific evidence-linked guidance supports independent revision."
+        ],
+        [
+          "Which revision precedes proofreading?",
+          [
+            "Change font",
+            "Add commas",
+            "Reorganize the argument and qualify claims"
+          ],
+          2,
+          "Higher-order concerns come first."
+        ]
+      ],
+      "case": "Northstar",
+      "sample2": [
+        "This paragraph is bad.",
+        "The evidence is understandable; move the recommendation to sentence one and add the nonrandom assignment limitation.",
+        "Actionable feedback targets substantive revision."
+      ]
+    },
+    {
+      "title": "Responsible AI, ethics & editing",
+      "outcome": "Verify AI-generated claims, disclose permitted assistance, protect sensitive information and preserve authorship.",
+      "scenario": "A fictional AI draft invents a citation and claims 20% savings. The case contains no savings estimate.",
+      "draft": "According to the 2026 National Onboarding Index, the pilot reduced costs by 20%, confirming positive ROI.",
+      "revision": "The case does not contain an independently verified industry benchmark or a cost-savings estimate. The pilot’s recorded cost was $4,800; projected extension spending is capped at $6,000. ROI cannot be calculated without verified benefits and incremental costs.",
+      "annotation": "Remove the fabricated citation and unsupported percentage. A cost is not a saving. Disclose AI use and do not upload confidential records.",
+      "assignment": "Audit a simulated AI draft using the claim ledger; write a disclosure identifying the tool purpose, verification performed and retained authorship.",
+      "questions": [
+        [
+          "What should happen to an unverified citation?",
+          [
+            "Remove or verify against an original source before use",
+            "Keep it if it sounds authoritative",
+            "Replace it with another invented citation"
+          ],
+          0,
+          "Citations must be traceable and support the claim."
+        ],
+        [
+          "What can you say about ROI?",
+          [
+            "It is 20%",
+            "It cannot be estimated from the supplied evidence",
+            "It is positive because completion rose"
+          ],
+          1,
+          "No verified financial benefits or complete incremental cost estimate are supplied."
+        ],
+        [
+          "What should an AI disclosure describe?",
+          [
+            "Purpose, verification and retained responsibility",
+            "Only the tool name",
+            "A claim that AI never errs"
+          ],
+          0,
+          "Disclosure explains the role and checks."
+        ]
+      ],
+      "case": "Northstar",
+      "sample2": [
+        "AI confirmed a 20% savings rate.",
+        "No verified savings estimate appears in the case; remove the AI-generated claim and disclose the verification process.",
+        "AI output is not evidence."
+      ]
+    },
+    {
+      "title": "Executive briefing & capstone",
+      "outcome": "Integrate written, oral and visual communication; defend a recommendation and reflect on revisions.",
+      "scenario": "The director asks for a one-page summary, a supporting memo and a three-minute oral briefing.",
+      "draft": "Our research shows the pilot works. I will now describe every step of the project and all the data.",
+      "revision": "I recommend extending the pilot for four weeks at a cost cap of $6,000. Completion was 18 percentage points higher in the pilot cohort, but the comparison is observational. At the end of the extension, return with completion, support-ticket rates and costs before deciding whether to scale.",
+      "annotation": "Opens with the decision, gives one measured result and limitation, then states the next review. Keeps detailed evidence in the memo.",
+      "assignment": "Submit a one-page executive summary, 600–800-word decision memo, claim ledger, three-minute briefing outline and revision reflection.",
+      "questions": [
+        [
+          "What belongs in the first 30 seconds?",
+          [
+            "The decision, key evidence and limitation",
+            "Every table cell",
+            "A long background story"
+          ],
+          0,
+          "Executives need the decision and supporting rationale first."
+        ],
+        [
+          "If asked whether the pilot caused the improvement, answer:",
+          [
+            "Yes, because the chart shows a difference",
+            "No difference was observed",
+            "The difference was observed, but causal attribution is not established"
+          ],
+          2,
+          "Answer directly and accurately; offer a plan to reduce uncertainty."
+        ],
+        [
+          "How should an executive handle an ROI question?",
+          [
+            "Estimate confidently without data",
+            "State that ROI cannot yet be calculated",
+            "Avoid answering"
+          ],
+          1,
+          "Explicitly identify missing inputs."
+        ]
+      ],
+      "case": "Northstar",
+      "sample2": [
+        "Our pilot proves expansion is the right choice.",
+        "The descriptive completion difference supports considering a bounded extension; expansion requires more comparable evidence and cost data.",
+        "Match the recommendation to the available evidence."
+      ]
+    },
+    {
+      "title": "Crisis communication & stakeholder response",
+      "outcome": "Distinguish confirmed incident facts from speculation; write accountable updates.",
+      "scenario": "The director needs a customer update at 16:00; root cause and restoration time remain unconfirmed.",
+      "draft": "Everything is fixed and all customers will be back online shortly.",
+      "revision": "As of 16:00, 180 of 240 incident reports have been resolved; 60 remain open. We are investigating the cause and will provide another update at 18:00.",
+      "annotation": "State the timestamp, unit and next update; avoid an invented restoration promise.",
+      "assignment": "Write a 180-word customer update, then a 100-word internal escalation note.",
+      "questions": [
+        [
+          "What should the first sentence establish?",
+          [
+            "A confirmed status and time",
+            "A guessed root cause",
+            "A guarantee of recovery"
+          ],
+          0,
+          "Status is supported; recovery and cause are not."
+        ],
+        [
+          "What does 180/240 measure?",
+          [
+            "Unique customers recovered",
+            "Reports resolved",
+            "Revenue saved"
+          ],
+          1,
+          "Report counts may contain duplicates."
+        ],
+        [
+          "What should customer support do with the 20 open reports without confirmed contact details?",
+          [
+            "Close them",
+            "Publish customer details",
+            "Verify contact details via approved internal channels"
+          ],
+          2,
+          "Preserve unresolved status and privacy."
+        ]
+      ],
+      "case": "Harborline",
+      "sample2": [
+        "We promise no further problems.",
+        "We will post another update at 18:00, even if the investigation is ongoing.",
+        "Promise an action the team controls rather than an unverified outcome."
+      ]
+    },
+    {
+      "title": "Market expansion & intercultural negotiation",
+      "outcome": "Adapt evidence, requests and register for international audiences without stereotypes.",
+      "scenario": "A committee is comparing two exploratory partner samples and needs a research proposal.",
+      "draft": "Toronto is clearly the better market because 60% of Canadians will buy.",
+      "revision": "Interest was reported by 48/80 Toronto interviewees and 36/80 Mexico City interviewees. Partner-list recruitment limits generalization; authorize comparable follow-up research before launch.",
+      "annotation": "Separate location-specific samples from national markets and stated interest from purchasing.",
+      "assignment": "Draft a 300-word proposal and a meeting request with explicit language preferences.",
+      "questions": [
+        [
+          "How should the 15-point difference be described?",
+          [
+            "A national demand gap",
+            "A descriptive sample difference",
+            "Proof of translation bias"
+          ],
+          1,
+          "Neither national demand nor the cause of the difference is established."
+        ],
+        [
+          "What is a defensible next step?",
+          [
+            "Immediate Toronto launch",
+            "Assume identical recruitment",
+            "Use comparable recruitment and tested translated questions"
+          ],
+          2,
+          "Improve measurement comparability."
+        ],
+        [
+          "Which meeting request is appropriate?",
+          [
+            "Ask about preferred language and time zone",
+            "Assume shared customs",
+            "Require one local idiom"
+          ],
+          0,
+          "Ask individuals about communication preferences."
+        ]
+      ],
+      "case": "Meridian",
+      "sample2": [
+        "All Mexican partners prefer indirect feedback.",
+        "Please let us know your preferred meeting format and whether translated materials would help.",
+        "Avoid national stereotypes; solicit preferences."
+      ]
+    },
+    {
+      "title": "Organizational change & internal messaging",
+      "outcome": "Write transparent change announcements, distinguish feedback from authorization.",
+      "scenario": "Leadership is considering a six-week scheduling trial; workforce survey participation was incomplete.",
+      "draft": "Employees overwhelmingly want flexibility and the change will improve productivity.",
+      "revision": "64 of 100 respondents favored flexible scheduling; 120 invited employees did not respond. We propose a six-week trial with coverage monitoring; productivity has not been evaluated.",
+      "annotation": "Use respondent denominator, acknowledge nonresponse, and avoid projected outcomes.",
+      "assignment": "Write a staff announcement, manager FAQ and feedback invitation.",
+      "questions": [
+        [
+          "What is the response rate?",
+          [
+            "64%",
+            "100/220 = 45.5%",
+            "100%"
+          ],
+          1,
+          "Response rate uses invited employees, not favorable responses."
+        ],
+        [
+          "How should comments about coverage be treated?",
+          [
+            "Representative of all staff",
+            "Discarded",
+            "A concern to investigate"
+          ],
+          2,
+          "Comments flag issues, not prevalence."
+        ],
+        [
+          "What is the status of the trial?",
+          [
+            "Proposed",
+            "Mandatory forever",
+            "Already successful"
+          ],
+          0,
+          "Use language consistent with authorization."
+        ]
+      ],
+      "case": "Cedarworks",
+      "sample2": [
+        "Management has decided that everyone supports the change.",
+        "The proposed trial remains subject to approval. Please identify coverage constraints through the feedback channel.",
+        "Clarify decision rights and invite concrete feedback."
+      ]
+    },
+    {
+      "title": "Executive options & procurement memo",
+      "outcome": "Compare alternatives using common criteria and identify missing cost evidence.",
+      "scenario": "A six-week delivery target requires a conditional procurement decision.",
+      "draft": "Supplier A is cheapest, so approve it immediately.",
+      "revision": "A quotes $48,000 with eight-week delivery; B quotes $54,000 with five-week delivery. B meets the quoted timing target, but both exclude installation. Request comparable total-cost and reliability evidence before authorization.",
+      "annotation": "Compare delivery and cost on stated units; do not confuse quoted price with total cost.",
+      "assignment": "Prepare a one-page options matrix and 350-word board memo.",
+      "questions": [
+        [
+          "Which supplier meets the quoted timing target?",
+          [
+            "A",
+            "Neither",
+            "B"
+          ],
+          2,
+          "Five weeks meets the six-week target; eight does not."
+        ],
+        [
+          "What is the quoted price premium for B?",
+          [
+            "$6,000",
+            "$12,000",
+            "$54,000"
+          ],
+          0,
+          "54,000 minus 48,000 = 6,000, before installation."
+        ],
+        [
+          "Which missing information matters?",
+          [
+            "Logo color",
+            "Installation and maintenance costs",
+            "Whether the writer likes B"
+          ],
+          1,
+          "Total cost and service reliability may change the recommendation."
+        ]
+      ],
+      "case": "Clearwater",
+      "sample2": [
+        "B will cost only $6,000 more over its lifetime.",
+        "B’s quoted upfront price is $6,000 higher; lifetime cost is unknown.",
+        "Limit the comparison to the quoted measure."
+      ]
+    },
+    {
+      "title": "Ethical marketing & claim substantiation",
+      "outcome": "Write accurately qualified public claims and escalation notes.",
+      "scenario": "The marketing director wants a broad environmental claim before independent verification.",
+      "draft": "Our products are 100% sustainable and certified green.",
+      "revision": "In an internal check of 100 sampled packages, 72 had documentation meeting the recycled-content criterion. We are verifying the remaining records. No independent certification or lifecycle claim is established.",
+      "annotation": "Describe the documented criterion, sample and certification status; avoid broad environmental promises.",
+      "assignment": "Write a public-facing statement and a 250-word internal claim audit.",
+      "questions": [
+        [
+          "What does the 72% represent?",
+          [
+            "All products certified",
+            "Sampled packages meeting documentation criteria",
+            "Lifecycle emissions saved"
+          ],
+          1,
+          "Documentation checks do not establish broad sustainability."
+        ],
+        [
+          "What does missing documentation imply?",
+          [
+            "Proof of noncompliance",
+            "Proof of compliance",
+            "Unresolved verification status"
+          ],
+          2,
+          "Missing evidence is not conclusive."
+        ],
+        [
+          "What is appropriate before a certification claim?",
+          [
+            "Obtain independent evidence",
+            "Invent a seal",
+            "Use a vague superlative"
+          ],
+          0,
+          "Certification claims need verified supporting records."
+        ]
+      ],
+      "case": "Juniper",
+      "sample2": [
+        "Our packaging saves the planet.",
+        "We are reviewing recycled-content documentation and will report verified results when the review is complete.",
+        "Replace vague benefit with a bounded, supportable process statement."
+      ]
+    },
+    {
+      "title": "Writing conferences & inclusive feedback",
+      "outcome": "Use prioritized, actionable feedback and support revision across language backgrounds.",
+      "scenario": "A fictional student writes a staff memo with strong evidence but a confusing recommendation; a writing conference is scheduled.",
+      "draft": "Your English is weak. Rewrite everything.",
+      "revision": "Your memo accurately reports the survey denominator. Move the proposed trial to the first paragraph, then state that 120 employees did not respond. Choose one sentence to revise together before editing grammar.",
+      "annotation": "Focus on rhetorical goals and specific revision actions, not identity or deficit labels.",
+      "assignment": "Conduct a five-minute conference; produce a feedback note, revision plan and reflection.",
+      "questions": [
+        [
+          "Which feedback should come first?",
+          [
+            "Every comma",
+            "A clearer decision and evidence limitation",
+            "A comment about accent"
+          ],
+          1,
+          "Prioritize higher-order writing concerns."
+        ],
+        [
+          "What should the student do during the conference?",
+          [
+            "Passively receive corrections",
+            "Copy the instructor model",
+            "Explain their goal and revise a sentence"
+          ],
+          2,
+          "Support agency and transfer."
+        ],
+        [
+          "What should an accessibility option preserve?",
+          [
+            "The same learning outcome",
+            "An easier grading standard",
+            "Mandatory public disclosure"
+          ],
+          0,
+          "Flexible participation can retain common criteria."
+        ]
+      ],
+      "case": "Cedarworks",
+      "sample2": [
+        "Use more sophisticated language to sound professional.",
+        "Replace “operationalize” with “start” and specify who approves the trial; retain the accurate response rate.",
+        "Use concrete, purpose-driven language feedback."
+      ]
+    }
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "topic": "Rhetorical situations",
+      "module": 1,
+      "assignment": "Diagnostic audience brief"
+    },
+    {
+      "week": 2,
+      "topic": "Professional correspondence",
+      "module": 2,
+      "assignment": "Email and follow-up"
+    },
+    {
+      "week": 3,
+      "topic": "Decision memoranda",
+      "module": 3,
+      "assignment": "Memo draft"
+    },
+    {
+      "week": 4,
+      "topic": "Business research and sources",
+      "module": 4,
+      "assignment": "Claim ledger"
+    },
+    {
+      "week": 5,
+      "topic": "Quantitative writing",
+      "module": 4,
+      "assignment": "Evidence brief"
+    },
+    {
+      "week": 6,
+      "topic": "Persuasive proposals",
+      "module": 5,
+      "assignment": "Options proposal"
+    },
+    {
+      "week": 7,
+      "topic": "Global communication",
+      "module": 6,
+      "assignment": "Partner message"
+    },
+    {
+      "week": 8,
+      "topic": "Technical writing",
+      "module": 7,
+      "assignment": "SOP"
+    },
+    {
+      "week": 9,
+      "topic": "Substantive revision",
+      "module": 8,
+      "assignment": "Reverse outline and peer comments"
+    },
+    {
+      "week": 10,
+      "topic": "AI and editorial integrity",
+      "module": 9,
+      "assignment": "AI audit"
+    },
+    {
+      "week": 11,
+      "topic": "Crisis and market expansion",
+      "module": "11, 12",
+      "assignment": "Customer update and research request"
+    },
+    {
+      "week": 12,
+      "topic": "Change and procurement",
+      "module": "13, 14",
+      "assignment": "Staff FAQ and options matrix"
+    },
+    {
+      "week": 13,
+      "topic": "Ethical claims and writing conferences",
+      "module": "15, 16",
+      "assignment": "Claim audit and conference note"
+    },
+    {
+      "week": 14,
+      "topic": "Executive communication",
+      "module": 10,
+      "assignment": "Capstone draft and oral rehearsal"
+    },
+    {
+      "week": 15,
+      "topic": "Portfolio and reflection",
+      "module": 10,
+      "assignment": "Final portfolio and revision rationale"
+    }
+  ],
+  "criteria": [
+    [
+      "Audience and purpose",
+      20,
+      "Explicit decision, appropriate register and reader needs",
+      "Decision clear; one audience need omitted",
+      "Purpose present but vague or audience mismatched",
+      "No actionable purpose or reader awareness"
+    ],
+    [
+      "Organization and genre",
+      20,
+      "Decision first; coherent sections; genre conventions",
+      "Mostly coherent; minor structural gaps",
+      "Important evidence or action is buried",
+      "Disorganized or inappropriate genre"
+    ],
+    [
+      "Evidence and interpretation",
+      25,
+      "Accurate numbers, traceable claims, limitations and alternatives",
+      "Mostly accurate; one minor qualifier missing",
+      "Some support, but important errors or overclaiming",
+      "Unsupported, fabricated or materially misleading claims"
+    ],
+    [
+      "Reasoning and recommendation",
+      15,
+      "Feasible action, trade-offs, counterargument and review gate",
+      "Reasoned action; limited trade-off treatment",
+      "Action weakly linked to evidence",
+      "Unjustified or absent recommendation"
+    ],
+    [
+      "Style, mechanics and accessibility",
+      10,
+      "Clear, concise, readable and inclusive; accessible labels",
+      "Minor wording or format issues",
+      "Repeated jargon or readability issues",
+      "Meaning obscured or inaccessible"
+    ],
+    [
+      "Revision and integrity",
+      10,
+      "Documented substantive revision, traceable sources and AI disclosure",
+      "Revision and disclosure mostly documented",
+      "Limited revision or incomplete disclosure",
+      "No evidence of revision or material integrity concern"
+    ]
+  ],
+  "sources": [
+    [
+      "USC Libraries — WRIT 340 research guide",
+      "https://libguides.usc.edu/WRIT340",
+      "Course context and business research resources; not a current syllabus."
+    ],
+    [
+      "USC Marshall — Business Communication department",
+      "https://www.marshall.usc.edu/departments/business-communication",
+      "Department context and undergraduate course identification."
+    ],
+    [
+      "Purdue OWL — Professional, Technical Writing",
+      "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/",
+      "Professional genres and writing resources."
+    ],
+    [
+      "Purdue OWL — Audience Analysis",
+      "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/audience_analysis/index.html",
+      "Audience-centered planning."
+    ],
+    [
+      "Purdue OWL — Revision in Business Writing",
+      "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/revision_in_business_writing/index.html",
+      "Revision for purpose, tone, organization and correctness."
+    ],
+    [
+      "Purdue OWL — Tone in Business Writing",
+      "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html",
+      "Professional register and inclusive language."
+    ]
+  ],
+  "cases": [
+    {
+      "name": "Northstar",
+      "topic": "Onboarding pilot",
+      "audience": "Operations director",
+      "evidence": "E1: 78/100 pilot completions; 30 ticket events; $4,800 recorded cost. E2: 60/100 comparison completions; 40 ticket events. E3: proposed four-week extension cap $6,000.",
+      "limitation": "Self-selected cohorts; repeated ticket events possible; no comparator cost or verified savings.",
+      "decision": "Approve bounded extension, stop, or scale?"
+    },
+    {
+      "name": "Harborline",
+      "topic": "Service interruption",
+      "audience": "Customer experience director",
+      "evidence": "H1: 240 incident reports; 180 resolved by 16:00; 60 open. H2: 40 of the open reports have confirmed contact details. H3: next update scheduled 18:00.",
+      "limitation": "Reports may duplicate customers; root cause and recovery time unconfirmed.",
+      "decision": "Issue a transparent customer update and escalation plan."
+    },
+    {
+      "name": "Meridian",
+      "topic": "International market exploration",
+      "audience": "Expansion committee",
+      "evidence": "M1: 48/80 Toronto interviewees and 36/80 Mexico City interviewees expressed interest. M2: recruitment through partner lists. M3: proposed research budget $12,000.",
+      "limitation": "Convenience sample; intent is not purchases; translation and recruitment may differ.",
+      "decision": "Choose next-stage research, not a market launch."
+    },
+    {
+      "name": "Cedarworks",
+      "topic": "Organizational change",
+      "audience": "People operations lead",
+      "evidence": "C1: 64/100 survey respondents favor flexible scheduling; 100 of 220 invited replied. C2: 12 comments mention shift coverage. C3: proposed six-week trial.",
+      "limitation": "Nonresponse; comments not representative; no measured productivity effect.",
+      "decision": "Draft internal change communication and feedback process."
+    },
+    {
+      "name": "Clearwater",
+      "topic": "Supplier selection",
+      "audience": "Procurement committee",
+      "evidence": "P1: supplier A quoted $48,000, delivery 8 weeks; supplier B quoted $54,000, delivery 5 weeks. P2: both quotes exclude installation. P3: target delivery 6 weeks.",
+      "limitation": "No verified installation, maintenance or reliability costs; quotes not contracts.",
+      "decision": "Recommend conditional supplier evaluation."
+    },
+    {
+      "name": "Juniper",
+      "topic": "Ethical claims and sustainability",
+      "audience": "Marketing director",
+      "evidence": "J1: 72 of 100 sampled packages met internal recycled-content documentation checks. J2: 28 lacked records. J3: no independent certification.",
+      "limitation": "Sample not shown representative; missing documentation is not proof of noncompliance; no lifecycle study.",
+      "decision": "Revise public claims and recommend evidence collection."
+    }
+  ],
+  "portfolios": [
+    {
+      "id": "S01",
+      "case": "Northstar",
+      "module": 4,
+      "level": "Beginning",
+      "initial": "The pilot raised success by 18% and solved most support problems. We should expand to all customers next month. The data clearly show the new approach works, and the cost will be recovered through fewer tickets.",
+      "revised": "Decision requested: approve planning for a four-week extension, subject to finance and support confirmation. The pilot recorded 78 completions per 100 customers; the comparison recorded 60. The 18-percentage-point difference is descriptive because assignment was nonrandom. Ticket events were 30 versus 40; these are not unique customers. No savings estimate is available. Return to the director at week four with comparable completion, cost and ticket measures.",
+      "feedback": "Correct the unit and causal language; remove the recovery forecast; replace company-wide scaling with a bounded decision.",
+      "reflection": "Revision rationale: Correct the unit and causal language; remove the recovery forecast; replace company-wide scaling with a bounded decision. I would retain the initial draft and source notes with my final submission.",
+      "anchor": [
+        40,
+        40,
+        40,
+        40,
+        60,
+        40
+      ],
+      "rater": [
+        40,
+        60,
+        40,
+        40,
+        60,
+        40
+      ]
+    },
+    {
+      "id": "S02",
+      "case": "Northstar",
+      "module": 4,
+      "level": "Developing",
+      "initial": "The pilot had 78% completion and the comparison had 60%. The results are promising, and we should continue. There were fewer tickets and finance may want more detail before committing.",
+      "revised": "Decision: request a four-week extension with a proposed $6,000 cap. Completion was 78/100 versus 60/100, an 18-point difference; self-selection could account for some or all of it. Recorded pilot spending was $4,800, but comparable costs and savings are unavailable. Ask finance and support to confirm feasibility and review the results at week four.",
+      "feedback": "Preserve accurate counts; move the decision and cap forward; distinguish observed pilot spending from incremental costs.",
+      "reflection": "Revision rationale: Preserve accurate counts; move the decision and cap forward; distinguish observed pilot spending from incremental costs. I would retain the initial draft and source notes with my final submission.",
+      "anchor": [
+        60,
+        60,
+        60,
+        40,
+        60,
+        60
+      ],
+      "rater": [
+        60,
+        60,
+        40,
+        40,
+        60,
+        60
+      ]
+    },
+    {
+      "id": "S03",
+      "case": "Northstar",
+      "module": 4,
+      "level": "Proficient",
+      "initial": "The completion rates were 78% and 60%, with nonrandom assignment. The pilot also recorded fewer ticket events. I recommend extending the pilot, provided finance approves the budget. The extension should gather comparable completion records.",
+      "revised": "Recommend a four-week extension capped at $6,000, contingent on finance and support. Completion differed by 18 percentage points (78/100 versus 60/100); nonrandom assignment limits causal interpretation. Ticket events were 30 versus 40 per 100 assigned customers, not unique customers. Stop if staffing is unavailable; otherwise track eligibility, comparable completion, actual spending and ticket events, then return with a week-four decision.",
+      "feedback": "Add explicit alternatives, event units, cost ceiling and review criteria.",
+      "reflection": "Revision rationale: Add explicit alternatives, event units, cost ceiling and review criteria. I would retain the initial draft and source notes with my final submission.",
+      "anchor": [
+        80,
+        80,
+        80,
+        60,
+        80,
+        80
+      ],
+      "rater": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ]
+    },
+    {
+      "id": "S04",
+      "case": "Northstar",
+      "module": 4,
+      "level": "Advanced",
+      "initial": "The pilot group completed 78/100 checklists versus 60/100 in the comparison; the difference is descriptive. A capped extension is more proportionate than scaling because the cohorts were self-selected and costs are incomplete. Finance and support should verify feasibility before the director approves spending.",
+      "revised": "Decision requested: authorize planning for a four-week extension, capped at $6,000 and contingent on finance and support confirmation. The 18-point completion difference is descriptive. Ticket counts (30 vs 40 events per 100 assigned customers) cannot establish customer satisfaction or savings. Stopping avoids further spending; scaling exposes the organization to unknown costs. The extension should document eligibility and assignment, missing outcomes, actual costs and a week-four go/no-go recommendation.",
+      "feedback": "Strong reasoning; add measure definitions, an explicit stop option and a decision gate.",
+      "reflection": "Revision rationale: Strong reasoning; add measure definitions, an explicit stop option and a decision gate. I would retain the initial draft and source notes with my final submission.",
+      "anchor": [
+        100,
+        80,
+        100,
+        80,
+        100,
+        80
+      ],
+      "rater": [
+        100,
+        80,
+        100,
+        80,
+        80,
+        80
+      ]
+    },
+    {
+      "id": "S05",
+      "case": "Harborline",
+      "module": 11,
+      "level": "Beginning",
+      "initial": "Dear customers, the outage is fixed for nearly everyone and should be completely resolved soon. We apologize for the inconvenience. Our teams are working hard to make sure this never happens again.",
+      "revised": "Service update, 16:00: 180 of 240 incident reports have been resolved, and 60 remain open. We apologize for the disruption. The cause and recovery time remain under investigation. Our next update will be at 18:00, even if work is still underway. Please use the existing support channel for an open report; do not post personal account information publicly.",
+      "feedback": "Remove unsupported promises; state time, units and next update; protect customer details.",
+      "reflection": "Revision rationale: Remove unsupported promises; state time, units and next update; protect customer details. I would retain the initial draft and source notes with my final submission.",
+      "anchor": [
+        40,
+        40,
+        40,
+        40,
+        60,
+        40
+      ],
+      "rater": [
+        40,
+        40,
+        40,
+        40,
+        60,
+        60
+      ]
+    },
+    {
+      "id": "S06",
+      "case": "Harborline",
+      "module": 11,
+      "level": "Developing",
+      "initial": "At 16:00, 180 reports were resolved and 60 remain open. We are trying to learn what happened. Customers with problems should contact us. We will update everyone when the problem is fixed.",
+      "revised": "As of 16:00, 180 of 240 incident reports have been resolved; 60 remain open. We are investigating the cause and cannot yet confirm restoration timing. We will provide another update at 18:00. Internally, verify contact details for the 20 open reports without confirmed details; preserve their unresolved status and use approved channels.",
+      "feedback": "Retain accurate counts; add denominator, fixed update time and internal verification step.",
+      "reflection": "Revision rationale: Retain accurate counts; add denominator, fixed update time and internal verification step. I would retain the initial draft and source notes with my final submission.",
+      "anchor": [
+        60,
+        60,
+        60,
+        40,
+        60,
+        60
+      ],
+      "rater": [
+        40,
+        60,
+        60,
+        40,
+        60,
+        60
+      ]
+    },
+    {
+      "id": "S07",
+      "case": "Meridian",
+      "module": 12,
+      "level": "Proficient",
+      "initial": "Toronto had 60% stated interest and Mexico City 45%. The samples came from partners, so I recommend research before choosing a location. Could the partners meet next week to discuss options?",
+      "revised": "To the expansion committee: request a $12,000 research budget, subject to approval. Stated interest was 48/80 in Toronto and 36/80 in Mexico City, a 15-point sample difference. Partner-list recruitment and potentially different translation procedures limit interpretation; intent is not purchase. Before fieldwork, test translated questions and comparable recruitment. Ask partners for preferred meeting times, time zones, languages and accessible formats.",
+      "feedback": "Bound the decision, state denominators, and make international communication preferences explicit.",
+      "reflection": "Revision rationale: Bound the decision, state denominators, and make international communication preferences explicit. I would retain the initial draft and source notes with my final submission.",
+      "anchor": [
+        80,
+        80,
+        80,
+        60,
+        80,
+        80
+      ],
+      "rater": [
+        80,
+        100,
+        80,
+        60,
+        80,
+        80
+      ]
+    },
+    {
+      "id": "S08",
+      "case": "Cedarworks",
+      "module": 13,
+      "level": "Developing",
+      "initial": "A majority of respondents favor flexible scheduling, which suggests that most employees support the trial. We plan to start next month. Managers should make arrangements now and tell us if they see problems.",
+      "revised": "Staff update: a six-week flexible-scheduling trial is proposed, not approved. Of 220 employees invited, 100 replied and 64 favored flexibility. Twelve comments raised coverage concerns; these comments do not establish prevalence. Managers should identify coverage constraints and invite feedback before approval. If the trial proceeds, publish the schedule, criteria and a review date. No productivity impact has been established.",
+      "feedback": "Distinguish respondents from employees; avoid premature authorization; specify the feedback process.",
+      "reflection": "Revision rationale: Distinguish respondents from employees; avoid premature authorization; specify the feedback process. I would retain the initial draft and source notes with my final submission.",
+      "anchor": [
+        60,
+        60,
+        60,
+        40,
+        60,
+        60
+      ],
+      "rater": [
+        60,
+        60,
+        40,
+        40,
+        60,
+        60
+      ]
+    },
+    {
+      "id": "S09",
+      "case": "Clearwater",
+      "module": 14,
+      "level": "Proficient",
+      "initial": "Supplier A is quoted at $48,000 and B at $54,000. B can deliver sooner, which matters because our target is six weeks. I recommend B if the committee agrees to the additional cost.",
+      "revised": "Decision: request conditional evaluation of B, not contract authorization. A quotes $48,000 and eight weeks; B quotes $54,000 and five weeks. B meets the six-week target at a $6,000 quoted premium, but neither quote includes installation. Obtain comparable installation, maintenance and reliability evidence; confirm delivery terms and total cost before selecting a supplier. Revisit A if timing can be renegotiated.",
+      "feedback": "Preserve the comparison and add total-cost limitations, decision rights and an alternative.",
+      "reflection": "Revision rationale: Preserve the comparison and add total-cost limitations, decision rights and an alternative. I would retain the initial draft and source notes with my final submission.",
+      "anchor": [
+        80,
+        80,
+        80,
+        60,
+        80,
+        80
+      ],
+      "rater": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ]
+    },
+    {
+      "id": "S10",
+      "case": "Juniper",
+      "module": 15,
+      "level": "Beginning",
+      "initial": "Our new packaging is environmentally friendly and certified green. Most packages pass our internal checks, so customers can feel confident that every purchase supports the planet.",
+      "revised": "Public statement: In an internal check of 100 sampled packages, 72 had documentation meeting the recycled-content criterion. We are reviewing the other 28 records. No independent certification or lifecycle assessment is established. Internal next step: verify the missing documentation and confirm whether the sample supports a broader claim before publishing one.",
+      "feedback": "Remove unsupported environmental and certification claims; distinguish missing documentation from noncompliance.",
+      "reflection": "Revision rationale: Remove unsupported environmental and certification claims; distinguish missing documentation from noncompliance. I would retain the initial draft and source notes with my final submission.",
+      "anchor": [
+        40,
+        40,
+        40,
+        40,
+        60,
+        40
+      ],
+      "rater": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ]
+    },
+    {
+      "id": "S11",
+      "case": "Cedarworks",
+      "module": 16,
+      "level": "Advanced",
+      "initial": "The student reports 64 favorable responses among 100 respondents and notes that participation was incomplete. The proposed trial is buried in the last paragraph. I would ask the writer to clarify the recommendation and move it to the opening.",
+      "revised": "Conference note: Your memo uses the respondent denominator correctly. What decision should the staff reader understand first? Move the proposed trial to the opening and state that 120 invited employees did not respond. Then revise the manager action into a specific request for coverage constraints. Bring the revised opening to our next meeting; we can discuss sentence-level editing after the argument is clear. A written conference response is also acceptable.",
+      "feedback": "Effective higher-order feedback; add a concrete revision task, a check-in and an accessible alternative.",
+      "reflection": "Revision rationale: Effective higher-order feedback; add a concrete revision task, a check-in and an accessible alternative. I would retain the initial draft and source notes with my final submission.",
+      "anchor": [
+        100,
+        80,
+        100,
+        80,
+        100,
+        80
+      ],
+      "rater": [
+        100,
+        80,
+        100,
+        80,
+        100,
+        100
+      ]
+    },
+    {
+      "id": "S12",
+      "case": "Northstar",
+      "module": 10,
+      "level": "Advanced",
+      "initial": "Request a limited extension with a $6,000 cap. The completion difference is encouraging but observational. Scaling is premature, and stopping would avoid spending. Finance and support need to review the proposal. I will explain this in the briefing.",
+      "revised": "Executive briefing: I request authorization to plan a four-week extension, not approval to scale. Completion was 78/100 versus 60/100, an 18-point descriptive difference. Nonrandom assignment prevents a causal conclusion; ticket events are not unique customers, and ROI cannot be established. Stopping saves proposed spending; scaling creates unknown exposure. Finance and support should confirm feasibility. At week four, return with completion, event and cost measures and a stop/redesign/continue decision. In questions, state unknowns rather than inventing estimates.",
+      "feedback": "Strengthen the oral decision, specify review metrics and prepare a truthful answer to ROI questions.",
+      "reflection": "Revision rationale: Strengthen the oral decision, specify review metrics and prepare a truthful answer to ROI questions. I would retain the initial draft and source notes with my final submission.",
+      "anchor": [
+        100,
+        80,
+        100,
+        80,
+        100,
+        80
+      ],
+      "rater": [
+        80,
+        80,
+        100,
+        80,
+        100,
+        80
+      ]
+    }
+  ],
+  "rubrics": [
+    {
+      "title": "Capstone portfolio",
+      "criteria": [
+        {
+          "name": "Audience and purpose",
+          "weight": 20,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Explicit decision, appropriate register and reader needs; major revision needed.",
+            "60": "Partially meets target: Explicit decision, appropriate register and reader needs; an important element is missing or unclear.",
+            "80": "Mostly meets target: Explicit decision, appropriate register and reader needs; one minor omission.",
+            "100": "Explicit decision, appropriate register and reader needs"
+          }
+        },
+        {
+          "name": "Organization and genre",
+          "weight": 20,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Decision first; coherent sections; genre conventions; major revision needed.",
+            "60": "Partially meets target: Decision first; coherent sections; genre conventions; an important element is missing or unclear.",
+            "80": "Mostly meets target: Decision first; coherent sections; genre conventions; one minor omission.",
+            "100": "Decision first; coherent sections; genre conventions"
+          }
+        },
+        {
+          "name": "Evidence and interpretation",
+          "weight": 25,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Accurate numbers, traceable claims, limitations and alternatives; major revision needed.",
+            "60": "Partially meets target: Accurate numbers, traceable claims, limitations and alternatives; an important element is missing or unclear.",
+            "80": "Mostly meets target: Accurate numbers, traceable claims, limitations and alternatives; one minor omission.",
+            "100": "Accurate numbers, traceable claims, limitations and alternatives"
+          }
+        },
+        {
+          "name": "Reasoning and recommendation",
+          "weight": 15,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Feasible action, trade-offs, counterargument and review gate; major revision needed.",
+            "60": "Partially meets target: Feasible action, trade-offs, counterargument and review gate; an important element is missing or unclear.",
+            "80": "Mostly meets target: Feasible action, trade-offs, counterargument and review gate; one minor omission.",
+            "100": "Feasible action, trade-offs, counterargument and review gate"
+          }
+        },
+        {
+          "name": "Style, mechanics and accessibility",
+          "weight": 10,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Clear, concise, readable and inclusive; accessible labels; major revision needed.",
+            "60": "Partially meets target: Clear, concise, readable and inclusive; accessible labels; an important element is missing or unclear.",
+            "80": "Mostly meets target: Clear, concise, readable and inclusive; accessible labels; one minor omission.",
+            "100": "Clear, concise, readable and inclusive; accessible labels"
+          }
+        },
+        {
+          "name": "Revision and integrity",
+          "weight": 10,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Documented substantive revision, traceable sources and AI disclosure; major revision needed.",
+            "60": "Partially meets target: Documented substantive revision, traceable sources and AI disclosure; an important element is missing or unclear.",
+            "80": "Mostly meets target: Documented substantive revision, traceable sources and AI disclosure; one minor omission.",
+            "100": "Documented substantive revision, traceable sources and AI disclosure"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Professional email",
+      "criteria": [
+        {
+          "name": "Action and subject",
+          "weight": 30,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Specific action and deadline are visible in subject/opening; major revision needed.",
+            "60": "Partially meets target: Specific action and deadline are visible in subject/opening; an important element is missing or unclear.",
+            "80": "Mostly meets target: Specific action and deadline are visible in subject/opening; one minor omission.",
+            "100": "Specific action and deadline are visible in subject/opening"
+          }
+        },
+        {
+          "name": "Audience and tone",
+          "weight": 25,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Register fits relationship and respects constraints; major revision needed.",
+            "60": "Partially meets target: Register fits relationship and respects constraints; an important element is missing or unclear.",
+            "80": "Mostly meets target: Register fits relationship and respects constraints; one minor omission.",
+            "100": "Register fits relationship and respects constraints"
+          }
+        },
+        {
+          "name": "Context and accuracy",
+          "weight": 25,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Status and relevant details are correct; major revision needed.",
+            "60": "Partially meets target: Status and relevant details are correct; an important element is missing or unclear.",
+            "80": "Mostly meets target: Status and relevant details are correct; one minor omission.",
+            "100": "Status and relevant details are correct"
+          }
+        },
+        {
+          "name": "Concision and mechanics",
+          "weight": 20,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Readable, concise and correct; major revision needed.",
+            "60": "Partially meets target: Readable, concise and correct; an important element is missing or unclear.",
+            "80": "Mostly meets target: Readable, concise and correct; one minor omission.",
+            "100": "Readable, concise and correct"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Decision memorandum",
+      "criteria": [
+        {
+          "name": "Decision and genre",
+          "weight": 25,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Decision first with useful headings; major revision needed.",
+            "60": "Partially meets target: Decision first with useful headings; an important element is missing or unclear.",
+            "80": "Mostly meets target: Decision first with useful headings; one minor omission.",
+            "100": "Decision first with useful headings"
+          }
+        },
+        {
+          "name": "Evidence",
+          "weight": 30,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Traceable evidence and material limitations; major revision needed.",
+            "60": "Partially meets target: Traceable evidence and material limitations; an important element is missing or unclear.",
+            "80": "Mostly meets target: Traceable evidence and material limitations; one minor omission.",
+            "100": "Traceable evidence and material limitations"
+          }
+        },
+        {
+          "name": "Options and reasoning",
+          "weight": 30,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Alternatives and trade-offs support recommendation; major revision needed.",
+            "60": "Partially meets target: Alternatives and trade-offs support recommendation; an important element is missing or unclear.",
+            "80": "Mostly meets target: Alternatives and trade-offs support recommendation; one minor omission.",
+            "100": "Alternatives and trade-offs support recommendation"
+          }
+        },
+        {
+          "name": "Style",
+          "weight": 15,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Plain language and accessible formatting; major revision needed.",
+            "60": "Partially meets target: Plain language and accessible formatting; an important element is missing or unclear.",
+            "80": "Mostly meets target: Plain language and accessible formatting; one minor omission.",
+            "100": "Plain language and accessible formatting"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Evidence brief",
+      "criteria": [
+        {
+          "name": "Claim accuracy",
+          "weight": 30,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Claims match units, denominators and sources; major revision needed.",
+            "60": "Partially meets target: Claims match units, denominators and sources; an important element is missing or unclear.",
+            "80": "Mostly meets target: Claims match units, denominators and sources; one minor omission.",
+            "100": "Claims match units, denominators and sources"
+          }
+        },
+        {
+          "name": "Limitations",
+          "weight": 30,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Material design limits and uncertainty stated; major revision needed.",
+            "60": "Partially meets target: Material design limits and uncertainty stated; an important element is missing or unclear.",
+            "80": "Mostly meets target: Material design limits and uncertainty stated; one minor omission.",
+            "100": "Material design limits and uncertainty stated"
+          }
+        },
+        {
+          "name": "Source ledger",
+          "weight": 25,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Each factual claim traceable to a source; major revision needed.",
+            "60": "Partially meets target: Each factual claim traceable to a source; an important element is missing or unclear.",
+            "80": "Mostly meets target: Each factual claim traceable to a source; one minor omission.",
+            "100": "Each factual claim traceable to a source"
+          }
+        },
+        {
+          "name": "Presentation",
+          "weight": 15,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Readable comparison and labels; major revision needed.",
+            "60": "Partially meets target: Readable comparison and labels; an important element is missing or unclear.",
+            "80": "Mostly meets target: Readable comparison and labels; one minor omission.",
+            "100": "Readable comparison and labels"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Global communication",
+      "criteria": [
+        {
+          "name": "Audience adaptation",
+          "weight": 30,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Preferences requested without stereotypes; major revision needed.",
+            "60": "Partially meets target: Preferences requested without stereotypes; an important element is missing or unclear.",
+            "80": "Mostly meets target: Preferences requested without stereotypes; one minor omission.",
+            "100": "Preferences requested without stereotypes"
+          }
+        },
+        {
+          "name": "Clarity and logistics",
+          "weight": 25,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Dates, time zones and actions unambiguous; major revision needed.",
+            "60": "Partially meets target: Dates, time zones and actions unambiguous; an important element is missing or unclear.",
+            "80": "Mostly meets target: Dates, time zones and actions unambiguous; one minor omission.",
+            "100": "Dates, time zones and actions unambiguous"
+          }
+        },
+        {
+          "name": "Evidence and context",
+          "weight": 25,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Comparisons qualified and relevant; major revision needed.",
+            "60": "Partially meets target: Comparisons qualified and relevant; an important element is missing or unclear.",
+            "80": "Mostly meets target: Comparisons qualified and relevant; one minor omission.",
+            "100": "Comparisons qualified and relevant"
+          }
+        },
+        {
+          "name": "Register and access",
+          "weight": 20,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Inclusive plain language and translation options; major revision needed.",
+            "60": "Partially meets target: Inclusive plain language and translation options; an important element is missing or unclear.",
+            "80": "Mostly meets target: Inclusive plain language and translation options; one minor omission.",
+            "100": "Inclusive plain language and translation options"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Technical instructions",
+      "criteria": [
+        {
+          "name": "Task sequencing",
+          "weight": 30,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Steps ordered with entry and exit conditions; major revision needed.",
+            "60": "Partially meets target: Steps ordered with entry and exit conditions; an important element is missing or unclear.",
+            "80": "Mostly meets target: Steps ordered with entry and exit conditions; one minor omission.",
+            "100": "Steps ordered with entry and exit conditions"
+          }
+        },
+        {
+          "name": "Data definitions",
+          "weight": 25,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Fields, units and missing values specified; major revision needed.",
+            "60": "Partially meets target: Fields, units and missing values specified; an important element is missing or unclear.",
+            "80": "Mostly meets target: Fields, units and missing values specified; one minor omission.",
+            "100": "Fields, units and missing values specified"
+          }
+        },
+        {
+          "name": "Usability",
+          "weight": 25,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Testable instructions, exception and escalation path; major revision needed.",
+            "60": "Partially meets target: Testable instructions, exception and escalation path; an important element is missing or unclear.",
+            "80": "Mostly meets target: Testable instructions, exception and escalation path; one minor omission.",
+            "100": "Testable instructions, exception and escalation path"
+          }
+        },
+        {
+          "name": "Accessible presentation",
+          "weight": 20,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Scannable headings and meaningful labels; major revision needed.",
+            "60": "Partially meets target: Scannable headings and meaningful labels; an important element is missing or unclear.",
+            "80": "Mostly meets target: Scannable headings and meaningful labels; one minor omission.",
+            "100": "Scannable headings and meaningful labels"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Revision and peer review",
+      "criteria": [
+        {
+          "name": "Diagnosis",
+          "weight": 25,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Identifies higher-order rhetorical concerns; major revision needed.",
+            "60": "Partially meets target: Identifies higher-order rhetorical concerns; an important element is missing or unclear.",
+            "80": "Mostly meets target: Identifies higher-order rhetorical concerns; one minor omission.",
+            "100": "Identifies higher-order rhetorical concerns"
+          }
+        },
+        {
+          "name": "Actionable feedback",
+          "weight": 25,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Specific, respectful comments tied to criteria; major revision needed.",
+            "60": "Partially meets target: Specific, respectful comments tied to criteria; an important element is missing or unclear.",
+            "80": "Mostly meets target: Specific, respectful comments tied to criteria; one minor omission.",
+            "100": "Specific, respectful comments tied to criteria"
+          }
+        },
+        {
+          "name": "Substantive revision",
+          "weight": 30,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Revision improves evidence and organization; major revision needed.",
+            "60": "Partially meets target: Revision improves evidence and organization; an important element is missing or unclear.",
+            "80": "Mostly meets target: Revision improves evidence and organization; one minor omission.",
+            "100": "Revision improves evidence and organization"
+          }
+        },
+        {
+          "name": "Reflection",
+          "weight": 20,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Explains changes with concrete examples; major revision needed.",
+            "60": "Partially meets target: Explains changes with concrete examples; an important element is missing or unclear.",
+            "80": "Mostly meets target: Explains changes with concrete examples; one minor omission.",
+            "100": "Explains changes with concrete examples"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Oral executive briefing",
+      "criteria": [
+        {
+          "name": "Decision and audience",
+          "weight": 25,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Opens with actionable decision; major revision needed.",
+            "60": "Partially meets target: Opens with actionable decision; an important element is missing or unclear.",
+            "80": "Mostly meets target: Opens with actionable decision; one minor omission.",
+            "100": "Opens with actionable decision"
+          }
+        },
+        {
+          "name": "Evidence accuracy",
+          "weight": 30,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Correct measures and limits stated orally; major revision needed.",
+            "60": "Partially meets target: Correct measures and limits stated orally; an important element is missing or unclear.",
+            "80": "Mostly meets target: Correct measures and limits stated orally; one minor omission.",
+            "100": "Correct measures and limits stated orally"
+          }
+        },
+        {
+          "name": "Delivery and timing",
+          "weight": 20,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Clear structure within allotted time; major revision needed.",
+            "60": "Partially meets target: Clear structure within allotted time; an important element is missing or unclear.",
+            "80": "Mostly meets target: Clear structure within allotted time; one minor omission.",
+            "100": "Clear structure within allotted time"
+          }
+        },
+        {
+          "name": "Questions and integrity",
+          "weight": 25,
+          "anchors": {
+            "0": "Not demonstrated in submitted work.",
+            "40": "Limited evidence of target: Responds accurately and admits unknowns; major revision needed.",
+            "60": "Partially meets target: Responds accurately and admits unknowns; an important element is missing or unclear.",
+            "80": "Mostly meets target: Responds accurately and admits unknowns; one minor omission.",
+            "100": "Responds accurately and admits unknowns"
+          }
+        }
+      ]
+    }
+  ],
+  "version": "5.0",
+  "demos": [
+    {
+      "title": "From causal claim to decision-ready memorandum",
+      "module": 4,
+      "steps": [
+        {
+          "time": "0–3",
+          "activity": "Show 78/100 vs 60/100; ask what measure is being compared.",
+          "check": "Learners identify completion and denominator."
+        },
+        {
+          "time": "3–6",
+          "activity": "Model percentage points vs relative change; mark the unsupported causal verb.",
+          "check": "Learners calculate 18 pp and 30% relative difference."
+        },
+        {
+          "time": "6–11",
+          "activity": "Pairs revise the initial claim for a director.",
+          "check": "Revision states measure and nonrandom assignment."
+        },
+        {
+          "time": "11–15",
+          "activity": "Exchange drafts using evidence-brief rubric.",
+          "check": "Peer identifies one strength and one needed qualifier."
+        },
+        {
+          "time": "15–18",
+          "activity": "Compare the model; invite a different bounded recommendation.",
+          "check": "Learners explain why action is proportionate."
+        },
+        {
+          "time": "18–20",
+          "activity": "Exit ticket: write one supported claim and one unknown.",
+          "check": "Assess accurate unit and explicit limitation."
+        }
+      ]
+    },
+    {
+      "title": "Crisis updates without speculation",
+      "module": 11,
+      "steps": [
+        {
+          "time": "0–3",
+          "activity": "Read the Harborline case; list confirmed and unknown facts.",
+          "check": "Learners distinguish reports from customers."
+        },
+        {
+          "time": "3–6",
+          "activity": "Mark promises in the weak draft.",
+          "check": "Identify restoration time as unknown."
+        },
+        {
+          "time": "6–11",
+          "activity": "Draft a 60-word public update with next-update time.",
+          "check": "Status, unit, time and next action present."
+        },
+        {
+          "time": "11–15",
+          "activity": "Pair review for empathy, clarity and unsupported claims.",
+          "check": "Give one concrete revision."
+        },
+        {
+          "time": "15–18",
+          "activity": "Compare model; revise the internal escalation line.",
+          "check": "Protect contact information and unresolved reports."
+        },
+        {
+          "time": "18–20",
+          "activity": "Exit ticket: distinguish a controllable promise from a prediction.",
+          "check": "Correct example and reason."
+        }
+      ]
+    },
+    {
+      "title": "Writing conference: higher-order feedback",
+      "module": 16,
+      "steps": [
+        {
+          "time": "0–3",
+          "activity": "Read Cedarworks student excerpt and identify its purpose.",
+          "check": "Name reader, action and strongest evidence."
+        },
+        {
+          "time": "3–6",
+          "activity": "Model a respectful higher-order comment.",
+          "check": "Prioritize recommendation before sentence mechanics."
+        },
+        {
+          "time": "6–11",
+          "activity": "Role-play instructor/student; ask student to explain their goal.",
+          "check": "Student identifies a revision target."
+        },
+        {
+          "time": "11–15",
+          "activity": "Revise one sentence and compare meaning.",
+          "check": "Accurate denominator and proposed status retained."
+        },
+        {
+          "time": "15–18",
+          "activity": "Apply revision rubric; discuss multilingual access options.",
+          "check": "Common outcome, flexible participation."
+        },
+        {
+          "time": "18–20",
+          "activity": "Exit ticket: write a feedback note and next action.",
+          "check": "Specific, actionable, respectful feedback."
+        }
+      ]
+    }
+  ]
+}
