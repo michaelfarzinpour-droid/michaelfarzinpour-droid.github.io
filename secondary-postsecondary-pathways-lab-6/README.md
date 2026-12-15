@@ -1,7 +1,4 @@
 # Secondary & Postsecondary Pathways, Education Policy & Advanced Causal Inference Research Lab 6.0
-
-**Publication status: interactive preview only.** The two HTML pages are published; the remaining source, data and documentation files described below are not yet transferred. Reproduction instructions apply to the complete local ZIP package, not this partial online folder.
-
 Independent AI-assisted portfolio prepared for Michael Farzinpour, PhD. No affiliation with AIR, commissioned evaluation, real student data or observed causal effects.
 
 Open `index.html` (12 new sections) and `version5.html` (12 archived foundational sections). Dashboard controls use precomputed results, not live statistical execution. Historical ECS 51-jurisdiction policy codes are separate from all synthetic data. Federal raw file retrieval was blocked; published federal aggregates are retained in the Version 5 archive. R is not installed; R scripts were not executed. Named modern DiD packages and robust bias-corrected RD were not run.
