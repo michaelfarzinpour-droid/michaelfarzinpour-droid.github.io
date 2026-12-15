@@ -1,0 +1,9 @@
+# Voice of the Member operations manual (fictional)
+
+**Owner:** MX Director; analyst maintains scorecard, quality log and work queue. **Cadence:** daily delivery/exclusion review, weekly journey and action review, monthly committee. Apply one invitation per member per rolling 30 days, suppress opt-outs and uncontactable records, record bounced deliveries. A valid response requires delivered episode, unique first valid record, all required in-range ratings, completion and duration ≥15 seconds. Retain original export and exclusion log; never edit source ratings silently.
+
+## Survey instrument
+After a service episode: (1) How likely are you to recommend this credit union? 0–10; (2) How satisfied were you with this experience? 1–5; (3) How easy was it to resolve your need? 1–7; (4) Optional: What worked well or could improve? Include a privacy notice, voluntary participation and a separate secure path for sensitive complaints. Do not ask for account numbers, authentication secrets or card details. Accessible testing, translations and cognitive interviews are prerequisites, not completed work. Provide a no-contact opt-out route.
+
+## Operational controls
+Use delivery counts as response denominator. Check device/channel mix and timestamps before trend interpretation. Suppress survey scores under n=30; provide counts, nonresponse sensitivity and caveats. Feedback risk terms route to trained human reviewers; confidence alone cannot close a case. Risk/compliance own regulatory obligations and actual deadlines. Validate closure evidence, owners and blockers. Weekly reconciliation: raw rows = valid + excluded; deliveries ≥ valid; one valid response per episode; cooldown; complaints reconciled by status. Monthly sign-off: review dictionary version, sample sizes, exceptions, trends, action evidence and proposed decisions. Maintain role-based access, documented retention and approved data transfers. No real platform integration is claimed.
