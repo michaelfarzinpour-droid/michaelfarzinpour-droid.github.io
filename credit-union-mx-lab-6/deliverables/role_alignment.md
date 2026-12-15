@@ -1,0 +1,3 @@
+# Role alignment — Lead Member Experience Analyst
+
+Job responsibilities are mapped to tangible work samples: insight generation → scorecard and digital investigation; measurement and governance → metric dictionary, RACI, process control, Excel; journey transformation → stage events and service blueprints; VoM operations → invitation policy, QC and UAT; cross-functional enablement → owner register and committee briefing; closed-loop tracking → action register and evidence gates; benchmarking → dated public aggregate register; stewardship → privacy and validation controls; advanced analytics → mature-outcome models and text taxonomy. No employment, live platform deployment, certification, realized savings or independent applicant execution is asserted.
