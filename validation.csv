@@ -1,0 +1,45 @@
+check,pass
+cohort row count,True
+unique cohort ids,True
+40 districts,True
+80 schools,True
+8 cohorts,True
+school district nesting,True
+32 students per school cohort,True
+exposure coding,True
+post coding,True
+equal treatment district counts,True
+gpa range,True
+work learning subset CTE,True
+persistence nested,True
+credential nested,True
+wave count,True
+unique id wave,True
+wave linkage,True
+missingness indicator,True
+RD sample,True
+RD unique ids,True
+RD eligibility,True
+RCT sample,True
+RCT unique ids,True
+RCT balanced school assignment,True
+RCT 60 per school,True
+finite coefficients,True
+positive SE,True
+ordered CI,True
+event reference,True
+bounds ordered,True
+power monotonic clusters,True
+binary treated,True
+binary post,True
+binary exposure,True
+binary low_income,True
+binary rural,True
+binary dual_enrollment,True
+binary cte,True
+binary work_based_learning,True
+binary advanced_coursework,True
+binary enrolled,True
+binary persisted,True
+binary credential,True
+binary employed,True

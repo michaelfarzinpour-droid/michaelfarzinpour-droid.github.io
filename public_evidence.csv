@@ -1,0 +1,9 @@
+metric,population,period,value,unit,source_id
+Dual or concurrent enrollment offered,Public schools with grades 9–12,2017–18,82,percent,E1
+Courses for postsecondary credit in high school,HSLS:09 cohort respondents,High school through 2013,34,percent,E2
+Courses for postsecondary credit; parent bachelor degree or higher,HSLS:09 cohort respondents,High school through 2013,42,percent,E2
+Courses for postsecondary credit; parent less than high school diploma,HSLS:09 cohort respondents,High school through 2013,26,percent,E2
+Dual enrollment participation,Students,2002–03,800000,approximate count,E3
+Dual enrollment participation,Students,2022–23,2500000,approximate count,E3
+Associate degree as highest award; CTE concentrators,2013 public high school graduates ever enrolled by June 2021,2021,14,percent,E4
+Associate degree as highest award; nonconcentrators,2013 public high school graduates ever enrolled by June 2021,2021,9,percent,E4

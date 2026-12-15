@@ -1,0 +1,139 @@
+check,passed
+cohort count,True
+follow-up count,True
+unique IDs,True
+states,True
+districts,True
+schools,True
+school nesting,True
+district nesting,True
+cohort balance,True
+adoption balance,True
+exposure logic,True
+untreated truth,True
+GPA bounds,True
+nested persistence,True
+nested credential,True
+nested work-based learning,True
+wave unique,True
+wave linkage,True
+wave missing flag,True
+four waves per ID,True
+group time comparisons,True
+reference omitted,True
+bootstrap shape,True
+bootstrap finite,True
+RD cutoff,True
+RD unique,True
+ITS monthly,True
+ITS post,True
+RCT count,True
+RCT IDs,True
+RCT school assignment,True
+RCT arm balance,True
+RCT school size,True
+RCT missing flag,True
+RCT first stage,True
+AIPW sample,True
+AIPW propensity bounds,True
+AIPW finite,True
+AIPW predictions valid,True
+policy count,True
+eligibility count,True
+notification count,True
+policy blanks,True
+fictional cases,True
+binary exposed,True
+binary low_income,True
+binary enrolled,True
+binary persisted,True
+binary credential,True
+binary employed,True
+binary cte,True
+binary dual,True
+binary ap,True
+binary wbl,True
+wave 1 count,True
+wave 1 binary,True
+wave 1 label,True
+wave 2 count,True
+wave 2 binary,True
+wave 2 label,True
+wave 3 count,True
+wave 3 binary,True
+wave 3 label,True
+wave 4 count,True
+wave 4 binary,True
+wave 4 label,True
+Group-time DiD finite,True
+Group-time DiD SE positive,True
+Group-time DiD CI ordered,True
+Conventional TWFE finite,True
+Conventional TWFE SE positive,True
+Conventional TWFE CI ordered,True
+RD triangular h=4 finite,True
+RD triangular h=4 SE positive,True
+RD triangular h=4 CI ordered,True
+RD income balance h=4 finite,True
+RD income balance h=4 SE positive,True
+RD income balance h=4 CI ordered,True
+RD triangular h=6 finite,True
+RD triangular h=6 SE positive,True
+RD triangular h=6 CI ordered,True
+RD income balance h=6 finite,True
+RD income balance h=6 SE positive,True
+RD income balance h=6 CI ordered,True
+RD triangular h=8 finite,True
+RD triangular h=8 SE positive,True
+RD triangular h=8 CI ordered,True
+RD income balance h=8 finite,True
+RD income balance h=8 SE positive,True
+RD income balance h=8 CI ordered,True
+RD triangular h=10 finite,True
+RD triangular h=10 SE positive,True
+RD triangular h=10 CI ordered,True
+RD income balance h=10 finite,True
+RD income balance h=10 SE positive,True
+RD income balance h=10 CI ordered,True
+RD triangular h=12 finite,True
+RD triangular h=12 SE positive,True
+RD triangular h=12 CI ordered,True
+RD income balance h=12 finite,True
+RD income balance h=12 SE positive,True
+RD income balance h=12 CI ordered,True
+RD triangular h=15 finite,True
+RD triangular h=15 SE positive,True
+RD triangular h=15 CI ordered,True
+RD income balance h=15 finite,True
+RD income balance h=15 SE positive,True
+RD income balance h=15 CI ordered,True
+CITS HAC 1 finite,True
+CITS HAC 1 SE positive,True
+CITS HAC 1 CI ordered,True
+CITS HAC 3 finite,True
+CITS HAC 3 SE positive,True
+CITS HAC 3 CI ordered,True
+CITS HAC 6 finite,True
+CITS HAC 6 SE positive,True
+CITS HAC 6 CI ordered,True
+CITS HAC 12 finite,True
+CITS HAC 12 SE positive,True
+CITS HAC 12 CI ordered,True
+Cluster RCT full ITT finite,True
+Cluster RCT full ITT SE positive,True
+Cluster RCT full ITT CI ordered,True
+Cluster RCT first stage finite,True
+Cluster RCT first stage SE positive,True
+Cluster RCT first stage CI ordered,True
+Cluster RCT complete-case ITT finite,True
+Cluster RCT complete-case ITT SE positive,True
+Cluster RCT complete-case ITT CI ordered,True
+Cluster RCT GPA balance finite,True
+Cluster RCT GPA balance SE positive,True
+Cluster RCT GPA balance CI ordered,True
+Cross-fitted AIPW CTE employment finite,True
+Cross-fitted AIPW CTE employment SE positive,True
+Cross-fitted AIPW CTE employment CI ordered,True
+Income effect interaction finite,True
+Income effect interaction SE positive,True
+Income effect interaction CI ordered,True

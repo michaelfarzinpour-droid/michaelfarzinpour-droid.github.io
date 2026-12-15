@@ -1,0 +1,563 @@
+{
+  "models": [
+    {
+      "model": "DiD / district and cohort FE",
+      "estimate": 0.0465893957,
+      "se": 0.0143022005,
+      "lower": 0.0176604646,
+      "upper": 0.0755183267,
+      "p": 0.002331308,
+      "n": 20480,
+      "clusters": 40,
+      "truth": 0.06
+    },
+    {
+      "model": "Pre-policy placebo",
+      "estimate": 0.0119408768,
+      "se": 0.0192356475,
+      "lower": -0.0269668927,
+      "upper": 0.0508486462,
+      "p": 0.5383633905,
+      "n": 10240,
+      "clusters": 40,
+      "truth": 0.0
+    },
+    {
+      "model": "Comparative ITS level change",
+      "estimate": 0.014609375,
+      "se": 0.0271330561,
+      "lower": -0.0402724113,
+      "upper": 0.0694911613,
+      "p": 0.5933371409,
+      "n": 20480,
+      "clusters": 40,
+      "truth": 0.06
+    },
+    {
+      "model": "Comparative ITS slope change",
+      "estimate": -0.006953125,
+      "se": 0.0098391803,
+      "lower": -0.0268547456,
+      "upper": 0.0129484956,
+      "p": 0.4839680547,
+      "n": 20480,
+      "clusters": 40,
+      "truth": 0.0
+    },
+    {
+      "model": "RD bandwidth \u00b15",
+      "estimate": 0.058285181,
+      "se": 0.0441210403,
+      "lower": -0.029535553,
+      "upper": 0.146105915,
+      "p": 0.190305337,
+      "n": 2013,
+      "clusters": 80,
+      "truth": 0.08
+    },
+    {
+      "model": "RD bandwidth \u00b110",
+      "estimate": 0.0696045178,
+      "se": 0.0313012974,
+      "lower": 0.0073008439,
+      "upper": 0.1319081917,
+      "p": 0.0290250796,
+      "n": 4025,
+      "clusters": 80,
+      "truth": 0.08
+    },
+    {
+      "model": "RD bandwidth \u00b115",
+      "estimate": 0.0774829947,
+      "se": 0.0241841375,
+      "lower": 0.0293456731,
+      "upper": 0.1256203163,
+      "p": 0.0019560262,
+      "n": 5974,
+      "clusters": 80,
+      "truth": 0.08
+    },
+    {
+      "model": "RD covariate continuity \u00b110",
+      "estimate": -0.0036858672,
+      "se": 0.0266312154,
+      "lower": -0.0566939755,
+      "upper": 0.0493222411,
+      "p": 0.8902733109,
+      "n": 4025,
+      "clusters": 80,
+      "truth": 0.0
+    },
+    {
+      "model": "RCT advising ITT",
+      "estimate": 0.0472384517,
+      "se": 0.01334848,
+      "lower": 0.0206689668,
+      "upper": 0.0738079365,
+      "p": 0.0006766564,
+      "n": 4800,
+      "clusters": 80,
+      "truth": 0.045
+    },
+    {
+      "model": "RCT baseline GPA balance",
+      "estimate": -0.0007591473,
+      "se": 0.0185646518,
+      "lower": -0.0377111623,
+      "upper": 0.0361928678,
+      "p": 0.9674850998,
+      "n": 4800,
+      "clusters": 80,
+      "truth": 0.0
+    },
+    {
+      "model": "DiD low-income subgroup",
+      "estimate": 0.0165530469,
+      "se": 0.0194656711,
+      "lower": -0.0228199892,
+      "upper": 0.055926083,
+      "p": 0.4003094444,
+      "n": 8857,
+      "clusters": 40,
+      "truth": 0.06
+    },
+    {
+      "model": "DiD other-income subgroup",
+      "estimate": 0.0688124241,
+      "se": 0.0181268113,
+      "lower": 0.0321474876,
+      "upper": 0.1054773606,
+      "p": 0.0005010974,
+      "n": 11623,
+      "clusters": 40,
+      "truth": 0.06
+    }
+  ],
+  "event": [
+    {
+      "year": 2016,
+      "estimate": -0.035879315335482026,
+      "lower": -0.08386915559047345,
+      "upper": 0.01211052491950939
+    },
+    {
+      "year": 2017,
+      "estimate": 0.0026689483126536464,
+      "lower": -0.048568626257530105,
+      "upper": 0.05390652288283739
+    },
+    {
+      "year": 2018,
+      "estimate": -0.008682797840419424,
+      "lower": -0.06141319733529205,
+      "upper": 0.04404760165445319
+    },
+    {
+      "year": 2019,
+      "estimate": 0,
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "year": 2020,
+      "estimate": 0.04918237421270938,
+      "lower": -0.004299789146250899,
+      "upper": 0.10266453757166966
+    },
+    {
+      "year": 2021,
+      "estimate": 0.014727001855184881,
+      "lower": -0.0411843329211863,
+      "upper": 0.07063833663155605
+    },
+    {
+      "year": 2022,
+      "estimate": 0.027036752112294136,
+      "lower": -0.02063803666400059,
+      "upper": 0.07471154088858886
+    },
+    {
+      "year": 2023,
+      "estimate": 0.053511058509607856,
+      "lower": 0.009316545316442083,
+      "upper": 0.09770557170277364
+    }
+  ],
+  "trends": [
+    {
+      "cohort": 2016,
+      "treated": 0,
+      "mean": 0.5296875,
+      "size": 1280
+    },
+    {
+      "cohort": 2016,
+      "treated": 1,
+      "mean": 0.5046875,
+      "size": 1280
+    },
+    {
+      "cohort": 2017,
+      "treated": 0,
+      "mean": 0.52734375,
+      "size": 1280
+    },
+    {
+      "cohort": 2017,
+      "treated": 1,
+      "mean": 0.54140625,
+      "size": 1280
+    },
+    {
+      "cohort": 2018,
+      "treated": 0,
+      "mean": 0.51015625,
+      "size": 1280
+    },
+    {
+      "cohort": 2018,
+      "treated": 1,
+      "mean": 0.51640625,
+      "size": 1280
+    },
+    {
+      "cohort": 2019,
+      "treated": 0,
+      "mean": 0.5359375,
+      "size": 1280
+    },
+    {
+      "cohort": 2019,
+      "treated": 1,
+      "mean": 0.5515625,
+      "size": 1280
+    },
+    {
+      "cohort": 2020,
+      "treated": 0,
+      "mean": 0.55859375,
+      "size": 1280
+    },
+    {
+      "cohort": 2020,
+      "treated": 1,
+      "mean": 0.61796875,
+      "size": 1280
+    },
+    {
+      "cohort": 2021,
+      "treated": 0,
+      "mean": 0.57109375,
+      "size": 1280
+    },
+    {
+      "cohort": 2021,
+      "treated": 1,
+      "mean": 0.60546875,
+      "size": 1280
+    },
+    {
+      "cohort": 2022,
+      "treated": 0,
+      "mean": 0.58046875,
+      "size": 1280
+    },
+    {
+      "cohort": 2022,
+      "treated": 1,
+      "mean": 0.6265625,
+      "size": 1280
+    },
+    {
+      "cohort": 2023,
+      "treated": 0,
+      "mean": 0.56796875,
+      "size": 1280
+    },
+    {
+      "cohort": 2023,
+      "treated": 1,
+      "mean": 0.63828125,
+      "size": 1280
+    }
+  ],
+  "subgroups": [
+    {
+      "low_income": 0,
+      "exposure": 0,
+      "dual_enrollment": 0.2521367521,
+      "cte": 0.404019404,
+      "work_based_learning": 0.1176946177,
+      "advanced_coursework": 0.3382998383,
+      "enrolled": 0.5811965812,
+      "persisted": 0.4401709402,
+      "credential": 0.2055902056,
+      "employed": 0.5575190575
+    },
+    {
+      "low_income": 0,
+      "exposure": 1,
+      "dual_enrollment": 0.4296795953,
+      "cte": 0.4020236088,
+      "work_based_learning": 0.1740303541,
+      "advanced_coursework": 0.3362563238,
+      "enrolled": 0.6661045531,
+      "persisted": 0.5281618887,
+      "credential": 0.2768971332,
+      "employed": 0.5784148398
+    },
+    {
+      "low_income": 1,
+      "exposure": 0,
+      "dual_enrollment": 0.1763652641,
+      "cte": 0.4097284393,
+      "work_based_learning": 0.1186213071,
+      "advanced_coursework": 0.2599224112,
+      "enrolled": 0.4897045658,
+      "persisted": 0.3406445837,
+      "credential": 0.141151895,
+      "employed": 0.5569979111
+    },
+    {
+      "low_income": 1,
+      "exposure": 1,
+      "dual_enrollment": 0.350812065,
+      "cte": 0.4116009281,
+      "work_based_learning": 0.1754060325,
+      "advanced_coursework": 0.2580046404,
+      "enrolled": 0.5614849188,
+      "persisted": 0.4069605568,
+      "credential": 0.1823665893,
+      "employed": 0.5865429234
+    }
+  ],
+  "bounds": [
+    {
+      "wave": 1,
+      "exposure": 0,
+      "n": 15360,
+      "missing": 910,
+      "observed_rate": 0.543114186851211,
+      "lower": 0.5109375,
+      "upper": 0.5701822916666667
+    },
+    {
+      "wave": 1,
+      "exposure": 1,
+      "n": 5120,
+      "missing": 331,
+      "observed_rate": 0.6245562747964084,
+      "lower": 0.5841796875,
+      "upper": 0.648828125
+    },
+    {
+      "wave": 2,
+      "exposure": 0,
+      "n": 15360,
+      "missing": 1346,
+      "observed_rate": 0.3987441130298273,
+      "lower": 0.36380208333333336,
+      "upper": 0.45143229166666665
+    },
+    {
+      "wave": 2,
+      "exposure": 1,
+      "n": 5120,
+      "missing": 429,
+      "observed_rate": 0.4766574291195907,
+      "lower": 0.43671875,
+      "upper": 0.5205078125
+    },
+    {
+      "wave": 3,
+      "exposure": 0,
+      "n": 15360,
+      "missing": 1715,
+      "observed_rate": 0.17772077684133383,
+      "lower": 0.15787760416666666,
+      "upper": 0.26953125
+    },
+    {
+      "wave": 3,
+      "exposure": 1,
+      "n": 5120,
+      "missing": 530,
+      "observed_rate": 0.23899782135076253,
+      "lower": 0.2142578125,
+      "upper": 0.3177734375
+    }
+  ],
+  "power": [
+    {
+      "clusters": 40,
+      "students_per_cluster": 60,
+      "icc": 0.01,
+      "design_effect": 1.5899999999999999,
+      "mde": 0.07339881659892533
+    },
+    {
+      "clusters": 60,
+      "students_per_cluster": 60,
+      "icc": 0.01,
+      "design_effect": 1.5899999999999999,
+      "mde": 0.059455701548227775
+    },
+    {
+      "clusters": 80,
+      "students_per_cluster": 60,
+      "icc": 0.01,
+      "design_effect": 1.5899999999999999,
+      "mde": 0.05129329510339227
+    },
+    {
+      "clusters": 100,
+      "students_per_cluster": 60,
+      "icc": 0.01,
+      "design_effect": 1.5899999999999999,
+      "mde": 0.045774785827415315
+    },
+    {
+      "clusters": 40,
+      "students_per_cluster": 60,
+      "icc": 0.03,
+      "design_effect": 2.77,
+      "mde": 0.09687916350282022
+    },
+    {
+      "clusters": 60,
+      "students_per_cluster": 60,
+      "icc": 0.03,
+      "design_effect": 2.77,
+      "mde": 0.07847563350973666
+    },
+    {
+      "clusters": 80,
+      "students_per_cluster": 60,
+      "icc": 0.03,
+      "design_effect": 2.77,
+      "mde": 0.06770206596209216
+    },
+    {
+      "clusters": 100,
+      "students_per_cluster": 60,
+      "icc": 0.03,
+      "design_effect": 2.77,
+      "mde": 0.060418180646057924
+    },
+    {
+      "clusters": 40,
+      "students_per_cluster": 60,
+      "icc": 0.05,
+      "design_effect": 3.95,
+      "mde": 0.11568819457442352
+    },
+    {
+      "clusters": 60,
+      "students_per_cluster": 60,
+      "icc": 0.05,
+      "design_effect": 3.95,
+      "mde": 0.09371163035033095
+    },
+    {
+      "clusters": 80,
+      "students_per_cluster": 60,
+      "icc": 0.05,
+      "design_effect": 3.95,
+      "mde": 0.08084638117137508
+    },
+    {
+      "clusters": 100,
+      "students_per_cluster": 60,
+      "icc": 0.05,
+      "design_effect": 3.95,
+      "mde": 0.07214833392126
+    },
+    {
+      "clusters": 40,
+      "students_per_cluster": 60,
+      "icc": 0.1,
+      "design_effect": 6.9,
+      "mde": 0.15290266011779657
+    },
+    {
+      "clusters": 60,
+      "students_per_cluster": 60,
+      "icc": 0.1,
+      "design_effect": 6.9,
+      "mde": 0.12385669615859891
+    },
+    {
+      "clusters": 80,
+      "students_per_cluster": 60,
+      "icc": 0.1,
+      "design_effect": 6.9,
+      "mde": 0.10685296617753177
+    },
+    {
+      "clusters": 100,
+      "students_per_cluster": 60,
+      "icc": 0.1,
+      "design_effect": 6.9,
+      "mde": 0.095356939575463
+    }
+  ],
+  "checks": {
+    "cohort row count": true,
+    "unique cohort ids": true,
+    "40 districts": true,
+    "80 schools": true,
+    "8 cohorts": true,
+    "school district nesting": true,
+    "32 students per school cohort": true,
+    "exposure coding": true,
+    "post coding": true,
+    "equal treatment district counts": true,
+    "gpa range": true,
+    "work learning subset CTE": true,
+    "persistence nested": true,
+    "credential nested": true,
+    "wave count": true,
+    "unique id wave": true,
+    "wave linkage": true,
+    "missingness indicator": true,
+    "RD sample": true,
+    "RD unique ids": true,
+    "RD eligibility": true,
+    "RCT sample": true,
+    "RCT unique ids": true,
+    "RCT balanced school assignment": true,
+    "RCT 60 per school": true,
+    "finite coefficients": true,
+    "positive SE": true,
+    "ordered CI": true,
+    "event reference": true,
+    "bounds ordered": true,
+    "power monotonic clusters": true,
+    "binary treated": true,
+    "binary post": true,
+    "binary exposure": true,
+    "binary low_income": true,
+    "binary rural": true,
+    "binary dual_enrollment": true,
+    "binary cte": true,
+    "binary work_based_learning": true,
+    "binary advanced_coursework": true,
+    "binary enrolled": true,
+    "binary persisted": true,
+    "binary credential": true,
+    "binary employed": true
+  },
+  "pretrend_p": 0.40763194096010846,
+  "rd_density_counts": {
+    "left": 1072,
+    "right": 941
+  },
+  "counts": {
+    "students": 20480,
+    "waves": 61440,
+    "rd": 8000,
+    "rct": 4800,
+    "schools": 80,
+    "districts": 40
+  }
+}
