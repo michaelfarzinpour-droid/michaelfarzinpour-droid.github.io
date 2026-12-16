@@ -1,0 +1,57 @@
+name: Evidence synthesis lab R replication validation
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/evidence-synthesis-r-validation.yml'
+      - 'systematic-review-evidence-synthesis-meta-analysis-lab-4/analysis/reproduce*.R'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: systematic-review-evidence-synthesis-meta-analysis-lab-4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: release
+          use-public-rspm: true
+      - name: Install statistical packages
+        id: packages
+        run: |
+          mkdir -p outputs/R_validation
+          Rscript -e 'install.packages(c("metafor", "clubSandwich")); stopifnot(requireNamespace("metafor", quietly=TRUE), requireNamespace("clubSandwich", quietly=TRUE)); sessionInfo()' 2>&1 | tee outputs/R_validation/session-info.txt
+        shell: bash
+      - name: Validate original benchmark and simulated review
+        if: "${{ !cancelled() && steps.packages.outcome == 'success' }}"
+        run: Rscript analysis/reproduce_in_R.R 2>&1 | tee outputs/R_validation/v1.txt
+        shell: bash
+      - name: Validate advanced meta-analysis and CR2
+        if: "${{ !cancelled() && steps.packages.outcome == 'success' }}"
+        run: Rscript analysis/reproduce_v2_in_R.R 2>&1 | tee outputs/R_validation/v2.txt
+        shell: bash
+      - name: Validate missing-evidence sensitivity
+        if: "${{ !cancelled() && steps.packages.outcome == 'success' }}"
+        run: Rscript analysis/reproduce_v3_in_R.R 2>&1 | tee outputs/R_validation/v3.txt
+        shell: bash
+      - name: Validate Version 4 adjusted-effect synthesis
+        if: "${{ !cancelled() && steps.packages.outcome == 'success' }}"
+        run: Rscript analysis/reproduce_v4_in_R.R 2>&1 | tee outputs/R_validation/v4.txt
+        shell: bash
+      - name: Preserve R validation outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidence-synthesis-r-validation
+          path: |
+            systematic-review-evidence-synthesis-meta-analysis-lab-4/outputs/R_validation/
+            systematic-review-evidence-synthesis-meta-analysis-lab-4/outputs/R/
+            systematic-review-evidence-synthesis-meta-analysis-lab-4/outputs/R_v2/
+          if-no-files-found: warn
