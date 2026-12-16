@@ -1,0 +1,13 @@
+check,passed,detail
+25 captured live search hits,True,
+10 canonical result IDs,True,
+Search hits deduped by study ID / guide,True,
+All canonical docs have explicit disposition,True,
+Nine distinct candidate study pages,True,
+"Three source-opened study pages, six pending",True,
+Only accessible pages have review extraction,True,
+"Five review-specific records, unique IDs",True,
+Multiple ratings/contrasts not collapsed as studies,True,
+Ten outcome findings with valid review linkage,True,
+Missing values retained and pooling prohibited,True,
+Review with failed WWC rating has no quantitative findings,True,

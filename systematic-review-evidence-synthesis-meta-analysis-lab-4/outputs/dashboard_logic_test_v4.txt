@@ -1,0 +1,1 @@
+PASS: HTML IDs unique; JS payload parse, public filters, mock review filters, writing filters, WWC dispositions and findings, 117-check QA register and export handlers tested in Node DOM stub. Browser rendering and actual downloads not tested.

@@ -1,0 +1,28 @@
+guide_id,citation,grade,design,disposition,family,access,rationale,primary_url,doi
+R6-01,Barbieri et al. (2019),6,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-02,Bryant et al. (2011),1,RCT,Included quantitative,BRY2011,Primary report accessed,"Tutor-led early numeracy, individual RCT; arithmetic combinations, adjusted effect",https://meadowscenter.org/wp-content/uploads/2022/04/Bryant-et-al-2011-IES_early-numeracy-EC1.pdf,10.1177/001440291107800101
+R6-03,Dyson et al. (2015),K,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-04,Dyson et al. (2018),6,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-05,Fien et al. (2016),1,RCT,Excluded intervention,FIEN2016,Primary report accessed,"Digitally delivered NumberShire game, not tutor-led intervention",https://files.eric.ed.gov/fulltext/ED576652.pdf,10.1080/19345747.2015.1119229
+R6-06,Fuchs et al. (2005),1,RCT,Pending full text,FUC2005,Abstract/metadata only,Eligible candidate; primary outcome table not retrieved; do not assume no effect,https://doi.org/10.1037/0022-0663.97.3.493,10.1037/0022-0663.97.3.493
+R6-07,Fuchs et al. (2006),1,RCT,Excluded comparator and intervention,FUC2006,Guide evidence only,Computer-assisted math versus active spelling control; not tutor-led versus usual instruction,,
+R6-08,"Fuchs, Geary, et al. (2013)",1,RCT,Included quantitative,FUC2013,Primary report accessed,Speeded tutoring vs at-risk no-tutoring; nonspeeded arm sensitivity only,https://missstorbeckintegratedmathandlit.weebly.com/uploads/1/9/7/5/19756131/article_one.pdf,10.1037/a0030127
+R6-09,"Fuchs, Malone, et al. (2019)",4–5,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-10,"Fuchs, Malone, et al. (2016)",4,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-11,"Fuchs, Powell, et al. (2008)",3,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-12,Fuchs et al. (2009),3,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-13,Fuchs et al. (2010),3,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-14,"Fuchs, Schumacher, et al. (2013)",4,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-15,"Fuchs, Schumacher, et al. (2016)",4,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-16,Fuchs et al. (2014),4,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-17,"Fuchs, Seethaler, et al. (2008)",3,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-18,"Fuchs, Seethaler, et al. (2019)",1,RCT,Included quantitative,FUC2021,Primary manuscript accessed,"Number-knowledge arm vs at-risk usual instruction, not word-problem arms; 2019 guide manuscript corresponds to final 2021 article",https://frg.vuspedsites.org/wp-content/uploads/2019/05/Schema-Based-Word-Problem-Intervention-WithandWithout-Embedded-Instruction.pdf,10.1037/edu0000467
+R6-19,Gersten et al. (2015),1,Cluster RCT,Excluded allocation,GER2015,Guide evidence only,Cluster RCT rather than individually randomized contrast,,
+R6-20,Kanive et al. (2014),4–5,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-21,Malone et al. (2019),4,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-22,Powell and Driver (2015),1,RCT,Pending full text,POW2015,Abstract/metadata only,Publisher restricts access; two addition arms and control; quantitative fields not verified,https://doi.org/10.1177/0731948714564574,10.1177/0731948714564574
+R6-23,"Powell, Driver, et al. (2015)",2,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-24,"Powell, Fuchs, et al. (2015)",2,Cluster QED,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-25,Powell et al. (2009),3,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-26,Tournaki (2003),2,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,
+R6-27,Wang et al. (2019),3,RCT,Excluded grade,,Not sought,Not grade 1 under bounded corpus scope,,

@@ -1,0 +1,62 @@
+check,passed,detail
+56 public rows,True,
+11 public districts,True,
+Unique public study identifiers,True,
+Unique school within district,True,
+Finite effects and positive variances,True,
+Public study years,True,
+Published Q benchmark,True,578.8640179582235
+Published two-level REML mean,True,0.12793205831771426
+Published nested REML mean,True,0.18471316402397256
+Published nested district variance,True,0.065061943277431
+Published nested school variance,True,0.03273651536221555
+Published nested SE,True,0.0845559179991869
+Optimizers converged,True,
+All 11 leave-one-district fits converge,True,
+Mock record IDs unique,True,
+Mock deduplication reconciles,True,
+Every duplicate links to canonical record,True,
+Screening records exactly deduped corpus,True,
+Full texts match title/abstract adjudication,True,
+Extraction rows match full-text inclusions,True,
+Quality appraisal one per eligible mock study,True,
+Dual extraction covers six fields per study,True,
+Extraction adjudications match canonical packet,True,
+Four incomplete mock estimates excluded,True,
+Positive SDs and sample sizes,True,
+Mock computed effects finite,True,
+Mock model fits converge,True,
+PRISMA-style mock flow balances,True,
+Calendar CR2 estimate matches metafor published .1847,True,0.18471316402397242
+Calendar CR2 SE matches published .0845,True,0.08451964384804382
+Calendar CR2 Satterthwaite df matches published 9.86,True,9.863150771215508
+Calendar CR2 interval matches published limits,True,"(-0.003963117536384508, 0.37338944558432935)"
+Calendar CR2 p-value matches published .0540,True,0.05411185617505437
+48 writing effects and unique study IDs,True,
+Writing effects finite and variances positive,True,
+Writing treatment length missing in two rows,True,
+Writing metacognition missing in two rows,True,
+Valid four grade categories,True,
+Writing REML benchmark .2219,True,0.22192862197764113
+Writing REML tau2 benchmark .0499,True,0.04993867506425649
+Writing Q benchmark 107.1061,True,107.10607147418982
+Writing grade model benchmark intercept .2639,True,0.26390527819260645
+Writing grade 2 coefficient benchmark -.3727,True,-0.37269217739568683
+Writing grade omnibus QM benchmark 5.9748,True,5.974784314986718
+Length coefficient benchmark .0149,True,0.014941677508000115
+Length residual tau2 benchmark .0441,True,0.04409900445477985
+Writing intercept CR2 SE and df benchmark,True,"(0.045967436946105535, 41.0395439050479)"
+Writing length CR2 slope SE and df benchmark,True,"(0.005908069068692421, 19.15857571017165)"
+Writing proxy clusters 45,True,45
+25 captured live search hits,True,
+10 canonical result IDs,True,
+Search hits deduped by study ID / guide,True,
+All canonical docs have explicit disposition,True,
+Nine distinct candidate study pages,True,
+"Three source-opened study pages, six pending",True,
+Only accessible pages have review extraction,True,
+"Five review-specific records, unique IDs",True,
+Multiple ratings/contrasts not collapsed as studies,True,
+Ten outcome findings with valid review linkage,True,
+Missing values retained and pooling prohibited,True,
+Review with failed WWC rating has no quantitative findings,True,

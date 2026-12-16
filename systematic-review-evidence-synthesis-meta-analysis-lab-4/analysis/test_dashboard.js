@@ -1,0 +1,23 @@
+// Lightweight DOM contract test in Node. Does not render CSS or exercise actual browser downloads.
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
+const payload=html.match(/<script type="application\/json" id="payload">([\s\S]*?)<\/script>/)[1];
+const script=html.match(/<script>\s*([\s\S]*?)<\/script>/)[1];
+const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,new Set(ids).size,'duplicate IDs');
+const values={districtFilter:'all',directionFilter:'all',stageFilter:'title',decisionFilter:'all',disagreeFilter:'all',writingGrade:'all',writingMissing:'all',screenStatus:'all',guideDomainFilter:'all',biasFilter:'all',primaryFilter:'all'};
+const els=Object.fromEntries(ids.map(id=>[id,{id,innerHTML:'',textContent:'',value:values[id]||'',hidden:false,add(){},dataset:{},setAttribute(){},addEventListener(){}}]));
+els.payload.textContent=payload;
+let downloaded=null;
+const context=vm.createContext({document:{getElementById:id=>{assert(els[id],id);return els[id]},querySelectorAll:()=>[],createElement:()=>({click(){downloaded=this.download},remove(){}}),body:{append(){}}},window:{scrollTo(){}},Option:function(){},Blob,URL,setTimeout:()=>{},alert:()=>{},console});
+vm.runInContext(script,context);
+const count=id=>(els[id].innerHTML.match(/<tr>/g)||[]).length;
+assert.equal(count('publicRows'),56);els.districtFilter.value='11';els.districtFilter.onchange();assert.equal(count('publicRows'),4);
+els.districtFilter.value='all';els.directionFilter.value='neg';els.directionFilter.onchange();assert(count('publicRows')>0&&count('publicRows')<56);els.exportPublic.onclick();assert.equal(downloaded,'public_effects_filtered.csv');
+assert.equal(count('reviewRows'),260);els.stageFilter.value='full';els.disagreeFilter.value='disagree';els.stageFilter.onchange();assert.equal(count('reviewRows'),17);assert.equal(count('dualRows'),14);
+assert.equal(count('writingRows'),48);els.writingGrade.value='4';els.writingGrade.onchange();assert.equal(count('writingRows'),21);els.writingGrade.value='all';els.writingMissing.value='missing';els.writingMissing.onchange();assert.equal(count('writingRows'),2);
+assert.equal(count('wwcScreens'),10);els.screenStatus.value='Pending source verification';els.screenStatus.onchange();assert.equal(count('wwcScreens'),6);assert.equal(count('wwcReviews'),5);assert.equal(count('wwcFindings'),10);els.exportFindings.onclick();assert.equal(downloaded,'wwc_findings.csv');
+assert.equal(count('qaRows'),117);els.exportReview.onclick();assert.equal(downloaded,'mock_review_filtered.csv');
+assert.equal(count('guideStudies'),27);assert.equal(count('guideDomains'),9);assert.equal(count('guideEffects'),56);els.guideDomainFilter.value='RC';els.guideDomainFilter.onchange();assert.equal(count('guideEffects'),9);els.exportGuideEffects.onclick();assert.equal(downloaded,'wwc_rec6_domain_effects.csv');
+assert.equal(count('biasRows'),27);els.biasFilter.value='-0.2';els.biasFilter.onchange();assert.equal(count('biasRows'),9);els.exportBias.onclick();assert.equal(downloaded,'writing_missing_evidence_grid.csv');assert.equal(count('durationRows'),4);
+assert.equal(count('primaryScreenRows'),27);els.primaryFilter.value='Pending full text';els.primaryFilter.onchange();assert.equal(count('primaryScreenRows'),2);els.exportPrimaryScreen.onclick();assert.equal(downloaded,'v4_primary_screening.csv');els.primaryFilter.value='excluded';els.primaryFilter.onchange();assert.equal(count('primaryScreenRows'),22);assert.equal(count('primaryFamilyRows'),6);assert.equal(count('primaryEffectRows'),5);assert.equal(count('primaryRawRows'),5);assert.equal(count('primaryScenarioRows'),12);assert.equal(count('primaryAppraisalRows'),3);els.exportPrimaryScenarios.onclick();assert.equal(downloaded,'v4_meta_sensitivity.csv');
+console.log('PASS: HTML IDs unique; JS payload parse, public filters, mock review filters, writing filters, WWC dispositions and findings, 117-check QA register and export handlers tested in Node DOM stub. Browser rendering and actual downloads not tested.');

@@ -1,0 +1,23 @@
+# Companion R replication for Version 2.0. Not executed in build environment.
+# Run from repository root: Rscript analysis/reproduce_v2_in_R.R
+suppressPackageStartupMessages(library(metafor))
+stopifnot(requireNamespace("clubSandwich",quietly=TRUE))
+dir.create("outputs/R_v2",showWarnings=FALSE,recursive=TRUE)
+d <- read.csv("data/public_school_calendar.csv")
+fit <- rma.mv(yi,vi,random=~1|district/study,data=d,method="REML")
+rb <- robust(fit,cluster=d$district,clubSandwich=TRUE)
+print(rb)
+capture.output(rb, file="outputs/R_v2/calendar_CR2.txt")
+w <- read.csv("data/public_writing_to_learn.csv")
+wr <- rma(yi,vi,data=w,method="REML")
+whk <- rma(yi,vi,data=w,method="REML",test="knha")
+gr <- rma(yi,vi,mods=~factor(grade),data=w,method="REML")
+wl <- subset(w,!is.na(length_weeks))
+ln <- rma(yi,vi,mods=~length_weeks,data=wl,method="REML")
+cr <- robust(wr,cluster=w$id,clubSandwich=TRUE)
+lcr <- robust(ln,cluster=wl$id,clubSandwich=TRUE)
+proxy <- robust(wr,cluster=interaction(w$author_group,w$year),clubSandwich=TRUE)
+k12 <- rma(yi,vi,data=subset(w,grade<4),method="REML")
+stopifnot(abs(coef(wr)[1]-.2219)<.00015,abs(wr$tau2-.0499)<.00015,
+          abs(coef(ln)[2]-.0149)<.00015)
+capture.output(wr,whk,gr,ln,cr,lcr,proxy,k12,sessionInfo(), file="outputs/R_v2/writing_models.txt")

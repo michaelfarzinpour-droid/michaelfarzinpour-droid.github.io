@@ -1,0 +1,37 @@
+canonical_id,design,assignment,overall_attrition,abs_baseline_smd,outcome_comparability,confounding_flag,training_flag,official_wwc_rating
+M007,Randomized,Documented,0.196,0.047,Comparable,No evident concern,Lower concern,Not assessed
+M008,Randomized,Documented,0.041,0.168,Comparable,No evident concern,Lower concern,Not assessed
+M015,Randomized,Documented,0.026,0.329,Comparable,No evident concern,Higher concern,Not assessed
+M022,Randomized,Documented,0.098,0.106,Unclear,No evident concern,Higher concern,Not assessed
+M055,Randomized,Documented,0.045,0.059,Comparable,No evident concern,Lower concern,Not assessed
+M061,Randomized,Unclear,0.082,0.032,Comparable,No evident concern,Higher concern,Not assessed
+M073,Randomized,Documented,0.086,0.007,Unclear,No evident concern,Higher concern,Not assessed
+M076,Quasi-experimental,Not randomized,0.124,0.057,Comparable,No evident concern,Lower concern,Not assessed
+M080,Quasi-experimental,Not randomized,0.029,0.122,Comparable,No evident concern,Lower concern,Not assessed
+M096,Randomized,Unclear,0.127,0.302,Comparable,No evident concern,Higher concern,Not assessed
+M100,Quasi-experimental,Not randomized,0.06,0.244,Comparable,Potential confounding,Higher concern,Not assessed
+M102,Randomized,Documented,0.197,0.102,Comparable,No evident concern,Lower concern,Not assessed
+M105,Randomized,Documented,0.104,0.258,Comparable,No evident concern,Higher concern,Not assessed
+M109,Quasi-experimental,Not randomized,0.295,0.11,Comparable,No evident concern,Higher concern,Not assessed
+M110,Quasi-experimental,Not randomized,0.261,0.056,Comparable,No evident concern,Higher concern,Not assessed
+M117,Randomized,Documented,0.243,0.358,Comparable,No evident concern,Higher concern,Not assessed
+M118,Randomized,Documented,0.21,0.201,Comparable,No evident concern,Higher concern,Not assessed
+M139,Quasi-experimental,Not randomized,0.164,0.175,Comparable,No evident concern,Lower concern,Not assessed
+M140,Randomized,Documented,0.034,0.081,Comparable,No evident concern,Lower concern,Not assessed
+M142,Randomized,Documented,0.134,0.043,Unclear,No evident concern,Higher concern,Not assessed
+M143,Quasi-experimental,Not randomized,0.17,0.185,Comparable,No evident concern,Lower concern,Not assessed
+M149,Quasi-experimental,Not randomized,0.112,0.162,Comparable,Potential confounding,Higher concern,Not assessed
+M156,Quasi-experimental,Not randomized,0.213,0.152,Comparable,No evident concern,Higher concern,Not assessed
+M170,Quasi-experimental,Not randomized,0.245,0.204,Comparable,No evident concern,Higher concern,Not assessed
+M171,Randomized,Documented,0.21,0.054,Comparable,No evident concern,Higher concern,Not assessed
+M175,Randomized,Documented,0.075,0.246,Comparable,No evident concern,Lower concern,Not assessed
+M183,Randomized,Documented,0.263,0.173,Comparable,No evident concern,Higher concern,Not assessed
+M184,Randomized,Documented,0.166,0.046,Comparable,No evident concern,Lower concern,Not assessed
+M194,Randomized,Documented,0.171,0.028,Comparable,No evident concern,Lower concern,Not assessed
+M198,Quasi-experimental,Not randomized,0.297,0.069,Comparable,Potential confounding,Higher concern,Not assessed
+M204,Randomized,Documented,0.103,0.468,Comparable,No evident concern,Higher concern,Not assessed
+M239,Randomized,Documented,0.217,0.052,Comparable,No evident concern,Higher concern,Not assessed
+M241,Randomized,Documented,0.064,0.159,Comparable,No evident concern,Lower concern,Not assessed
+M252,Quasi-experimental,Not randomized,0.29,0.133,Comparable,Potential confounding,Higher concern,Not assessed
+M255,Randomized,Documented,0.124,0.005,Comparable,No evident concern,Lower concern,Not assessed
+M260,Quasi-experimental,Not randomized,0.274,0.029,Comparable,No evident concern,Higher concern,Not assessed

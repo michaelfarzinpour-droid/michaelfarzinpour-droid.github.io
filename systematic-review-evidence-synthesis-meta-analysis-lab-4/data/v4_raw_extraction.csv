@@ -1,0 +1,6 @@
+family,report,outcome,domain,nt,mt,sdt,nc,mc,sdc,source,url,analysis_role
+BRY2011,Bryant et al. (2011),SAT-10 Mathematics Procedures,Broader computation,139,95.7,13.24,64,92.56,13.59,"Table 4, p. 17",https://meadowscenter.org/wp-content/uploads/2022/04/Bryant-et-al-2011-IES_early-numeracy-EC1.pdf,Alternate outcome (not fluency)
+FUC2013,Fuchs et al. (2013),Simple Arithmetic,Direct fluency,195,33.43,13.89,206,22.18,11.73,Tables 3–4 pp. 67–68,https://missstorbeckintegratedmathandlit.weebly.com/uploads/1/9/7/5/19756131/article_one.pdf,Primary family raw
+FUC2013,Fuchs et al. (2013),Simple Arithmetic,Direct fluency,190,27.84,11.76,206,22.18,11.73,Tables 3–4 pp. 67–68,https://missstorbeckintegratedmathandlit.weebly.com/uploads/1/9/7/5/19756131/article_one.pdf,Alternative nonspeeded arm
+FUC2013,Fuchs et al. (2019) reanalysis,Arithmetic,Direct fluency,199,33.27,14.02,213,22.18,11.58,"Table 1, p. 151; comparison N p. 150",https://files.eric.ed.gov/fulltext/ED591535.pdf,Same-family alternative raw
+FUC2021,"Fuchs, Seethaler et al. (2021)",Arithmetic Combinations,Direct fluency,92,24.32,13.33,104,16.16,11.47,Manuscript Table 1,https://frg.vuspedsites.org/wp-content/uploads/2019/05/Schema-Based-Word-Problem-Intervention-WithandWithout-Embedded-Instruction.pdf,Primary family raw

@@ -1,0 +1,368 @@
+{
+  "public": {
+    "fixed": {
+      "estimate": 0.046407186321596454,
+      "se": 0.009189679794801151,
+      "lo": 0.028395413923786198,
+      "hi": 0.06441895871940671,
+      "Q": 578.8640179582235,
+      "df": 55,
+      "p": 1.796830301934666e-88,
+      "I2_Q": 90.49863209774263,
+      "typical_variance": 0.004944706329727478
+    },
+    "two_level": {
+      "n": 56,
+      "clusters": null,
+      "estimate": 0.12793205831771426,
+      "se": 0.043870273506585906,
+      "lo": 0.04194632224480588,
+      "hi": 0.21391779439062264,
+      "t_lo": 0.04001406555537276,
+      "t_hi": 0.21585005108005575,
+      "prediction_lo": -0.4612528050355349,
+      "prediction_hi": 0.7171169216709634,
+      "variances": [
+        0.08843847782085253
+      ],
+      "beta": [
+        0.12793205831771426
+      ],
+      "beta_se": [
+        0.043870273506585906
+      ],
+      "df": 55,
+      "converged": true,
+      "I2_REML": 94.70492854285826
+    },
+    "nested": {
+      "n": 56,
+      "clusters": 11,
+      "estimate": 0.18471316402397256,
+      "se": 0.0845559179991869,
+      "lo": 0.018983564745566256,
+      "hi": 0.3504427633023789,
+      "t_lo": -0.0036891620353812493,
+      "t_hi": 0.37311549008332634,
+      "prediction_lo": -0.4502426287577356,
+      "prediction_hi": 0.8196689568056806,
+      "variances": [
+        0.065061943277431,
+        0.03273651536221555
+      ],
+      "beta": [
+        0.18471316402397256
+      ],
+      "beta_se": [
+        0.0845559179991869
+      ],
+      "df": 10,
+      "converged": true,
+      "icc": 0.6652655285413211
+    },
+    "year_moderator": {
+      "n": 56,
+      "clusters": 11,
+      "estimate": 0.178347148730038,
+      "se": 0.08913660249459732,
+      "lo": 0.0036394078406272734,
+      "hi": 0.35305488961944875,
+      "t_lo": -0.023293855070611658,
+      "t_hi": 0.3799881525306877,
+      "prediction_lo": -0.4801111182315212,
+      "prediction_hi": 0.8368054156915972,
+      "variances": [
+        0.07226559620754569,
+        0.03265019268336912
+      ],
+      "beta": [
+        0.178347148730038,
+        0.0531181831630699
+      ],
+      "beta_se": [
+        0.08913660249459732,
+        0.09435794190938442
+      ],
+      "df": 9,
+      "converged": true
+    },
+    "year_slope_per_decade": 0.0531181831630699,
+    "year_slope_se": 0.09435794190938442,
+    "loo_min": 0.12152112099769379,
+    "loo_max": 0.21164534980579627
+  },
+  "mock": {
+    "flow": {
+      "identified": 300,
+      "duplicates": 40,
+      "screened": 260,
+      "title_excluded": 200,
+      "full_text": 60,
+      "full_text_excluded": 24,
+      "included_qualitative": 36,
+      "missing_effect": 4,
+      "quantitative": 32
+    },
+    "title_agreement": {
+      "n": 260,
+      "agreement": 0.8923076923076924,
+      "kappa": 0.7157138394251797,
+      "disagreements": 28,
+      "matrix": {
+        "both_include": 52,
+        "a_include_b_exclude": 14,
+        "a_exclude_b_include": 14,
+        "both_exclude": 180
+      }
+    },
+    "fulltext_agreement": {
+      "n": 60,
+      "agreement": 0.7166666666666667,
+      "kappa": 0.4295302013422819,
+      "disagreements": 17,
+      "matrix": {
+        "both_include": 25,
+        "a_include_b_exclude": 11,
+        "a_exclude_b_include": 6,
+        "both_exclude": 18
+      }
+    },
+    "exclusion_reasons": {
+      "Ineligible design": 6,
+      "Wrong intervention": 6,
+      "Wrong population": 4,
+      "Duplicate study report": 4,
+      "No eligible comparator": 2,
+      "Wrong outcome": 2
+    },
+    "extraction_discrepancies": 14,
+    "extraction_fields": 216,
+    "quality_counts": {
+      "Higher concern": 22,
+      "Lower concern": 14
+    },
+    "models": {
+      "All complete": {
+        "n": 32,
+        "clusters": null,
+        "estimate": 0.26064868829257115,
+        "se": 0.05645230214553287,
+        "lo": 0.15000217608732672,
+        "hi": 0.3712952004978156,
+        "t_lo": 0.14551345898672405,
+        "t_hi": 0.3757839175984182,
+        "prediction_lo": -0.31083951977811974,
+        "prediction_hi": 0.832136896363262,
+        "variances": [
+          0.08182947763969801
+        ],
+        "beta": [
+          0.26064868829257115
+        ],
+        "beta_se": [
+          0.05645230214553287
+        ],
+        "df": 31,
+        "converged": true,
+        "I2_REML": 81.71754980267676
+      },
+      "Randomized only": {
+        "n": 20,
+        "clusters": null,
+        "estimate": 0.27041220098628643,
+        "se": 0.07885927862521515,
+        "lo": 0.11584801488086474,
+        "hi": 0.42497638709170815,
+        "t_lo": 0.10535783391042414,
+        "t_hi": 0.43546656806214873,
+        "prediction_lo": -0.37993648656154083,
+        "prediction_hi": 0.9207608885341136,
+        "variances": [
+          0.10387945849873752
+        ],
+        "beta": [
+          0.27041220098628643
+        ],
+        "beta_se": [
+          0.07885927862521515
+        ],
+        "df": 19,
+        "converged": true,
+        "I2_REML": 84.72244429843474
+      },
+      "Lower concern only": {
+        "n": 12,
+        "clusters": null,
+        "estimate": 0.1568125781446916,
+        "se": 0.09090286888327162,
+        "lo": -0.021357044866520764,
+        "hi": 0.33498220115590394,
+        "t_lo": -0.043263287277145235,
+        "t_hi": 0.35688844356652843,
+        "prediction_lo": -0.4261429163785606,
+        "prediction_hi": 0.7397680726679439,
+        "variances": [
+          0.08019905613049044
+        ],
+        "beta": [
+          0.1568125781446916
+        ],
+        "beta_se": [
+          0.09090286888327162
+        ],
+        "df": 11,
+        "converged": true,
+        "I2_REML": 82.41978839456074
+      }
+    }
+  },
+  "qa": [
+    {
+      "check": "56 public rows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11 public districts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Unique public study identifiers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Unique school within district",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Finite effects and positive variances",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Public study years",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Published Q benchmark",
+      "passed": true,
+      "detail": "578.8640179582235"
+    },
+    {
+      "check": "Published two-level REML mean",
+      "passed": true,
+      "detail": "0.12793205831771426"
+    },
+    {
+      "check": "Published nested REML mean",
+      "passed": true,
+      "detail": "0.18471316402397256"
+    },
+    {
+      "check": "Published nested district variance",
+      "passed": true,
+      "detail": "0.065061943277431"
+    },
+    {
+      "check": "Published nested school variance",
+      "passed": true,
+      "detail": "0.03273651536221555"
+    },
+    {
+      "check": "Published nested SE",
+      "passed": true,
+      "detail": "0.0845559179991869"
+    },
+    {
+      "check": "Optimizers converged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All 11 leave-one-district fits converge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Mock record IDs unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Mock deduplication reconciles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Every duplicate links to canonical record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Screening records exactly deduped corpus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Full texts match title/abstract adjudication",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Extraction rows match full-text inclusions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Quality appraisal one per eligible mock study",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Dual extraction covers six fields per study",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Extraction adjudications match canonical packet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Four incomplete mock estimates excluded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Positive SDs and sample sizes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Mock computed effects finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Mock model fits converge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PRISMA-style mock flow balances",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  }
+}

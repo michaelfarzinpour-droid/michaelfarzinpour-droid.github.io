@@ -1,0 +1,29 @@
+check,passed,detail
+56 public rows,True,
+11 public districts,True,
+Unique public study identifiers,True,
+Unique school within district,True,
+Finite effects and positive variances,True,
+Public study years,True,
+Published Q benchmark,True,578.8640179582235
+Published two-level REML mean,True,0.12793205831771426
+Published nested REML mean,True,0.18471316402397256
+Published nested district variance,True,0.065061943277431
+Published nested school variance,True,0.03273651536221555
+Published nested SE,True,0.0845559179991869
+Optimizers converged,True,
+All 11 leave-one-district fits converge,True,
+Mock record IDs unique,True,
+Mock deduplication reconciles,True,
+Every duplicate links to canonical record,True,
+Screening records exactly deduped corpus,True,
+Full texts match title/abstract adjudication,True,
+Extraction rows match full-text inclusions,True,
+Quality appraisal one per eligible mock study,True,
+Dual extraction covers six fields per study,True,
+Extraction adjudications match canonical packet,True,
+Four incomplete mock estimates excluded,True,
+Positive SDs and sample sizes,True,
+Mock computed effects finite,True,
+Mock model fits converge,True,
+PRISMA-style mock flow balances,True,

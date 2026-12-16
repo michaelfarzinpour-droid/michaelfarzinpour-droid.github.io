@@ -1,0 +1,149 @@
+{
+  "screened": 27,
+  "grade1": 8,
+  "included": 3,
+  "pending": 2,
+  "excluded": 22,
+  "contrast_n": 800,
+  "related_report_excluded": 1,
+  "primary": {
+    "k": 3,
+    "mean": 0.6849532261522665,
+    "tau2": 0.01990008977112792,
+    "alt_tau2": 0.019900089228690878,
+    "normal_low": 0.4771572460585961,
+    "normal_high": 0.8927492062459369,
+    "hk_low": 0.22879305218237078,
+    "hk_high": 1.1411134001221623,
+    "Q": 5.016206888613187,
+    "I2": 60.129236205547876,
+    "q_p": 0.08142251523297946,
+    "hk_scale": 0.9404720150642414,
+    "fixed_mean": 0.7100691180014813,
+    "fixed_low": 0.5801885478681899,
+    "fixed_high": 0.8399496881347728
+  },
+  "scenario_count": 12,
+  "qa": [
+    {
+      "check": "V4 corpus exactly equals all 27 guide IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All 27 dispositions nonempty",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Exactly eight grade-one records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Grade-one dispositions reconcile 3 included, 3 excluded, 2 pending",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Exactly three unique primary family IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Source crosswalk: all primary IDs match included screen IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Primary source-specific N equals guide max N for each included contrast",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "2019 same-family extension identified, not primary",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No treatment arms or alternative outcomes double weighted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Positive finite sampling variances",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "F to t conversion verified",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coefficient to t conversion verified",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Approximate SE back-calculation consistent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Exact gamma correction less than 1 for uncorrected adjusted d",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Raw effect standardization independently agrees with algebraic t conversion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Independent likelihood optimizer verifies REML tau2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Modified HKSJ interval ordered and no narrower than normal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Three leave-one-family-out refits",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Three explicit positive variance-inflation scenarios",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Two primary raw fluency rows, no fallback outcome included",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No source status fabrication for unavailable primary candidates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All extracted rows have source location and URLs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Independent checks remain pending",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Unresolved source sample flow captured for 2 trials",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

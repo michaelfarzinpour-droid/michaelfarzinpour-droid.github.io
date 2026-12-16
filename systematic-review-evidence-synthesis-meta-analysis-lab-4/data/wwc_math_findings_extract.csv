@@ -1,0 +1,11 @@
+finding_id,review_id,measure,domain,period,outcome_n,intervention_mean,comparison_mean,significant_as_displayed,wwc_improvement_index,finding_type,study_id,source_url,variance_for_pooling
+F01,94412-A,STAR Math assessment,General Mathematics Achievement,0 days,675,728.09,716.87,Yes,7.0,Main,94412,https://ies.ed.gov/ncee/WWC/Study/94412,Not supplied in extracted fields; no pooling
+F02,94412-A,STAR Math percent on track,General Mathematics Achievement,0 days,675,27.0,15.0,Yes,17.0,Supplemental,94412,https://ies.ed.gov/ncee/WWC/Study/94412,Not supplied in extracted fields; no pooling
+F03,91083-A,District-administered math test,Mathematics Achievement,0 days,1852,,,Yes,4.0,Main,91083,https://ies.ed.gov/ncee/WWC/Study/91083,Not supplied in extracted fields; no pooling
+F04,91083-A,Researcher-developed math assessment,Mathematics Achievement,0 days,617,,,Yes,5.0,Supplemental; randomly selected subsample,91083,https://ies.ed.gov/ncee/WWC/Study/91083,Not supplied in extracted fields; no pooling
+F05,90512-A,Open Equations,Whole Numbers Computation,6 days,284,12.53,10.61,Yes,13.0,Main,90512,https://ies.ed.gov/ncee/WWC/Study/90512,Not supplied in extracted fields; no pooling
+F06,90512-A,Equal Sign Tasks,Whole Numbers Computation,6 days,284,8.76,7.87,Yes,11.0,Main,90512,https://ies.ed.gov/ncee/WWC/Study/90512,Not supplied in extracted fields; no pooling
+F07,90512-A,Texas Word Problems,Whole Numbers Word Problems,6 days,284,26.19,10.67,Yes,46.0,Main,90512,https://ies.ed.gov/ncee/WWC/Study/90512,Not supplied in extracted fields; no pooling
+F08,90512-B,Equal Sign Tasks,Whole Numbers Computation,6 days,170,10.23,7.16,No,,Main,90512,https://ies.ed.gov/ncee/WWC/Study/90512,Not supplied in extracted fields; no pooling
+F09,90512-B,Open Equations,Whole Numbers Computation,6 days,170,11.18,12.13,No,,Main,90512,https://ies.ed.gov/ncee/WWC/Study/90512,Not supplied in extracted fields; no pooling
+F10,90512-B,Texas Word Problems,Whole Numbers Word Problems,6 days,170,26.84,25.3,No,,Main,90512,https://ies.ed.gov/ncee/WWC/Study/90512,Not supplied in extracted fields; no pooling

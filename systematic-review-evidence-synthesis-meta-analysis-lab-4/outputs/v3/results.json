@@ -1,0 +1,214 @@
+{
+  "guide": {
+    "source_url": "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/WWC2021006-Math-PG.pdf",
+    "studies": 27,
+    "domain_rows": 56,
+    "domains": 9,
+    "without_reservations": 21,
+    "with_reservations": 6,
+    "guide_participants": 4336,
+    "guide_schools": 403,
+    "sum_row_maximum_n": 4331,
+    "page_count": 8,
+    "reconciled_domains": 9
+  },
+  "writing": {
+    "baseline": {
+      "k": 48,
+      "tau2": 0.049938674345167806,
+      "mean": 0.22192862168465646,
+      "low": 0.12229440834892438,
+      "high": 0.3215628350203885,
+      "beta": [
+        0.22192862168465646
+      ],
+      "modified_hk_low": [
+        0.12229440834892438
+      ],
+      "modified_hk_high": [
+        0.3215628350203885
+      ],
+      "score": 1.3642420526593924e-12
+    },
+    "egger": {
+      "intercept": 1.3096222502831212,
+      "se": 0.4836678732561757,
+      "df": 46,
+      "low": 0.33604931686704487,
+      "high": 2.2831951836991973,
+      "p": 0.009479463836050944
+    },
+    "median_variance": 0.0605,
+    "first_grid_interval_includes_zero": {
+      "0": null,
+      "-0.1": 60,
+      "-0.2": 30
+    },
+    "proxy_min": 0.20034884971925748,
+    "proxy_max": 0.23243758653422186,
+    "duration_slope_min": 0.012460420246463873,
+    "duration_slope_max": 0.015380805825931815
+  },
+  "qa": [
+    {
+      "check": "Table C.14 study row count matches guide narrative",
+      "passed": true,
+      "detail": "27"
+    },
+    {
+      "check": "Unique study identifiers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "WWC source ratings reconcile: without reservations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "WWC source ratings reconcile: with reservations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Each study has at least one domain outcome",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No duplicate study-domain entries",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Effects finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Sampling variance unavailable; no fabricated variance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Complete printed-page coverage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All source links and page references retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All source designs accounted for",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Count reconciles with Table C.13: AA",
+      "passed": true,
+      "detail": "(3, 3)"
+    },
+    {
+      "check": "Count reconciles with Table C.13: CC",
+      "passed": true,
+      "detail": "(2, 2)"
+    },
+    {
+      "check": "Count reconciles with Table C.13: GM",
+      "passed": true,
+      "detail": "(5, 5)"
+    },
+    {
+      "check": "Count reconciles with Table C.13: RC",
+      "passed": true,
+      "detail": "(9, 9)"
+    },
+    {
+      "check": "Count reconciles with Table C.13: RK",
+      "passed": true,
+      "detail": "(9, 9)"
+    },
+    {
+      "check": "Count reconciles with Table C.13: RM",
+      "passed": true,
+      "detail": "(8, 8)"
+    },
+    {
+      "check": "Count reconciles with Table C.13: WC",
+      "passed": true,
+      "detail": "(16, 16)"
+    },
+    {
+      "check": "Count reconciles with Table C.13: WK",
+      "passed": true,
+      "detail": "(1, 1)"
+    },
+    {
+      "check": "Count reconciles with Table C.13: WM",
+      "passed": true,
+      "detail": "(3, 3)"
+    },
+    {
+      "check": "All domain observations accounted for",
+      "passed": true,
+      "detail": "56"
+    },
+    {
+      "check": "Printed page extraction counts match visual source progression",
+      "passed": true,
+      "detail": "[4, 3, 3, 3, 4, 4, 3, 3]"
+    },
+    {
+      "check": "Independent REML score-root mean agrees with V2 likelihood optimizer",
+      "passed": true,
+      "detail": "0.22192862168465646"
+    },
+    {
+      "check": "Independent REML score-root tau\u00b2 agrees with V2",
+      "passed": true,
+      "detail": "0.049938674345167806"
+    },
+    {
+      "check": "REML score approximately zero",
+      "passed": true,
+      "detail": "1.3642420526593924e-12"
+    },
+    {
+      "check": "Egger normal equations satisfied",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All baseline scenario fits equal observed data fit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All grid entries finite and internally ordered",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Exactly 27 hypothetical stress scenarios",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "45 author-year proxy deletions",
+      "passed": true,
+      "detail": "45"
+    },
+    {
+      "check": "All original effects represented exactly once in proxy deletion counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Two missing durations and 3 explicit scenario refits",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

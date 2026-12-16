@@ -1,0 +1,261 @@
+canonical_id,reviewer_a,reviewer_b,disagreement,adjudicated,reason,adjudicator
+M001,Include,Exclude,True,Exclude,Wrong population,Scripted training key
+M002,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M003,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M004,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M005,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M006,Exclude,Include,True,Exclude,Wrong population,Scripted training key
+M007,Exclude,Exclude,False,Include,Potentially eligible,Scripted training key
+M008,Include,Include,False,Include,Potentially eligible,Scripted training key
+M009,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M010,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M011,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M012,Include,Exclude,True,Exclude,Wrong intervention,Scripted training key
+M013,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M014,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M015,Include,Include,False,Include,Potentially eligible,Scripted training key
+M016,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M017,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M018,Include,Include,False,Include,Potentially eligible,Scripted training key
+M019,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M020,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M021,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M022,Include,Include,False,Include,Potentially eligible,Scripted training key
+M023,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M024,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M025,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M026,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M027,Include,Include,False,Include,Potentially eligible,Scripted training key
+M028,Exclude,Include,True,Exclude,No eligible comparator,Scripted training key
+M029,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M030,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M031,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M032,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M033,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M034,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M035,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M036,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M037,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M038,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M039,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M040,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M041,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M042,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M043,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M044,Include,Include,False,Include,Potentially eligible,Scripted training key
+M045,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M046,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M047,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M048,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M049,Include,Include,False,Include,Potentially eligible,Scripted training key
+M050,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M051,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M052,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M053,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M054,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M055,Include,Include,False,Include,Potentially eligible,Scripted training key
+M056,Include,Exclude,True,Exclude,Wrong population,Scripted training key
+M057,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M058,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M059,Exclude,Include,True,Exclude,Wrong outcome,Scripted training key
+M060,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M061,Include,Include,False,Include,Potentially eligible,Scripted training key
+M062,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M063,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M064,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M065,Exclude,Include,True,Exclude,Ineligible design,Scripted training key
+M066,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M067,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M068,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M069,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M070,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M071,Include,Exclude,True,Exclude,Wrong population,Scripted training key
+M072,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M073,Include,Include,False,Include,Potentially eligible,Scripted training key
+M074,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M075,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M076,Include,Include,False,Include,Potentially eligible,Scripted training key
+M077,Exclude,Include,True,Exclude,Wrong intervention,Scripted training key
+M078,Include,Exclude,True,Include,Potentially eligible,Scripted training key
+M079,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M080,Include,Exclude,True,Include,Potentially eligible,Scripted training key
+M081,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M082,Include,Exclude,True,Exclude,Wrong intervention,Scripted training key
+M083,Exclude,Exclude,False,Include,Potentially eligible,Scripted training key
+M084,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M085,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M086,Include,Include,False,Include,Potentially eligible,Scripted training key
+M087,Include,Exclude,True,Exclude,Wrong intervention,Scripted training key
+M088,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M089,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M090,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M091,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M092,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M093,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M094,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M095,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M096,Include,Include,False,Include,Potentially eligible,Scripted training key
+M097,Include,Include,False,Include,Potentially eligible,Scripted training key
+M098,Include,Exclude,True,Exclude,No eligible comparator,Scripted training key
+M099,Exclude,Include,True,Exclude,Wrong outcome,Scripted training key
+M100,Include,Include,False,Include,Potentially eligible,Scripted training key
+M101,Include,Include,False,Include,Potentially eligible,Scripted training key
+M102,Include,Include,False,Include,Potentially eligible,Scripted training key
+M103,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M104,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M105,Include,Include,False,Include,Potentially eligible,Scripted training key
+M106,Exclude,Include,True,Exclude,Wrong population,Scripted training key
+M107,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M108,Include,Exclude,True,Exclude,No eligible comparator,Scripted training key
+M109,Include,Include,False,Include,Potentially eligible,Scripted training key
+M110,Exclude,Exclude,False,Include,Potentially eligible,Scripted training key
+M111,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M112,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M113,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M114,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M115,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M116,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M117,Include,Include,False,Include,Potentially eligible,Scripted training key
+M118,Include,Include,False,Include,Potentially eligible,Scripted training key
+M119,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M120,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M121,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M122,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M123,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M124,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M125,Include,Include,False,Include,Potentially eligible,Scripted training key
+M126,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M127,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M128,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M129,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M130,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M131,Include,Exclude,True,Exclude,Wrong population,Scripted training key
+M132,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M133,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M134,Include,Include,False,Include,Potentially eligible,Scripted training key
+M135,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M136,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M137,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M138,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M139,Include,Include,False,Include,Potentially eligible,Scripted training key
+M140,Include,Include,False,Include,Potentially eligible,Scripted training key
+M141,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M142,Include,Exclude,True,Include,Potentially eligible,Scripted training key
+M143,Include,Include,False,Include,Potentially eligible,Scripted training key
+M144,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M145,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M146,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M147,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M148,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M149,Include,Include,False,Include,Potentially eligible,Scripted training key
+M150,Include,Include,False,Exclude,Ineligible design,Scripted training key
+M151,Include,Include,False,Include,Potentially eligible,Scripted training key
+M152,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M153,Exclude,Include,True,Exclude,No eligible comparator,Scripted training key
+M154,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M155,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M156,Include,Include,False,Include,Potentially eligible,Scripted training key
+M157,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M158,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M159,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M160,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M161,Include,Include,False,Include,Potentially eligible,Scripted training key
+M162,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M163,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M164,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M165,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M166,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M167,Include,Include,False,Include,Potentially eligible,Scripted training key
+M168,Include,Include,False,Include,Potentially eligible,Scripted training key
+M169,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M170,Include,Include,False,Include,Potentially eligible,Scripted training key
+M171,Include,Include,False,Include,Potentially eligible,Scripted training key
+M172,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M173,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M174,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M175,Include,Include,False,Include,Potentially eligible,Scripted training key
+M176,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M177,Include,Include,False,Include,Potentially eligible,Scripted training key
+M178,Include,Include,False,Include,Potentially eligible,Scripted training key
+M179,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M180,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M181,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M182,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M183,Include,Exclude,True,Include,Potentially eligible,Scripted training key
+M184,Include,Include,False,Include,Potentially eligible,Scripted training key
+M185,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M186,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M187,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M188,Include,Include,False,Include,Potentially eligible,Scripted training key
+M189,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M190,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M191,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M192,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M193,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M194,Include,Include,False,Include,Potentially eligible,Scripted training key
+M195,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M196,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M197,Include,Include,False,Include,Potentially eligible,Scripted training key
+M198,Include,Include,False,Include,Potentially eligible,Scripted training key
+M199,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M200,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M201,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M202,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M203,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M204,Include,Include,False,Include,Potentially eligible,Scripted training key
+M205,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M206,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M207,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M208,Exclude,Include,True,Exclude,No eligible comparator,Scripted training key
+M209,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M210,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M211,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M212,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M213,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M214,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M215,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M216,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M217,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M218,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M219,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M220,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M221,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M222,Exclude,Include,True,Exclude,Wrong intervention,Scripted training key
+M223,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M224,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M225,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M226,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M227,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M228,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M229,Exclude,Include,True,Exclude,Wrong outcome,Scripted training key
+M230,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M231,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M232,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M233,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M234,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M235,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M236,Include,Include,False,Include,Potentially eligible,Scripted training key
+M237,Exclude,Include,True,Exclude,Wrong intervention,Scripted training key
+M238,Include,Include,False,Include,Potentially eligible,Scripted training key
+M239,Include,Include,False,Include,Potentially eligible,Scripted training key
+M240,Include,Exclude,True,Exclude,Ineligible design,Scripted training key
+M241,Include,Include,False,Include,Potentially eligible,Scripted training key
+M242,Include,Include,False,Include,Potentially eligible,Scripted training key
+M243,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M244,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M245,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M246,Include,Include,False,Include,Potentially eligible,Scripted training key
+M247,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M248,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M249,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M250,Exclude,Exclude,False,Exclude,Ineligible design,Scripted training key
+M251,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M252,Include,Include,False,Include,Potentially eligible,Scripted training key
+M253,Exclude,Include,True,Include,Potentially eligible,Scripted training key
+M254,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M255,Include,Include,False,Include,Potentially eligible,Scripted training key
+M256,Exclude,Exclude,False,Exclude,Wrong population,Scripted training key
+M257,Exclude,Exclude,False,Exclude,Wrong intervention,Scripted training key
+M258,Exclude,Exclude,False,Exclude,No eligible comparator,Scripted training key
+M259,Exclude,Exclude,False,Exclude,Wrong outcome,Scripted training key
+M260,Exclude,Include,True,Include,Potentially eligible,Scripted training key

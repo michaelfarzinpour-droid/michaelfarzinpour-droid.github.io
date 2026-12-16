@@ -1,0 +1,1225 @@
+{
+  "calendar_cr2": {
+    "estimate": [
+      0.18471316402397242
+    ],
+    "se": [
+      0.08451964384804382
+    ],
+    "df": [
+      9.863150771215508
+    ],
+    "p": [
+      0.05411185617505437
+    ],
+    "lo": [
+      -0.003963117536384508
+    ],
+    "hi": [
+      0.37338944558432935
+    ],
+    "leverage": [
+      {
+        "group": "11",
+        "observations": 4,
+        "hat_trace": 0.06761713727699536
+      },
+      {
+        "group": "12",
+        "observations": 4,
+        "hat_trace": 0.09243077753510429
+      },
+      {
+        "group": "18",
+        "observations": 3,
+        "hat_trace": 0.08536539791516182
+      },
+      {
+        "group": "27",
+        "observations": 4,
+        "hat_trace": 0.09506693148994522
+      },
+      {
+        "group": "56",
+        "observations": 4,
+        "hat_trace": 0.09502062374699835
+      },
+      {
+        "group": "58",
+        "observations": 11,
+        "hat_trace": 0.10328498878476178
+      },
+      {
+        "group": "71",
+        "observations": 3,
+        "hat_trace": 0.0894380301075187
+      },
+      {
+        "group": "86",
+        "observations": 8,
+        "hat_trace": 0.103201583081014
+      },
+      {
+        "group": "91",
+        "observations": 6,
+        "hat_trace": 0.0988312278942183
+      },
+      {
+        "group": "108",
+        "observations": 5,
+        "hat_trace": 0.09203040768787436
+      },
+      {
+        "group": "644",
+        "observations": 4,
+        "hat_trace": 0.0777128944804075
+      }
+    ]
+  },
+  "calendar_jackknife": {
+    "estimate": 0.18471316402397256,
+    "se": 0.08271816761556601,
+    "df": 10,
+    "lo": 0.00040560099461711685,
+    "hi": 0.369020727053328,
+    "method": "delete-one-district refit jackknife; centered at full model"
+  },
+  "writing": {
+    "reml": {
+      "n": 48,
+      "p": 1,
+      "tau2": 0.04993867506425649,
+      "beta": [
+        0.22192862197764113
+      ],
+      "se": [
+        0.04603390694965909
+      ],
+      "normal_lo": [
+        0.13170216435630933
+      ],
+      "normal_hi": [
+        0.31215507959897293
+      ],
+      "hksj_lo": [
+        0.12229440854311313
+      ],
+      "hksj_hi": [
+        0.3215628354121691
+      ],
+      "modified_hk_lo": [
+        0.12229440854311313
+      ],
+      "modified_hk_hi": [
+        0.3215628354121691
+      ],
+      "hksj_scale": 1.1574904005073179,
+      "converged": true,
+      "Q": 107.10607147418982,
+      "I2": 58.37281050214823,
+      "fixed": 0.1656263592089174,
+      "PI": [
+        -0.23707366483654452,
+        0.6809309087918267
+      ]
+    },
+    "grade": {
+      "n": 48,
+      "p": 4,
+      "tau2": 0.05393881182984308,
+      "beta": [
+        0.26390527819260645,
+        -0.37269217739568683,
+        0.024846606356576206,
+        -0.015527268585289633
+      ],
+      "se": [
+        0.0897849528194208,
+        0.17051831499246006,
+        0.13642793679883386,
+        0.11600903403344279
+      ],
+      "normal_lo": [
+        0.0879267706665417,
+        -0.7069080747809086,
+        -0.24255214976913814,
+        -0.2429049752908375
+      ],
+      "normal_hi": [
+        0.4398837857186712,
+        -0.0384762800104651,
+        0.29224536248229055,
+        0.21185043812025822
+      ],
+      "hksj_lo": [
+        0.0775802530841685,
+        -0.7265580349221643,
+        -0.25827364877861037,
+        -0.2562734682581972
+      ],
+      "hksj_hi": [
+        0.4502303033010444,
+        -0.018826319869209407,
+        0.3079668614917628,
+        0.2252189310876179
+      ],
+      "modified_hk_lo": [
+        0.0775802530841685,
+        -0.7265580349221643,
+        -0.25827364877861037,
+        -0.2562734682581972
+      ],
+      "modified_hk_hi": [
+        0.4502303033010444,
+        -0.018826319869209407,
+        0.3079668614917628,
+        0.2252189310876179
+      ],
+      "hksj_scale": 1.060295029745635,
+      "converged": true,
+      "QM": 5.974784314986718,
+      "p_omnibus": 0.11284348847641487
+    },
+    "length": {
+      "n": 46,
+      "p": 2,
+      "tau2": 0.04409900445477985,
+      "beta": [
+        0.06918661042461553,
+        0.014941677508000115
+      ],
+      "se": [
+        0.08251623239484408,
+        0.007267798573002813
+      ],
+      "normal_lo": [
+        -0.09254520506927887,
+        0.0006967923049146004
+      ],
+      "normal_hi": [
+        0.23091842591850992,
+        0.029186562711085627
+      ],
+      "hksj_lo": [
+        -0.10486346620807267,
+        -0.00038816562552037616
+      ],
+      "hksj_hi": [
+        0.24323668705730372,
+        0.030271520641520604
+      ],
+      "modified_hk_lo": [
+        -0.10486346620807267,
+        -0.00038816562552037616
+      ],
+      "modified_hk_hi": [
+        0.24323668705730372,
+        0.030271520641520604
+      ],
+      "hksj_scale": 1.0953707088171374,
+      "converged": true
+    },
+    "CR2": {
+      "estimate": [
+        0.2219286219776411
+      ],
+      "se": [
+        0.045967436946105535
+      ],
+      "df": [
+        41.0395439050479
+      ],
+      "p": [
+        1.943698701003813e-05
+      ],
+      "lo": [
+        0.12909821620860096
+      ],
+      "hi": [
+        0.31475902774668124
+      ],
+      "leverage": [
+        {
+          "group": "1",
+          "observations": 1,
+          "hat_trace": 0.01766836750459819
+        },
+        {
+          "group": "2",
+          "observations": 1,
+          "hat_trace": 0.012044654697302476
+        },
+        {
+          "group": "3",
+          "observations": 1,
+          "hat_trace": 0.023049283531319166
+        },
+        {
+          "group": "4",
+          "observations": 1,
+          "hat_trace": 0.030739212598366258
+        },
+        {
+          "group": "5",
+          "observations": 1,
+          "hat_trace": 0.029457320240566666
+        },
+        {
+          "group": "6",
+          "observations": 1,
+          "hat_trace": 0.03595466960768205
+        },
+        {
+          "group": "7",
+          "observations": 1,
+          "hat_trace": 0.013589448468615374
+        },
+        {
+          "group": "8",
+          "observations": 1,
+          "hat_trace": 0.0372175957143084
+        },
+        {
+          "group": "9",
+          "observations": 1,
+          "hat_trace": 0.0235618390813059
+        },
+        {
+          "group": "10",
+          "observations": 1,
+          "hat_trace": 0.020788190426392086
+        },
+        {
+          "group": "11",
+          "observations": 1,
+          "hat_trace": 0.013502857649220146
+        },
+        {
+          "group": "12",
+          "observations": 1,
+          "hat_trace": 0.029872570739873056
+        },
+        {
+          "group": "13",
+          "observations": 1,
+          "hat_trace": 0.024374889397424406
+        },
+        {
+          "group": "14",
+          "observations": 1,
+          "hat_trace": 0.015940587553062227
+        },
+        {
+          "group": "15",
+          "observations": 1,
+          "hat_trace": 0.015588798316948356
+        },
+        {
+          "group": "16",
+          "observations": 1,
+          "hat_trace": 0.015035763519727467
+        },
+        {
+          "group": "17",
+          "observations": 1,
+          "hat_trace": 0.009768293221216525
+        },
+        {
+          "group": "18",
+          "observations": 1,
+          "hat_trace": 0.020788190426392086
+        },
+        {
+          "group": "19",
+          "observations": 1,
+          "hat_trace": 0.015035763519727467
+        },
+        {
+          "group": "20",
+          "observations": 1,
+          "hat_trace": 0.01843696725984684
+        },
+        {
+          "group": "21",
+          "observations": 1,
+          "hat_trace": 0.017237216750076962
+        },
+        {
+          "group": "22",
+          "observations": 1,
+          "hat_trace": 0.019101729742332516
+        },
+        {
+          "group": "23",
+          "observations": 1,
+          "hat_trace": 0.014133248730800891
+        },
+        {
+          "group": "24",
+          "observations": 1,
+          "hat_trace": 0.01927547869583926
+        },
+        {
+          "group": "25",
+          "observations": 1,
+          "hat_trace": 0.015940587553062227
+        },
+        {
+          "group": "26",
+          "observations": 1,
+          "hat_trace": 0.024374889397424406
+        },
+        {
+          "group": "27",
+          "observations": 1,
+          "hat_trace": 0.017816917734328367
+        },
+        {
+          "group": "28",
+          "observations": 1,
+          "hat_trace": 0.031191667883508235
+        },
+        {
+          "group": "29",
+          "observations": 1,
+          "hat_trace": 0.03595466960768205
+        },
+        {
+          "group": "30",
+          "observations": 1,
+          "hat_trace": 0.020586243097913112
+        },
+        {
+          "group": "31",
+          "observations": 1,
+          "hat_trace": 0.031657641670016064
+        },
+        {
+          "group": "32",
+          "observations": 1,
+          "hat_trace": 0.01308594496162831
+        },
+        {
+          "group": "33",
+          "observations": 1,
+          "hat_trace": 0.01927547869583926
+        },
+        {
+          "group": "34",
+          "observations": 1,
+          "hat_trace": 0.02255855309434945
+        },
+        {
+          "group": "35",
+          "observations": 1,
+          "hat_trace": 0.011842719793744417
+        },
+        {
+          "group": "36",
+          "observations": 1,
+          "hat_trace": 0.029053456032523177
+        },
+        {
+          "group": "37",
+          "observations": 1,
+          "hat_trace": 0.008312275838555108
+        },
+        {
+          "group": "38",
+          "observations": 1,
+          "hat_trace": 0.02555045143183308
+        },
+        {
+          "group": "39",
+          "observations": 1,
+          "hat_trace": 0.0067286769039004496
+        },
+        {
+          "group": "40",
+          "observations": 1,
+          "hat_trace": 0.02382676138945006
+        },
+        {
+          "group": "41",
+          "observations": 1,
+          "hat_trace": 0.029872570739873056
+        },
+        {
+          "group": "42",
+          "observations": 1,
+          "hat_trace": 0.018121640149295667
+        },
+        {
+          "group": "43",
+          "observations": 1,
+          "hat_trace": 0.03314301691300636
+        },
+        {
+          "group": "44",
+          "observations": 1,
+          "hat_trace": 0.009723471928170047
+        },
+        {
+          "group": "45",
+          "observations": 1,
+          "hat_trace": 0.032137749006706795
+        },
+        {
+          "group": "46",
+          "observations": 1,
+          "hat_trace": 0.014228141804911451
+        },
+        {
+          "group": "47",
+          "observations": 1,
+          "hat_trace": 0.015474960511013443
+        },
+        {
+          "group": "48",
+          "observations": 1,
+          "hat_trace": 0.017378576468320528
+        }
+      ]
+    },
+    "length_CR2": {
+      "estimate": [
+        0.06918661042461541,
+        0.01494167750800012
+      ],
+      "se": [
+        0.06552029733126638,
+        0.005908069068692421
+      ],
+      "df": [
+        16.50745670784179,
+        19.15857571017165
+      ],
+      "p": [
+        0.30619795748547246,
+        0.02036577629229536
+      ],
+      "lo": [
+        -0.06936400070912899,
+        0.0025828706056817453
+      ],
+      "hi": [
+        0.2077372215583598,
+        0.027300484410318494
+      ],
+      "leverage": [
+        {
+          "group": "1",
+          "observations": 1,
+          "hat_trace": 0.03199251847799632
+        },
+        {
+          "group": "2",
+          "observations": 1,
+          "hat_trace": 0.012123181301558511
+        },
+        {
+          "group": "3",
+          "observations": 1,
+          "hat_trace": 0.05824035707666846
+        },
+        {
+          "group": "4",
+          "observations": 1,
+          "hat_trace": 0.03266979846979303
+        },
+        {
+          "group": "5",
+          "observations": 1,
+          "hat_trace": 0.04722304461424786
+        },
+        {
+          "group": "6",
+          "observations": 1,
+          "hat_trace": 0.11033844890458844
+        },
+        {
+          "group": "7",
+          "observations": 1,
+          "hat_trace": 0.024267396710305866
+        },
+        {
+          "group": "8",
+          "observations": 1,
+          "hat_trace": 0.07143611793006417
+        },
+        {
+          "group": "9",
+          "observations": 1,
+          "hat_trace": 0.04331219032306969
+        },
+        {
+          "group": "10",
+          "observations": 1,
+          "hat_trace": 0.02145112502338412
+        },
+        {
+          "group": "11",
+          "observations": 1,
+          "hat_trace": 0.024158428584703052
+        },
+        {
+          "group": "12",
+          "observations": 1,
+          "hat_trace": 0.05607327698653473
+        },
+        {
+          "group": "13",
+          "observations": 1,
+          "hat_trace": 0.02671258734807264
+        },
+        {
+          "group": "14",
+          "observations": 1,
+          "hat_trace": 0.028658856161395584
+        },
+        {
+          "group": "15",
+          "observations": 1,
+          "hat_trace": 0.023992468269888875
+        },
+        {
+          "group": "16",
+          "observations": 1,
+          "hat_trace": 0.02701955149908123
+        },
+        {
+          "group": "17",
+          "observations": 1,
+          "hat_trace": 0.01725499414994344
+        },
+        {
+          "group": "18",
+          "observations": 1,
+          "hat_trace": 0.021458506067981806
+        },
+        {
+          "group": "19",
+          "observations": 1,
+          "hat_trace": 0.015263924989988669
+        },
+        {
+          "group": "20",
+          "observations": 1,
+          "hat_trace": 0.039190582447831045
+        },
+        {
+          "group": "21",
+          "observations": 1,
+          "hat_trace": 0.11242161849767765
+        },
+        {
+          "group": "22",
+          "observations": 1,
+          "hat_trace": 0.06491408318992357
+        },
+        {
+          "group": "23",
+          "observations": 1,
+          "hat_trace": 0.025277843526456692
+        },
+        {
+          "group": "24",
+          "observations": 1,
+          "hat_trace": 0.022867510418082583
+        },
+        {
+          "group": "25",
+          "observations": 1,
+          "hat_trace": 0.04609683462943843
+        },
+        {
+          "group": "26",
+          "observations": 1,
+          "hat_trace": 0.07224332566480636
+        },
+        {
+          "group": "27",
+          "observations": 1,
+          "hat_trace": 0.051802947498629646
+        },
+        {
+          "group": "28",
+          "observations": 1,
+          "hat_trace": 0.09434711299091166
+        },
+        {
+          "group": "29",
+          "observations": 1,
+          "hat_trace": 0.05878445873657907
+        },
+        {
+          "group": "30",
+          "observations": 1,
+          "hat_trace": 0.08114947002384387
+        },
+        {
+          "group": "31",
+          "observations": 1,
+          "hat_trace": 0.03375081294075947
+        },
+        {
+          "group": "32",
+          "observations": 1,
+          "hat_trace": 0.015227121543762977
+        },
+        {
+          "group": "33",
+          "observations": 1,
+          "hat_trace": 0.020831055828156798
+        },
+        {
+          "group": "36",
+          "observations": 1,
+          "hat_trace": 0.08731667239365253
+        },
+        {
+          "group": "37",
+          "observations": 1,
+          "hat_trace": 0.010811583069698738
+        },
+        {
+          "group": "38",
+          "observations": 1,
+          "hat_trace": 0.04734580600818928
+        },
+        {
+          "group": "39",
+          "observations": 1,
+          "hat_trace": 0.011809531754330053
+        },
+        {
+          "group": "40",
+          "observations": 1,
+          "hat_trace": 0.06034292223224845
+        },
+        {
+          "group": "41",
+          "observations": 1,
+          "hat_trace": 0.055953422290141684
+        },
+        {
+          "group": "42",
+          "observations": 1,
+          "hat_trace": 0.11849304743888485
+        },
+        {
+          "group": "43",
+          "observations": 1,
+          "hat_trace": 0.03732408487551388
+        },
+        {
+          "group": "44",
+          "observations": 1,
+          "hat_trace": 0.01721042735548901
+        },
+        {
+          "group": "45",
+          "observations": 1,
+          "hat_trace": 0.03604659112065775
+        },
+        {
+          "group": "46",
+          "observations": 1,
+          "hat_trace": 0.025509014002218645
+        },
+        {
+          "group": "47",
+          "observations": 1,
+          "hat_trace": 0.027843952923377355
+        },
+        {
+          "group": "48",
+          "observations": 1,
+          "hat_trace": 0.031441393709472444
+        }
+      ]
+    },
+    "author_year_proxy_CR2": {
+      "estimate": [
+        0.2219286219776411
+      ],
+      "se": [
+        0.04560974490546731
+      ],
+      "df": [
+        37.879049382698554
+      ],
+      "p": [
+        2.0306763340940765e-05
+      ],
+      "lo": [
+        0.12958683771873028
+      ],
+      "hi": [
+        0.3142704062365519
+      ],
+      "leverage": [
+        {
+          "group": "Ashworth_1992",
+          "observations": 1,
+          "hat_trace": 0.01766836750459819
+        },
+        {
+          "group": "Ayers_1993",
+          "observations": 1,
+          "hat_trace": 0.012044654697302476
+        },
+        {
+          "group": "Baisch_1990",
+          "observations": 1,
+          "hat_trace": 0.023049283531319166
+        },
+        {
+          "group": "Baker_1994",
+          "observations": 1,
+          "hat_trace": 0.030739212598366258
+        },
+        {
+          "group": "Bauman_1992",
+          "observations": 1,
+          "hat_trace": 0.029457320240566666
+        },
+        {
+          "group": "Becker_1996",
+          "observations": 1,
+          "hat_trace": 0.03595466960768205
+        },
+        {
+          "group": "Bell and Bell_1985",
+          "observations": 1,
+          "hat_trace": 0.013589448468615374
+        },
+        {
+          "group": "Brodney_1994",
+          "observations": 1,
+          "hat_trace": 0.0372175957143084
+        },
+        {
+          "group": "Burton_1986",
+          "observations": 1,
+          "hat_trace": 0.0235618390813059
+        },
+        {
+          "group": "Davis BH_1990",
+          "observations": 1,
+          "hat_trace": 0.020788190426392086
+        },
+        {
+          "group": "Davis JJ_1996",
+          "observations": 1,
+          "hat_trace": 0.013502857649220146
+        },
+        {
+          "group": "Day_1994",
+          "observations": 1,
+          "hat_trace": 0.029872570739873056
+        },
+        {
+          "group": "Dipillo_1994",
+          "observations": 1,
+          "hat_trace": 0.024374889397424406
+        },
+        {
+          "group": "Ganguli_1989",
+          "observations": 1,
+          "hat_trace": 0.015940587553062227
+        },
+        {
+          "group": "Giovinazzo_1996",
+          "observations": 1,
+          "hat_trace": 0.015588798316948356
+        },
+        {
+          "group": "Goss_1998",
+          "observations": 1,
+          "hat_trace": 0.015035763519727467
+        },
+        {
+          "group": "Greene et al._1991",
+          "observations": 1,
+          "hat_trace": 0.009768293221216525
+        },
+        {
+          "group": "Guckin_1992",
+          "observations": 2,
+          "hat_trace": 0.03582395394611955
+        },
+        {
+          "group": "Horton et al._1985",
+          "observations": 1,
+          "hat_trace": 0.01843696725984684
+        },
+        {
+          "group": "Hyser_1992",
+          "observations": 1,
+          "hat_trace": 0.017237216750076962
+        },
+        {
+          "group": "Johnson LA_1991",
+          "observations": 1,
+          "hat_trace": 0.019101729742332516
+        },
+        {
+          "group": "Johnson VM_1998",
+          "observations": 1,
+          "hat_trace": 0.014133248730800891
+        },
+        {
+          "group": "Kasparek_1993",
+          "observations": 1,
+          "hat_trace": 0.01927547869583926
+        },
+        {
+          "group": "Konopack et al._1990",
+          "observations": 1,
+          "hat_trace": 0.015940587553062227
+        },
+        {
+          "group": "Langer and Applebee_1987",
+          "observations": 2,
+          "hat_trace": 0.04219180713175277
+        },
+        {
+          "group": "Licata_1993",
+          "observations": 1,
+          "hat_trace": 0.031191667883508235
+        },
+        {
+          "group": "Lodholz_1980",
+          "observations": 1,
+          "hat_trace": 0.03595466960768205
+        },
+        {
+          "group": "Madden_1993",
+          "observations": 1,
+          "hat_trace": 0.020586243097913112
+        },
+        {
+          "group": "Millican_1994",
+          "observations": 1,
+          "hat_trace": 0.031657641670016064
+        },
+        {
+          "group": "Moynihan_1994",
+          "observations": 1,
+          "hat_trace": 0.01308594496162831
+        },
+        {
+          "group": "Mulvaney_1991",
+          "observations": 1,
+          "hat_trace": 0.01927547869583926
+        },
+        {
+          "group": "Nieswandt_1997",
+          "observations": 1,
+          "hat_trace": 0.02255855309434945
+        },
+        {
+          "group": "Radmacher_1995",
+          "observations": 1,
+          "hat_trace": 0.011842719793744417
+        },
+        {
+          "group": "Reaves_1991",
+          "observations": 1,
+          "hat_trace": 0.029053456032523177
+        },
+        {
+          "group": "Rivard_1996",
+          "observations": 1,
+          "hat_trace": 0.008312275838555108
+        },
+        {
+          "group": "Rodgers_1996",
+          "observations": 1,
+          "hat_trace": 0.02555045143183308
+        },
+        {
+          "group": "Ross and Faucette_1994",
+          "observations": 1,
+          "hat_trace": 0.0067286769039004496
+        },
+        {
+          "group": "Sharp_1987",
+          "observations": 1,
+          "hat_trace": 0.02382676138945006
+        },
+        {
+          "group": "Shepard_1992",
+          "observations": 1,
+          "hat_trace": 0.029872570739873056
+        },
+        {
+          "group": "Stewart_1992",
+          "observations": 1,
+          "hat_trace": 0.018121640149295667
+        },
+        {
+          "group": "Ullrich_1926",
+          "observations": 1,
+          "hat_trace": 0.03314301691300636
+        },
+        {
+          "group": "Weiss and Walters_1980",
+          "observations": 1,
+          "hat_trace": 0.009723471928170047
+        },
+        {
+          "group": "Wells_1986",
+          "observations": 1,
+          "hat_trace": 0.032137749006706795
+        },
+        {
+          "group": "Willey_1988",
+          "observations": 2,
+          "hat_trace": 0.029703102315924892
+        },
+        {
+          "group": "Youngberg_1989",
+          "observations": 1,
+          "hat_trace": 0.017378576468320528
+        }
+      ]
+    },
+    "k12_only": {
+      "n": 27,
+      "p": 1,
+      "tau2": 0.0610298730026779,
+      "beta": [
+        0.2073372510471835
+      ],
+      "se": [
+        0.06359506409454134
+      ],
+      "normal_lo": [
+        0.08269092542188249
+      ],
+      "normal_hi": [
+        0.3319835766724845
+      ],
+      "hksj_lo": [
+        0.06410463557939478
+      ],
+      "hksj_hi": [
+        0.35056986651497224
+      ],
+      "modified_hk_lo": [
+        0.06410463557939478
+      ],
+      "modified_hk_hi": [
+        0.35056986651497224
+      ],
+      "hksj_scale": 1.2005759076126294,
+      "converged": true
+    },
+    "meta_prompt": {
+      "n": 46,
+      "p": 2,
+      "tau2": 0.041831979143496595,
+      "beta": [
+        0.1178906031967927,
+        0.2314925611455705
+      ],
+      "se": [
+        0.057193177114000064,
+        0.09153153019561286
+      ],
+      "normal_lo": [
+        0.005791976053352577,
+        0.0520907619621693
+      ],
+      "normal_hi": [
+        0.22998923034023283,
+        0.41089436032897175
+      ],
+      "hksj_lo": [
+        -0.005572931355772956,
+        0.0339024496812263
+      ],
+      "hksj_hi": [
+        0.24135413774935838,
+        0.42908267260991473
+      ],
+      "modified_hk_lo": [
+        -0.005572931355772956,
+        0.0339024496812263
+      ],
+      "modified_hk_hi": [
+        0.24135413774935838,
+        0.42908267260991473
+      ],
+      "hksj_scale": 1.1473090863935675,
+      "converged": true
+    },
+    "length_meta_joint": {
+      "n": 44,
+      "p": 3,
+      "tau2": 0.04132171670311481,
+      "beta": [
+        0.027443618375140554,
+        0.011154631687552173,
+        0.1684889981662802
+      ],
+      "se": [
+        0.08357979520974851,
+        0.007425565149066121,
+        0.09636141608400388
+      ],
+      "normal_lo": [
+        -0.13637278023596652,
+        -0.003399476004617423,
+        -0.020379377358367395
+      ],
+      "normal_hi": [
+        0.19126001698624764,
+        0.02570873937972177,
+        0.3573573736909278
+      ],
+      "hksj_lo": [
+        -0.14913843948345587,
+        -0.0045336285133083555,
+        -0.035097252644456345
+      ],
+      "hksj_hi": [
+        0.204025676233737,
+        0.0268428918884127,
+        0.37207524897701677
+      ],
+      "modified_hk_lo": [
+        -0.14913843948345587,
+        -0.0045336285133083555,
+        -0.035097252644456345
+      ],
+      "modified_hk_hi": [
+        0.204025676233737,
+        0.0268428918884127,
+        0.37207524897701677
+      ],
+      "hksj_scale": 1.0944229857393453,
+      "converged": true
+    },
+    "loo_min": 0.19738839555798188,
+    "loo_max": 0.23159196358611644,
+    "grade_counts": {
+      "1": 11,
+      "2": 6,
+      "3": 10,
+      "4": 21
+    },
+    "length_missing": 2,
+    "meta_missing": 2,
+    "proxy_clusters": 45
+  },
+  "qa": [
+    {
+      "check": "Calendar CR2 estimate matches metafor published .1847",
+      "passed": true,
+      "detail": "0.18471316402397242"
+    },
+    {
+      "check": "Calendar CR2 SE matches published .0845",
+      "passed": true,
+      "detail": "0.08451964384804382"
+    },
+    {
+      "check": "Calendar CR2 Satterthwaite df matches published 9.86",
+      "passed": true,
+      "detail": "9.863150771215508"
+    },
+    {
+      "check": "Calendar CR2 interval matches published limits",
+      "passed": true,
+      "detail": "(-0.003963117536384508, 0.37338944558432935)"
+    },
+    {
+      "check": "Calendar CR2 p-value matches published .0540",
+      "passed": true,
+      "detail": "0.05411185617505437"
+    },
+    {
+      "check": "48 writing effects and unique study IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Writing effects finite and variances positive",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Writing treatment length missing in two rows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Writing metacognition missing in two rows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Valid four grade categories",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Writing REML benchmark .2219",
+      "passed": true,
+      "detail": "0.22192862197764113"
+    },
+    {
+      "check": "Writing REML tau2 benchmark .0499",
+      "passed": true,
+      "detail": "0.04993867506425649"
+    },
+    {
+      "check": "Writing Q benchmark 107.1061",
+      "passed": true,
+      "detail": "107.10607147418982"
+    },
+    {
+      "check": "Writing grade model benchmark intercept .2639",
+      "passed": true,
+      "detail": "0.26390527819260645"
+    },
+    {
+      "check": "Writing grade 2 coefficient benchmark -.3727",
+      "passed": true,
+      "detail": "-0.37269217739568683"
+    },
+    {
+      "check": "Writing grade omnibus QM benchmark 5.9748",
+      "passed": true,
+      "detail": "5.974784314986718"
+    },
+    {
+      "check": "Length coefficient benchmark .0149",
+      "passed": true,
+      "detail": "0.014941677508000115"
+    },
+    {
+      "check": "Length residual tau2 benchmark .0441",
+      "passed": true,
+      "detail": "0.04409900445477985"
+    },
+    {
+      "check": "Writing intercept CR2 SE and df benchmark",
+      "passed": true,
+      "detail": "(0.045967436946105535, 41.0395439050479)"
+    },
+    {
+      "check": "Writing length CR2 slope SE and df benchmark",
+      "passed": true,
+      "detail": "(0.005908069068692421, 19.15857571017165)"
+    },
+    {
+      "check": "Writing proxy clusters 45",
+      "passed": true,
+      "detail": "45"
+    }
+  ]
+}

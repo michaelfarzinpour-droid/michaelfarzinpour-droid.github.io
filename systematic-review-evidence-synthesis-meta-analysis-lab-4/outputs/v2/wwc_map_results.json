@@ -1,0 +1,77 @@
+{
+  "hits": 25,
+  "duplicate_hits": 15,
+  "canonical_results": 10,
+  "study_pages": 9,
+  "context_excluded": 1,
+  "opened": 3,
+  "pending": 6,
+  "review_records": 5,
+  "math_findings": 10,
+  "ratings": {
+    "Meets without reservations": 4,
+    "Does not meet": 1
+  },
+  "qa": [
+    {
+      "check": "25 captured live search hits",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "10 canonical result IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Search hits deduped by study ID / guide",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All canonical docs have explicit disposition",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Nine distinct candidate study pages",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Three source-opened study pages, six pending",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Only accessible pages have review extraction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Five review-specific records, unique IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Multiple ratings/contrasts not collapsed as studies",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ten outcome findings with valid review linkage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Missing values retained and pooling prohibited",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Review with failed WWC rating has no quantitative findings",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

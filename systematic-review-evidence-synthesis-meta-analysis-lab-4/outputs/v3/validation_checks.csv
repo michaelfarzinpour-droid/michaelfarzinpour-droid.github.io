@@ -1,0 +1,33 @@
+check,passed,detail
+Table C.14 study row count matches guide narrative,True,27
+Unique study identifiers,True,
+WWC source ratings reconcile: without reservations,True,
+WWC source ratings reconcile: with reservations,True,
+Each study has at least one domain outcome,True,
+No duplicate study-domain entries,True,
+Effects finite,True,
+Sampling variance unavailable; no fabricated variance,True,
+Complete printed-page coverage,True,
+All source links and page references retained,True,
+All source designs accounted for,True,
+Count reconciles with Table C.13: AA,True,"(3, 3)"
+Count reconciles with Table C.13: CC,True,"(2, 2)"
+Count reconciles with Table C.13: GM,True,"(5, 5)"
+Count reconciles with Table C.13: RC,True,"(9, 9)"
+Count reconciles with Table C.13: RK,True,"(9, 9)"
+Count reconciles with Table C.13: RM,True,"(8, 8)"
+Count reconciles with Table C.13: WC,True,"(16, 16)"
+Count reconciles with Table C.13: WK,True,"(1, 1)"
+Count reconciles with Table C.13: WM,True,"(3, 3)"
+All domain observations accounted for,True,56
+Printed page extraction counts match visual source progression,True,"[4, 3, 3, 3, 4, 4, 3, 3]"
+Independent REML score-root mean agrees with V2 likelihood optimizer,True,0.22192862168465646
+Independent REML score-root tau² agrees with V2,True,0.049938674345167806
+REML score approximately zero,True,1.3642420526593924e-12
+Egger normal equations satisfied,True,
+All baseline scenario fits equal observed data fit,True,
+All grid entries finite and internally ordered,True,
+Exactly 27 hypothetical stress scenarios,True,
+45 author-year proxy deletions,True,45
+All original effects represented exactly once in proxy deletion counts,True,
+Two missing durations and 3 explicit scenario refits,True,

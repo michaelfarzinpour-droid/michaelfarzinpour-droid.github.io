@@ -1,0 +1,301 @@
+record_id,canonical_id,source,title,year,duplicate,duplicate_of,provenance
+R001,M001,Mock ERIC feed,School-day tutoring: fictional evaluation 001,2015,False,,SIMULATED; no source paper
+R002,M002,Mock education index,After-school tutoring: fictional evaluation 002,2019,False,,SIMULATED; no source paper
+R003,M003,Mock trial register,Small-group math instruction: fictional evaluation 003,2021,False,,SIMULATED; no source paper
+R004,M004,Mock hand-search,Peer-assisted mathematics: fictional evaluation 004,2023,False,,SIMULATED; no source paper
+R005,M005,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 005,2023,False,,SIMULATED; no source paper
+R006,M006,Mock education index,Individual tutoring: fictional evaluation 006,2018,False,,SIMULATED; no source paper
+R007,M007,Mock trial register,School-day tutoring: fictional evaluation 007,2016,False,,SIMULATED; no source paper
+R008,M008,Mock hand-search,After-school tutoring: fictional evaluation 008,2023,False,,SIMULATED; no source paper
+R009,M009,Mock ERIC feed,Small-group math instruction: fictional evaluation 009,2016,False,,SIMULATED; no source paper
+R010,M010,Mock education index,Peer-assisted mathematics: fictional evaluation 010,2020,False,,SIMULATED; no source paper
+R011,M011,Mock trial register,Online supplementary tutoring: fictional evaluation 011,2009,False,,SIMULATED; no source paper
+R012,M012,Mock hand-search,Individual tutoring: fictional evaluation 012,2020,False,,SIMULATED; no source paper
+R013,M013,Mock ERIC feed,School-day tutoring: fictional evaluation 013,2018,False,,SIMULATED; no source paper
+R014,M014,Mock education index,After-school tutoring: fictional evaluation 014,2008,False,,SIMULATED; no source paper
+R015,M015,Mock trial register,Small-group math instruction: fictional evaluation 015,2021,False,,SIMULATED; no source paper
+R016,M016,Mock hand-search,Peer-assisted mathematics: fictional evaluation 016,2022,False,,SIMULATED; no source paper
+R017,M017,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 017,2012,False,,SIMULATED; no source paper
+R018,M018,Mock education index,Individual tutoring: fictional evaluation 018,2024,False,,SIMULATED; no source paper
+R019,M019,Mock trial register,School-day tutoring: fictional evaluation 019,2024,False,,SIMULATED; no source paper
+R020,M020,Mock hand-search,After-school tutoring: fictional evaluation 020,2022,False,,SIMULATED; no source paper
+R021,M021,Mock ERIC feed,Small-group math instruction: fictional evaluation 021,2016,False,,SIMULATED; no source paper
+R022,M022,Mock education index,Peer-assisted mathematics: fictional evaluation 022,2025,False,,SIMULATED; no source paper
+R023,M023,Mock trial register,Online supplementary tutoring: fictional evaluation 023,2020,False,,SIMULATED; no source paper
+R024,M024,Mock hand-search,Individual tutoring: fictional evaluation 024,2017,False,,SIMULATED; no source paper
+R025,M025,Mock ERIC feed,School-day tutoring: fictional evaluation 025,2022,False,,SIMULATED; no source paper
+R026,M026,Mock education index,After-school tutoring: fictional evaluation 026,2012,False,,SIMULATED; no source paper
+R027,M027,Mock trial register,Small-group math instruction: fictional evaluation 027,2013,False,,SIMULATED; no source paper
+R028,M028,Mock hand-search,Peer-assisted mathematics: fictional evaluation 028,2012,False,,SIMULATED; no source paper
+R029,M029,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 029,2008,False,,SIMULATED; no source paper
+R030,M030,Mock education index,Individual tutoring: fictional evaluation 030,2025,False,,SIMULATED; no source paper
+R031,M031,Mock trial register,School-day tutoring: fictional evaluation 031,2020,False,,SIMULATED; no source paper
+R032,M032,Mock hand-search,After-school tutoring: fictional evaluation 032,2012,False,,SIMULATED; no source paper
+R033,M033,Mock ERIC feed,Small-group math instruction: fictional evaluation 033,2008,False,,SIMULATED; no source paper
+R034,M034,Mock education index,Peer-assisted mathematics: fictional evaluation 034,2014,False,,SIMULATED; no source paper
+R035,M035,Mock trial register,Online supplementary tutoring: fictional evaluation 035,2016,False,,SIMULATED; no source paper
+R036,M036,Mock hand-search,Individual tutoring: fictional evaluation 036,2018,False,,SIMULATED; no source paper
+R037,M037,Mock ERIC feed,School-day tutoring: fictional evaluation 037,2010,False,,SIMULATED; no source paper
+R038,M038,Mock education index,After-school tutoring: fictional evaluation 038,2015,False,,SIMULATED; no source paper
+R039,M039,Mock trial register,Small-group math instruction: fictional evaluation 039,2015,False,,SIMULATED; no source paper
+R040,M040,Mock hand-search,Peer-assisted mathematics: fictional evaluation 040,2019,False,,SIMULATED; no source paper
+R041,M041,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 041,2022,False,,SIMULATED; no source paper
+R042,M042,Mock education index,Individual tutoring: fictional evaluation 042,2023,False,,SIMULATED; no source paper
+R043,M043,Mock trial register,School-day tutoring: fictional evaluation 043,2014,False,,SIMULATED; no source paper
+R044,M044,Mock hand-search,After-school tutoring: fictional evaluation 044,2025,False,,SIMULATED; no source paper
+R045,M045,Mock ERIC feed,Small-group math instruction: fictional evaluation 045,2022,False,,SIMULATED; no source paper
+R046,M046,Mock education index,Peer-assisted mathematics: fictional evaluation 046,2016,False,,SIMULATED; no source paper
+R047,M047,Mock trial register,Online supplementary tutoring: fictional evaluation 047,2017,False,,SIMULATED; no source paper
+R048,M048,Mock hand-search,Individual tutoring: fictional evaluation 048,2014,False,,SIMULATED; no source paper
+R049,M049,Mock ERIC feed,School-day tutoring: fictional evaluation 049,2010,False,,SIMULATED; no source paper
+R050,M050,Mock education index,After-school tutoring: fictional evaluation 050,2020,False,,SIMULATED; no source paper
+R051,M051,Mock trial register,Small-group math instruction: fictional evaluation 051,2016,False,,SIMULATED; no source paper
+R052,M052,Mock hand-search,Peer-assisted mathematics: fictional evaluation 052,2016,False,,SIMULATED; no source paper
+R053,M053,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 053,2025,False,,SIMULATED; no source paper
+R054,M054,Mock education index,Individual tutoring: fictional evaluation 054,2020,False,,SIMULATED; no source paper
+R055,M055,Mock trial register,School-day tutoring: fictional evaluation 055,2023,False,,SIMULATED; no source paper
+R056,M056,Mock hand-search,After-school tutoring: fictional evaluation 056,2019,False,,SIMULATED; no source paper
+R057,M057,Mock ERIC feed,Small-group math instruction: fictional evaluation 057,2018,False,,SIMULATED; no source paper
+R058,M058,Mock education index,Peer-assisted mathematics: fictional evaluation 058,2023,False,,SIMULATED; no source paper
+R059,M059,Mock trial register,Online supplementary tutoring: fictional evaluation 059,2017,False,,SIMULATED; no source paper
+R060,M060,Mock hand-search,Individual tutoring: fictional evaluation 060,2012,False,,SIMULATED; no source paper
+R061,M061,Mock ERIC feed,School-day tutoring: fictional evaluation 061,2011,False,,SIMULATED; no source paper
+R062,M062,Mock education index,After-school tutoring: fictional evaluation 062,2024,False,,SIMULATED; no source paper
+R063,M063,Mock trial register,Small-group math instruction: fictional evaluation 063,2020,False,,SIMULATED; no source paper
+R064,M064,Mock hand-search,Peer-assisted mathematics: fictional evaluation 064,2024,False,,SIMULATED; no source paper
+R065,M065,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 065,2025,False,,SIMULATED; no source paper
+R066,M066,Mock education index,Individual tutoring: fictional evaluation 066,2015,False,,SIMULATED; no source paper
+R067,M067,Mock trial register,School-day tutoring: fictional evaluation 067,2020,False,,SIMULATED; no source paper
+R068,M068,Mock hand-search,After-school tutoring: fictional evaluation 068,2022,False,,SIMULATED; no source paper
+R069,M069,Mock ERIC feed,Small-group math instruction: fictional evaluation 069,2008,False,,SIMULATED; no source paper
+R070,M070,Mock education index,Peer-assisted mathematics: fictional evaluation 070,2023,False,,SIMULATED; no source paper
+R071,M071,Mock trial register,Online supplementary tutoring: fictional evaluation 071,2008,False,,SIMULATED; no source paper
+R072,M072,Mock hand-search,Individual tutoring: fictional evaluation 072,2020,False,,SIMULATED; no source paper
+R073,M073,Mock ERIC feed,School-day tutoring: fictional evaluation 073,2015,False,,SIMULATED; no source paper
+R074,M074,Mock education index,After-school tutoring: fictional evaluation 074,2021,False,,SIMULATED; no source paper
+R075,M075,Mock trial register,Small-group math instruction: fictional evaluation 075,2017,False,,SIMULATED; no source paper
+R076,M076,Mock hand-search,Peer-assisted mathematics: fictional evaluation 076,2022,False,,SIMULATED; no source paper
+R077,M077,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 077,2018,False,,SIMULATED; no source paper
+R078,M078,Mock education index,Individual tutoring: fictional evaluation 078,2008,False,,SIMULATED; no source paper
+R079,M079,Mock trial register,School-day tutoring: fictional evaluation 079,2019,False,,SIMULATED; no source paper
+R080,M080,Mock hand-search,After-school tutoring: fictional evaluation 080,2023,False,,SIMULATED; no source paper
+R081,M081,Mock ERIC feed,Small-group math instruction: fictional evaluation 081,2023,False,,SIMULATED; no source paper
+R082,M082,Mock education index,Peer-assisted mathematics: fictional evaluation 082,2015,False,,SIMULATED; no source paper
+R083,M083,Mock trial register,Online supplementary tutoring: fictional evaluation 083,2021,False,,SIMULATED; no source paper
+R084,M084,Mock hand-search,Individual tutoring: fictional evaluation 084,2020,False,,SIMULATED; no source paper
+R085,M085,Mock ERIC feed,School-day tutoring: fictional evaluation 085,2022,False,,SIMULATED; no source paper
+R086,M086,Mock education index,After-school tutoring: fictional evaluation 086,2009,False,,SIMULATED; no source paper
+R087,M087,Mock trial register,Small-group math instruction: fictional evaluation 087,2025,False,,SIMULATED; no source paper
+R088,M088,Mock hand-search,Peer-assisted mathematics: fictional evaluation 088,2018,False,,SIMULATED; no source paper
+R089,M089,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 089,2015,False,,SIMULATED; no source paper
+R090,M090,Mock education index,Individual tutoring: fictional evaluation 090,2018,False,,SIMULATED; no source paper
+R091,M091,Mock trial register,School-day tutoring: fictional evaluation 091,2021,False,,SIMULATED; no source paper
+R092,M092,Mock hand-search,After-school tutoring: fictional evaluation 092,2019,False,,SIMULATED; no source paper
+R093,M093,Mock ERIC feed,Small-group math instruction: fictional evaluation 093,2021,False,,SIMULATED; no source paper
+R094,M094,Mock education index,Peer-assisted mathematics: fictional evaluation 094,2010,False,,SIMULATED; no source paper
+R095,M095,Mock trial register,Online supplementary tutoring: fictional evaluation 095,2012,False,,SIMULATED; no source paper
+R096,M096,Mock hand-search,Individual tutoring: fictional evaluation 096,2019,False,,SIMULATED; no source paper
+R097,M097,Mock ERIC feed,School-day tutoring: fictional evaluation 097,2017,False,,SIMULATED; no source paper
+R098,M098,Mock education index,After-school tutoring: fictional evaluation 098,2017,False,,SIMULATED; no source paper
+R099,M099,Mock trial register,Small-group math instruction: fictional evaluation 099,2021,False,,SIMULATED; no source paper
+R100,M100,Mock hand-search,Peer-assisted mathematics: fictional evaluation 100,2008,False,,SIMULATED; no source paper
+R101,M101,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 101,2012,False,,SIMULATED; no source paper
+R102,M102,Mock education index,Individual tutoring: fictional evaluation 102,2009,False,,SIMULATED; no source paper
+R103,M103,Mock trial register,School-day tutoring: fictional evaluation 103,2023,False,,SIMULATED; no source paper
+R104,M104,Mock hand-search,After-school tutoring: fictional evaluation 104,2013,False,,SIMULATED; no source paper
+R105,M105,Mock ERIC feed,Small-group math instruction: fictional evaluation 105,2015,False,,SIMULATED; no source paper
+R106,M106,Mock education index,Peer-assisted mathematics: fictional evaluation 106,2015,False,,SIMULATED; no source paper
+R107,M107,Mock trial register,Online supplementary tutoring: fictional evaluation 107,2024,False,,SIMULATED; no source paper
+R108,M108,Mock hand-search,Individual tutoring: fictional evaluation 108,2010,False,,SIMULATED; no source paper
+R109,M109,Mock ERIC feed,School-day tutoring: fictional evaluation 109,2017,False,,SIMULATED; no source paper
+R110,M110,Mock education index,After-school tutoring: fictional evaluation 110,2019,False,,SIMULATED; no source paper
+R111,M111,Mock trial register,Small-group math instruction: fictional evaluation 111,2015,False,,SIMULATED; no source paper
+R112,M112,Mock hand-search,Peer-assisted mathematics: fictional evaluation 112,2011,False,,SIMULATED; no source paper
+R113,M113,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 113,2011,False,,SIMULATED; no source paper
+R114,M114,Mock education index,Individual tutoring: fictional evaluation 114,2020,False,,SIMULATED; no source paper
+R115,M115,Mock trial register,School-day tutoring: fictional evaluation 115,2025,False,,SIMULATED; no source paper
+R116,M116,Mock hand-search,After-school tutoring: fictional evaluation 116,2023,False,,SIMULATED; no source paper
+R117,M117,Mock ERIC feed,Small-group math instruction: fictional evaluation 117,2011,False,,SIMULATED; no source paper
+R118,M118,Mock education index,Peer-assisted mathematics: fictional evaluation 118,2016,False,,SIMULATED; no source paper
+R119,M119,Mock trial register,Online supplementary tutoring: fictional evaluation 119,2020,False,,SIMULATED; no source paper
+R120,M120,Mock hand-search,Individual tutoring: fictional evaluation 120,2019,False,,SIMULATED; no source paper
+R121,M121,Mock ERIC feed,School-day tutoring: fictional evaluation 121,2020,False,,SIMULATED; no source paper
+R122,M122,Mock education index,After-school tutoring: fictional evaluation 122,2020,False,,SIMULATED; no source paper
+R123,M123,Mock trial register,Small-group math instruction: fictional evaluation 123,2008,False,,SIMULATED; no source paper
+R124,M124,Mock hand-search,Peer-assisted mathematics: fictional evaluation 124,2025,False,,SIMULATED; no source paper
+R125,M125,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 125,2018,False,,SIMULATED; no source paper
+R126,M126,Mock education index,Individual tutoring: fictional evaluation 126,2011,False,,SIMULATED; no source paper
+R127,M127,Mock trial register,School-day tutoring: fictional evaluation 127,2014,False,,SIMULATED; no source paper
+R128,M128,Mock hand-search,After-school tutoring: fictional evaluation 128,2009,False,,SIMULATED; no source paper
+R129,M129,Mock ERIC feed,Small-group math instruction: fictional evaluation 129,2008,False,,SIMULATED; no source paper
+R130,M130,Mock education index,Peer-assisted mathematics: fictional evaluation 130,2014,False,,SIMULATED; no source paper
+R131,M131,Mock trial register,Online supplementary tutoring: fictional evaluation 131,2013,False,,SIMULATED; no source paper
+R132,M132,Mock hand-search,Individual tutoring: fictional evaluation 132,2023,False,,SIMULATED; no source paper
+R133,M133,Mock ERIC feed,School-day tutoring: fictional evaluation 133,2020,False,,SIMULATED; no source paper
+R134,M134,Mock education index,After-school tutoring: fictional evaluation 134,2022,False,,SIMULATED; no source paper
+R135,M135,Mock trial register,Small-group math instruction: fictional evaluation 135,2016,False,,SIMULATED; no source paper
+R136,M136,Mock hand-search,Peer-assisted mathematics: fictional evaluation 136,2019,False,,SIMULATED; no source paper
+R137,M137,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 137,2009,False,,SIMULATED; no source paper
+R138,M138,Mock education index,Individual tutoring: fictional evaluation 138,2010,False,,SIMULATED; no source paper
+R139,M139,Mock trial register,School-day tutoring: fictional evaluation 139,2020,False,,SIMULATED; no source paper
+R140,M140,Mock hand-search,After-school tutoring: fictional evaluation 140,2012,False,,SIMULATED; no source paper
+R141,M141,Mock ERIC feed,Small-group math instruction: fictional evaluation 141,2016,False,,SIMULATED; no source paper
+R142,M142,Mock education index,Peer-assisted mathematics: fictional evaluation 142,2015,False,,SIMULATED; no source paper
+R143,M143,Mock trial register,Online supplementary tutoring: fictional evaluation 143,2016,False,,SIMULATED; no source paper
+R144,M144,Mock hand-search,Individual tutoring: fictional evaluation 144,2023,False,,SIMULATED; no source paper
+R145,M145,Mock ERIC feed,School-day tutoring: fictional evaluation 145,2023,False,,SIMULATED; no source paper
+R146,M146,Mock education index,After-school tutoring: fictional evaluation 146,2010,False,,SIMULATED; no source paper
+R147,M147,Mock trial register,Small-group math instruction: fictional evaluation 147,2022,False,,SIMULATED; no source paper
+R148,M148,Mock hand-search,Peer-assisted mathematics: fictional evaluation 148,2008,False,,SIMULATED; no source paper
+R149,M149,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 149,2023,False,,SIMULATED; no source paper
+R150,M150,Mock education index,Individual tutoring: fictional evaluation 150,2017,False,,SIMULATED; no source paper
+R151,M151,Mock trial register,School-day tutoring: fictional evaluation 151,2019,False,,SIMULATED; no source paper
+R152,M152,Mock hand-search,After-school tutoring: fictional evaluation 152,2023,False,,SIMULATED; no source paper
+R153,M153,Mock ERIC feed,Small-group math instruction: fictional evaluation 153,2015,False,,SIMULATED; no source paper
+R154,M154,Mock education index,Peer-assisted mathematics: fictional evaluation 154,2015,False,,SIMULATED; no source paper
+R155,M155,Mock trial register,Online supplementary tutoring: fictional evaluation 155,2015,False,,SIMULATED; no source paper
+R156,M156,Mock hand-search,Individual tutoring: fictional evaluation 156,2015,False,,SIMULATED; no source paper
+R157,M157,Mock ERIC feed,School-day tutoring: fictional evaluation 157,2025,False,,SIMULATED; no source paper
+R158,M158,Mock education index,After-school tutoring: fictional evaluation 158,2014,False,,SIMULATED; no source paper
+R159,M159,Mock trial register,Small-group math instruction: fictional evaluation 159,2015,False,,SIMULATED; no source paper
+R160,M160,Mock hand-search,Peer-assisted mathematics: fictional evaluation 160,2023,False,,SIMULATED; no source paper
+R161,M161,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 161,2017,False,,SIMULATED; no source paper
+R162,M162,Mock education index,Individual tutoring: fictional evaluation 162,2023,False,,SIMULATED; no source paper
+R163,M163,Mock trial register,School-day tutoring: fictional evaluation 163,2008,False,,SIMULATED; no source paper
+R164,M164,Mock hand-search,After-school tutoring: fictional evaluation 164,2008,False,,SIMULATED; no source paper
+R165,M165,Mock ERIC feed,Small-group math instruction: fictional evaluation 165,2024,False,,SIMULATED; no source paper
+R166,M166,Mock education index,Peer-assisted mathematics: fictional evaluation 166,2008,False,,SIMULATED; no source paper
+R167,M167,Mock trial register,Online supplementary tutoring: fictional evaluation 167,2009,False,,SIMULATED; no source paper
+R168,M168,Mock hand-search,Individual tutoring: fictional evaluation 168,2018,False,,SIMULATED; no source paper
+R169,M169,Mock ERIC feed,School-day tutoring: fictional evaluation 169,2010,False,,SIMULATED; no source paper
+R170,M170,Mock education index,After-school tutoring: fictional evaluation 170,2020,False,,SIMULATED; no source paper
+R171,M171,Mock trial register,Small-group math instruction: fictional evaluation 171,2008,False,,SIMULATED; no source paper
+R172,M172,Mock hand-search,Peer-assisted mathematics: fictional evaluation 172,2024,False,,SIMULATED; no source paper
+R173,M173,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 173,2024,False,,SIMULATED; no source paper
+R174,M174,Mock education index,Individual tutoring: fictional evaluation 174,2012,False,,SIMULATED; no source paper
+R175,M175,Mock trial register,School-day tutoring: fictional evaluation 175,2010,False,,SIMULATED; no source paper
+R176,M176,Mock hand-search,After-school tutoring: fictional evaluation 176,2018,False,,SIMULATED; no source paper
+R177,M177,Mock ERIC feed,Small-group math instruction: fictional evaluation 177,2025,False,,SIMULATED; no source paper
+R178,M178,Mock education index,Peer-assisted mathematics: fictional evaluation 178,2016,False,,SIMULATED; no source paper
+R179,M179,Mock trial register,Online supplementary tutoring: fictional evaluation 179,2013,False,,SIMULATED; no source paper
+R180,M180,Mock hand-search,Individual tutoring: fictional evaluation 180,2020,False,,SIMULATED; no source paper
+R181,M181,Mock ERIC feed,School-day tutoring: fictional evaluation 181,2009,False,,SIMULATED; no source paper
+R182,M182,Mock education index,After-school tutoring: fictional evaluation 182,2008,False,,SIMULATED; no source paper
+R183,M183,Mock trial register,Small-group math instruction: fictional evaluation 183,2017,False,,SIMULATED; no source paper
+R184,M184,Mock hand-search,Peer-assisted mathematics: fictional evaluation 184,2018,False,,SIMULATED; no source paper
+R185,M185,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 185,2021,False,,SIMULATED; no source paper
+R186,M186,Mock education index,Individual tutoring: fictional evaluation 186,2010,False,,SIMULATED; no source paper
+R187,M187,Mock trial register,School-day tutoring: fictional evaluation 187,2020,False,,SIMULATED; no source paper
+R188,M188,Mock hand-search,After-school tutoring: fictional evaluation 188,2022,False,,SIMULATED; no source paper
+R189,M189,Mock ERIC feed,Small-group math instruction: fictional evaluation 189,2019,False,,SIMULATED; no source paper
+R190,M190,Mock education index,Peer-assisted mathematics: fictional evaluation 190,2021,False,,SIMULATED; no source paper
+R191,M191,Mock trial register,Online supplementary tutoring: fictional evaluation 191,2011,False,,SIMULATED; no source paper
+R192,M192,Mock hand-search,Individual tutoring: fictional evaluation 192,2025,False,,SIMULATED; no source paper
+R193,M193,Mock ERIC feed,School-day tutoring: fictional evaluation 193,2014,False,,SIMULATED; no source paper
+R194,M194,Mock education index,After-school tutoring: fictional evaluation 194,2015,False,,SIMULATED; no source paper
+R195,M195,Mock trial register,Small-group math instruction: fictional evaluation 195,2011,False,,SIMULATED; no source paper
+R196,M196,Mock hand-search,Peer-assisted mathematics: fictional evaluation 196,2015,False,,SIMULATED; no source paper
+R197,M197,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 197,2025,False,,SIMULATED; no source paper
+R198,M198,Mock education index,Individual tutoring: fictional evaluation 198,2016,False,,SIMULATED; no source paper
+R199,M199,Mock trial register,School-day tutoring: fictional evaluation 199,2012,False,,SIMULATED; no source paper
+R200,M200,Mock hand-search,After-school tutoring: fictional evaluation 200,2010,False,,SIMULATED; no source paper
+R201,M201,Mock ERIC feed,Small-group math instruction: fictional evaluation 201,2016,False,,SIMULATED; no source paper
+R202,M202,Mock education index,Peer-assisted mathematics: fictional evaluation 202,2025,False,,SIMULATED; no source paper
+R203,M203,Mock trial register,Online supplementary tutoring: fictional evaluation 203,2024,False,,SIMULATED; no source paper
+R204,M204,Mock hand-search,Individual tutoring: fictional evaluation 204,2019,False,,SIMULATED; no source paper
+R205,M205,Mock ERIC feed,School-day tutoring: fictional evaluation 205,2009,False,,SIMULATED; no source paper
+R206,M206,Mock education index,After-school tutoring: fictional evaluation 206,2015,False,,SIMULATED; no source paper
+R207,M207,Mock trial register,Small-group math instruction: fictional evaluation 207,2024,False,,SIMULATED; no source paper
+R208,M208,Mock hand-search,Peer-assisted mathematics: fictional evaluation 208,2022,False,,SIMULATED; no source paper
+R209,M209,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 209,2021,False,,SIMULATED; no source paper
+R210,M210,Mock education index,Individual tutoring: fictional evaluation 210,2020,False,,SIMULATED; no source paper
+R211,M211,Mock trial register,School-day tutoring: fictional evaluation 211,2012,False,,SIMULATED; no source paper
+R212,M212,Mock hand-search,After-school tutoring: fictional evaluation 212,2020,False,,SIMULATED; no source paper
+R213,M213,Mock ERIC feed,Small-group math instruction: fictional evaluation 213,2019,False,,SIMULATED; no source paper
+R214,M214,Mock education index,Peer-assisted mathematics: fictional evaluation 214,2017,False,,SIMULATED; no source paper
+R215,M215,Mock trial register,Online supplementary tutoring: fictional evaluation 215,2011,False,,SIMULATED; no source paper
+R216,M216,Mock hand-search,Individual tutoring: fictional evaluation 216,2022,False,,SIMULATED; no source paper
+R217,M217,Mock ERIC feed,School-day tutoring: fictional evaluation 217,2016,False,,SIMULATED; no source paper
+R218,M218,Mock education index,After-school tutoring: fictional evaluation 218,2017,False,,SIMULATED; no source paper
+R219,M219,Mock trial register,Small-group math instruction: fictional evaluation 219,2011,False,,SIMULATED; no source paper
+R220,M220,Mock hand-search,Peer-assisted mathematics: fictional evaluation 220,2008,False,,SIMULATED; no source paper
+R221,M221,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 221,2017,False,,SIMULATED; no source paper
+R222,M222,Mock education index,Individual tutoring: fictional evaluation 222,2021,False,,SIMULATED; no source paper
+R223,M223,Mock trial register,School-day tutoring: fictional evaluation 223,2009,False,,SIMULATED; no source paper
+R224,M224,Mock hand-search,After-school tutoring: fictional evaluation 224,2013,False,,SIMULATED; no source paper
+R225,M225,Mock ERIC feed,Small-group math instruction: fictional evaluation 225,2010,False,,SIMULATED; no source paper
+R226,M226,Mock education index,Peer-assisted mathematics: fictional evaluation 226,2010,False,,SIMULATED; no source paper
+R227,M227,Mock trial register,Online supplementary tutoring: fictional evaluation 227,2009,False,,SIMULATED; no source paper
+R228,M228,Mock hand-search,Individual tutoring: fictional evaluation 228,2015,False,,SIMULATED; no source paper
+R229,M229,Mock ERIC feed,School-day tutoring: fictional evaluation 229,2008,False,,SIMULATED; no source paper
+R230,M230,Mock education index,After-school tutoring: fictional evaluation 230,2016,False,,SIMULATED; no source paper
+R231,M231,Mock trial register,Small-group math instruction: fictional evaluation 231,2023,False,,SIMULATED; no source paper
+R232,M232,Mock hand-search,Peer-assisted mathematics: fictional evaluation 232,2017,False,,SIMULATED; no source paper
+R233,M233,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 233,2024,False,,SIMULATED; no source paper
+R234,M234,Mock education index,Individual tutoring: fictional evaluation 234,2011,False,,SIMULATED; no source paper
+R235,M235,Mock trial register,School-day tutoring: fictional evaluation 235,2009,False,,SIMULATED; no source paper
+R236,M236,Mock hand-search,After-school tutoring: fictional evaluation 236,2023,False,,SIMULATED; no source paper
+R237,M237,Mock ERIC feed,Small-group math instruction: fictional evaluation 237,2010,False,,SIMULATED; no source paper
+R238,M238,Mock education index,Peer-assisted mathematics: fictional evaluation 238,2017,False,,SIMULATED; no source paper
+R239,M239,Mock trial register,Online supplementary tutoring: fictional evaluation 239,2016,False,,SIMULATED; no source paper
+R240,M240,Mock hand-search,Individual tutoring: fictional evaluation 240,2017,False,,SIMULATED; no source paper
+R241,M241,Mock ERIC feed,School-day tutoring: fictional evaluation 241,2012,False,,SIMULATED; no source paper
+R242,M242,Mock education index,After-school tutoring: fictional evaluation 242,2021,False,,SIMULATED; no source paper
+R243,M243,Mock trial register,Small-group math instruction: fictional evaluation 243,2022,False,,SIMULATED; no source paper
+R244,M244,Mock hand-search,Peer-assisted mathematics: fictional evaluation 244,2021,False,,SIMULATED; no source paper
+R245,M245,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 245,2009,False,,SIMULATED; no source paper
+R246,M246,Mock education index,Individual tutoring: fictional evaluation 246,2017,False,,SIMULATED; no source paper
+R247,M247,Mock trial register,School-day tutoring: fictional evaluation 247,2018,False,,SIMULATED; no source paper
+R248,M248,Mock hand-search,After-school tutoring: fictional evaluation 248,2021,False,,SIMULATED; no source paper
+R249,M249,Mock ERIC feed,Small-group math instruction: fictional evaluation 249,2010,False,,SIMULATED; no source paper
+R250,M250,Mock education index,Peer-assisted mathematics: fictional evaluation 250,2021,False,,SIMULATED; no source paper
+R251,M251,Mock trial register,Online supplementary tutoring: fictional evaluation 251,2022,False,,SIMULATED; no source paper
+R252,M252,Mock hand-search,Individual tutoring: fictional evaluation 252,2014,False,,SIMULATED; no source paper
+R253,M253,Mock ERIC feed,School-day tutoring: fictional evaluation 253,2017,False,,SIMULATED; no source paper
+R254,M254,Mock education index,After-school tutoring: fictional evaluation 254,2023,False,,SIMULATED; no source paper
+R255,M255,Mock trial register,Small-group math instruction: fictional evaluation 255,2021,False,,SIMULATED; no source paper
+R256,M256,Mock hand-search,Peer-assisted mathematics: fictional evaluation 256,2013,False,,SIMULATED; no source paper
+R257,M257,Mock ERIC feed,Online supplementary tutoring: fictional evaluation 257,2021,False,,SIMULATED; no source paper
+R258,M258,Mock education index,Individual tutoring: fictional evaluation 258,2021,False,,SIMULATED; no source paper
+R259,M259,Mock trial register,School-day tutoring: fictional evaluation 259,2015,False,,SIMULATED; no source paper
+R260,M260,Mock hand-search,After-school tutoring: fictional evaluation 260,2023,False,,SIMULATED; no source paper
+R261,M149,Mock education index,Online supplementary tutoring: fictional evaluation 149,2023,True,R149,SIMULATED; no source paper
+R262,M043,Mock hand-search,School-day tutoring: fictional evaluation 043,2014,True,R043,SIMULATED; no source paper
+R263,M223,Mock hand-search,School-day tutoring: fictional evaluation 223,2009,True,R223,SIMULATED; no source paper
+R264,M083,Mock hand-search,Online supplementary tutoring: fictional evaluation 083,2021,True,R083,SIMULATED; no source paper
+R265,M135,Mock hand-search,Small-group math instruction: fictional evaluation 135,2016,True,R135,SIMULATED; no source paper
+R266,M064,Mock ERIC feed,Peer-assisted mathematics: fictional evaluation 064,2024,True,R064,SIMULATED; no source paper
+R267,M126,Mock trial register,Individual tutoring: fictional evaluation 126,2011,True,R126,SIMULATED; no source paper
+R268,M042,Mock trial register,Individual tutoring: fictional evaluation 042,2023,True,R042,SIMULATED; no source paper
+R269,M213,Mock education index,Small-group math instruction: fictional evaluation 213,2019,True,R213,SIMULATED; no source paper
+R270,M119,Mock hand-search,Online supplementary tutoring: fictional evaluation 119,2020,True,R119,SIMULATED; no source paper
+R271,M092,Mock ERIC feed,After-school tutoring: fictional evaluation 092,2019,True,R092,SIMULATED; no source paper
+R272,M242,Mock trial register,After-school tutoring: fictional evaluation 242,2021,True,R242,SIMULATED; no source paper
+R273,M207,Mock hand-search,Small-group math instruction: fictional evaluation 207,2024,True,R207,SIMULATED; no source paper
+R274,M241,Mock education index,School-day tutoring: fictional evaluation 241,2012,True,R241,SIMULATED; no source paper
+R275,M233,Mock education index,Online supplementary tutoring: fictional evaluation 233,2024,True,R233,SIMULATED; no source paper
+R276,M084,Mock ERIC feed,Individual tutoring: fictional evaluation 084,2020,True,R084,SIMULATED; no source paper
+R277,M006,Mock trial register,Individual tutoring: fictional evaluation 006,2018,True,R006,SIMULATED; no source paper
+R278,M172,Mock ERIC feed,Peer-assisted mathematics: fictional evaluation 172,2024,True,R172,SIMULATED; no source paper
+R279,M208,Mock ERIC feed,Peer-assisted mathematics: fictional evaluation 208,2022,True,R208,SIMULATED; no source paper
+R280,M188,Mock ERIC feed,After-school tutoring: fictional evaluation 188,2022,True,R188,SIMULATED; no source paper
+R281,M240,Mock ERIC feed,Individual tutoring: fictional evaluation 240,2017,True,R240,SIMULATED; no source paper
+R282,M209,Mock education index,Online supplementary tutoring: fictional evaluation 209,2021,True,R209,SIMULATED; no source paper
+R283,M252,Mock ERIC feed,Individual tutoring: fictional evaluation 252,2014,True,R252,SIMULATED; no source paper
+R284,M148,Mock ERIC feed,Peer-assisted mathematics: fictional evaluation 148,2008,True,R148,SIMULATED; no source paper
+R285,M036,Mock ERIC feed,Individual tutoring: fictional evaluation 036,2018,True,R036,SIMULATED; no source paper
+R286,M128,Mock ERIC feed,After-school tutoring: fictional evaluation 128,2009,True,R128,SIMULATED; no source paper
+R287,M259,Mock hand-search,School-day tutoring: fictional evaluation 259,2015,True,R259,SIMULATED; no source paper
+R288,M198,Mock trial register,Individual tutoring: fictional evaluation 198,2016,True,R198,SIMULATED; no source paper
+R289,M219,Mock hand-search,Small-group math instruction: fictional evaluation 219,2011,True,R219,SIMULATED; no source paper
+R290,M229,Mock education index,School-day tutoring: fictional evaluation 229,2008,True,R229,SIMULATED; no source paper
+R291,M202,Mock trial register,Peer-assisted mathematics: fictional evaluation 202,2025,True,R202,SIMULATED; no source paper
+R292,M203,Mock hand-search,Online supplementary tutoring: fictional evaluation 203,2024,True,R203,SIMULATED; no source paper
+R293,M237,Mock education index,Small-group math instruction: fictional evaluation 237,2010,True,R237,SIMULATED; no source paper
+R294,M248,Mock ERIC feed,After-school tutoring: fictional evaluation 248,2021,True,R248,SIMULATED; no source paper
+R295,M217,Mock education index,School-day tutoring: fictional evaluation 217,2016,True,R217,SIMULATED; no source paper
+R296,M037,Mock education index,School-day tutoring: fictional evaluation 037,2010,True,R037,SIMULATED; no source paper
+R297,M215,Mock hand-search,Online supplementary tutoring: fictional evaluation 215,2011,True,R215,SIMULATED; no source paper
+R298,M022,Mock trial register,Peer-assisted mathematics: fictional evaluation 022,2025,True,R022,SIMULATED; no source paper
+R299,M052,Mock ERIC feed,Peer-assisted mathematics: fictional evaluation 052,2016,True,R052,SIMULATED; no source paper
+R300,M051,Mock hand-search,Small-group math instruction: fictional evaluation 051,2016,True,R051,SIMULATED; no source paper
