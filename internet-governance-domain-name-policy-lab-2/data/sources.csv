@@ -1,0 +1,37 @@
+id,title,url,scope,reviewed
+S01,ICANN: Developing policy,https://www.icann.org/policy/,GNSO gTLD and ccNSO ccTLD policy remits; separate supporting-organization processes.,2026-12-17
+S02,"GNSO policy development process, updated Aug 2024",https://gnso.icann.org/en/basics/consensus-policy/pdp,"Issue identification and scoping, initiation, working group, Council, Board, implementation.",2026-12-17
+S03,"Consensus Policy Implementation Framework, May 2015",https://www.icann.org/en/system/files/files/gdd-consensus-policy-implementation-framework-31may15-en.pdf,"Five implementation phases and transparency; historical framework, not a schedule guarantee.",2026-12-17
+S04,"Implementation Review Team Principles & Guidelines, Aug 2016",https://www.icann.org/en/system/files/files/irt-principles-guidelines-23aug16-en.pdf,IRT assists staff with implementation consistent with policy intent; policy questions follow escalation.,2026-12-17
+S05,ICANN: About Public Comment,https://www.icann.org/en/public-comment/about,"Public submissions, theme synthesis and response by the originating group.",2026-12-17
+S06,ICANN: Internationalized Domain Names,https://www.icann.org/en/resources/idn,"IDNs support local scripts and languages, within technical protocol constraints.",2026-12-17
+S07,ICANN: Root Zone Label Generation Rules,https://newgtldprogram.icann.org/en/application-rounds/round2/2026-round-general/application-types/faqs/idn-variant-strings/what-are-the-root-zone-label-generation-rules-rz-lgr,Technical evaluation of valid strings and allocatable or blocked variants; not authorization to delegate.,2026-12-17
+S08,"EPDP-IDNs Phase 2 public comment, Dec 2024",https://www.icann.org/en/public-comment/proceeding/phase-2-final-report-on-the-epdp-idns-for-icann-board-consideration-23-12-2024,"Phase 1: 69 outputs (58 recommendations, 11 guidance); Phase 2: 20 outputs (14 recommendations, six guidance).",2026-12-17
+S09,"ICANN Board resolutions, 7 June 2026",https://www.icann.org/en/board-activities-and-meetings/materials/approved-resolutions-regular-meeting-of-the-icann-board-07-06-2026-en,Board adopted 14 Phase 2 recommendations and directed implementation subject to prioritization and relevant considerations.,2026-12-17
+S10,ICANN: Implement policy,https://www.icann.org/policy/implementation,Official project tracking; consult live listing for current status rather than treating simulation dates as actual.,2026-12-17
+S11,ICANN Bylaws,https://www.icann.org/en/governance/bylaws,"Annex A, A-1 and B; authority, accountability and distinct policy processes.",2026-12-17
+S12,"Phase 1 final report, 8 November 2023",https://gnso.icann.org/sites/default/files/policy/2023/correspondence/epdp-idns2-leadership-team-et-al-to-gnso-council-et-al-08nov23-en.pdf,Top-level gTLD definition and variant management.,2026-12-17
+S13,"Phase 2 final report, 7 October 2024",https://gnso.icann.org/sites/default/files/policy/2024/draft/gnso-idn-epdp-phase2-final-report-07oct24-en.pdf,Annex B pp.125–126 gives 14 recommendations and six guidance outputs; section 3.1 contains operative text.,2026-12-17
+S14,"Board resolutions, 30 October 2025",https://www.icann.org/en/board-activities-and-meetings/materials/approved-resolutions-regular-meeting-of-the-icann-board-30-10-2025-en,Resolution 2025.10.30.10 adopts remaining Phase 1 recommendations 7.4 and 7.5.,2026-12-17
+S15,Phase 1 scorecard: 7.4 and 7.5,https://www.vip.icann.org/en/system/files/files/scorecard-idn-epdp-phase-1-recommendations-7-4-and-7-5-30oct25-en.pdf,Fixed fee equivalence and cumulative registrations for transaction fee calculation.,2026-12-17
+S16,IDN Guidelines version 4.1,https://www.icann.org/en/system/files/files/idn-guidelines-22sep22-en.pdf,Version 4.1 and deferred 4.0 guidelines; applicable technical context.,2026-12-17
+S17,IDN Guidelines publication notice,https://www.icann.org/en/announcements/details/icann-publishes-idn-implementation-guidelines-version-41-17-11-2022-en,"Board approval, publication and deferred guidelines.",2026-12-17
+S18,IDN Guidelines implementation notice,https://itp.cdn.icann.org/en/files/contracted-parties-communications/idn-guidelines-implementation-notice-28oct24-en.pdf,2024 implementation timeline notice; distinct from EPDP rollout.,2026-12-17
+S19,Phase 1 public comment proceeding,https://www.icann.org/en/public-comment/proceeding/phase-1-final-report-of-the-epdp-on-internationalized-domain-names-23-01-2024,Board consideration and public input before adoption.,2026-12-17
+S20,GNSO Council resolutions,https://gnso.icann.org/en/council/resolutions/2020-current,"Phase separation and Council action, 2023–2024.",2026-12-17
+S21,ccNSO developing policy,https://www.icann.org/en/ccnso/developing-policy,ccNSO remit limited to relevant IANA-related ccTLD policy.,2026-12-17
+S22,"GNSO policy development, implementation and enforcement handbook",https://www.icann.org/en/system/files/files/gnso-pdp-handbook-06mar18-en.pdf,Public input; CPIF and IRT implementation relationship.,2026-12-17
+S23,"Policy and Implementation Recommendations PSR, February 2025",https://gnso.icann.org/sites/default/files/policy/2025/correspondence/psr-to-gnso-council-07feb25-en.pdf,Review of CPIF and IRT guidance; avoid equating IRT with PDP.,2026-12-17
+S24,Universal Acceptance,https://www.icann.org/ua,Equal treatment of valid domain names and email addresses across systems.,2026-12-17
+S25,UA readiness evaluations,https://www.icann.org/ua-evaluations-en,Readiness resources; no real application tests in this lab.,2026-12-17
+S26,UA-ready systems,https://www.icann.org/get-ua-ready-en,Resources for application and email readiness.,2026-12-17
+S27,Language Services policy and procedures,https://www.icann.org/en/system/files/files/language-services-policy-procedures-30jun24-en.pdf,"Translation and interpretation based on need, demand and feasibility.",2026-12-17
+S28,Expected Standards of Behavior,https://www.icann.org/resources/pages/expected-standards-2016-06-28-en/,"Respect, professional conduct and equal treatment.",2026-12-17
+S29,Accountability mechanisms,https://www.icann.org/en/help,Reconsideration and independent review have distinct eligibility and grounds.,2026-12-17
+S30,ICANN Community overview,https://www.icann.org/en/system/files/files/in-brief-icann-community-28oct25-en.pdf,Supporting Organizations and Advisory Committees; global participation.,2026-12-17
+S31,ICANN strategic plan,https://www.icann.org/strategic-plan-en,FY26–30 strategic plan and planning hierarchy.,2026-12-17
+S32,Current and new financial data,https://www.icann.org/resources/pages/governance/current-en,Official operating and financial plans; none of their budget figures used here.,2026-12-17
+S33,ICANN Open Data,https://opendata.icann.org/,Public data discovery; no real operational records ingested.,2026-12-17
+S34,ICANN participation guidance,https://www.icann.org/resources/pages/participate-2014-03-17-en,Participation and community ethics resources.,2026-12-17
+S35,"Root Zone LGR-5 overview, historical version",https://www.icann.org/sites/default/files/packages/lgr/rz-lgr-5-overview-26may22-en.pdf,"Technical repertoire, variants, disposition and whole-label rules; not asserted current.",2026-12-17
+S36,"UA quick guide, 2016",https://www.icann.org/en/system/files/files/ua-quick-guide-02mar16-en.pdf,"Accept, validate, store, process and display; historical explanatory guide.",2026-12-17

@@ -1,0 +1,17 @@
+id,phase,number,paraphrase,source,locator,board_action,illustrative_acceptance
+P1-7.4,Phase 1,7.4,Fixed registry fee equivalence for a variant set,S15,Scorecard p.1,Adopted 2025-10-30 (2025.10.30.10),Fee schedule comparison
+P1-7.5,Phase 1,7.5,Aggregate registrations across delegated variants for transaction fees,S15,Scorecard p.1,Adopted 2025-10-30 (2025.10.30.10),Reconcile combined counts
+P2-01,Phase 2,1,Future second-level variant allocations share registrant and sponsoring registrar,S13,Section 3.1 Final Recommendation 1; Annex B pp.125–126,Adopted 2026-06-07 (2026.06.07.05),Check matching registrant and registrar
+P2-03,Phase 2,3,Exempt nonconforming registrations existing before effective date; protect variant sets,S13,Section 3.1 Final Recommendation 3; Annex B pp.125–126,Adopted 2026-06-07 (2026.06.07.05),Test legacy exemption and protection
+P2-04,Phase 2,4,Restrict new allocations in exempted sets until a single registrant and registrar remain,S13,Section 3.1 Final Recommendation 4; Annex B pp.125–126,Adopted 2026-06-07 (2026.06.07.05),Test exemption restriction
+P2-05,Phase 2,5,Harmonize IDN tables so variants remain consistent across delegated labels,S13,Section 3.1 Final Recommendation 5; Annex B pp.125–126,Adopted 2026-06-07 (2026.06.07.05),Compare variant set consistency
+P2-06,Phase 2,6,Agree minimum second-level deployment requirements prioritizing DNS stability and security,S13,Section 3.1 Final Recommendation 6; Annex B pp.125–126,Adopted 2026-06-07 (2026.06.07.05),Review acceptance and consultation evidence
+P2-08,Phase 2,8,"Identify registered source name jointly with sponsoring registrar, subject to exemption",S13,Section 3.1 Final Recommendation 8; Annex B pp.125–126,Adopted 2026-06-07 (2026.06.07.05),Verify source name workflow
+P2-09,Phase 2,9,"Maintain same-entity principle through allocated variant lifecycle, excluding exempted names",S13,Section 3.1 Final Recommendation 9; Annex B pp.125–126,Adopted 2026-06-07 (2026.06.07.05),Lifecycle change tests
+P2-10,Phase 2,10,"Inter-registrar transfer includes all allocated variants together, excluding exempted names",S13,Section 3.1 Final Recommendation 10; Annex B pp.125–126,Adopted 2026-06-07 (2026.06.07.05),Test atomic transfer workflow
+P2-11,Phase 2,11,"UDRP transfer remedy includes allocated variants together, excluding exempted names",S13,Section 3.1 Final Recommendation 11; Annex B pp.125–126,Adopted 2026-06-07 (2026.06.07.05),Review mock dispute transfer
+P2-13,Phase 2,13,Outreach to dispute providers and affected parties on variant impacts,S13,Section 3.1 Final Recommendation 13; Annex B pp.125–126,Adopted 2026-06-07 (2026.06.07.05),Review outreach coverage
+P2-14,Phase 2,14,Registry–registrar communication mechanism for variant and source name management,S13,Section 3.1 Final Recommendation 14; Annex B pp.125–126,Adopted 2026-06-07 (2026.06.07.05),Review mock message schema
+P2-16,Phase 2,16,Root Zone Database indicates variant relationships and primary gTLD,S13,Section 3.1 Final Recommendation 16; Annex B pp.125–126,Adopted 2026-06-07 (2026.06.07.05),Verify mock relationship record
+P2-18,Phase 2,18,Formalize IDN Guidelines update process under Board governance and consultation,S13,Section 3.1 Final Recommendation 18; Annex B pp.125–126,Adopted 2026-06-07 (2026.06.07.05),Verify governance process record
+P2-20,Phase 2,20,GNSO Council approval precedes Board consideration of future Guidelines versions,S13,Section 3.1 Final Recommendation 20; Annex B pp.125–126,Adopted 2026-06-07 (2026.06.07.05),Check approval sequence

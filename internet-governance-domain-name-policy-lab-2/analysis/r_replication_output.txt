@@ -1,0 +1,37 @@
+R version 4.6.0 (2026-04-24) 
+             metric        value
+1          complete 1.110000e+02
+2              late 1.990000e+02
+3   baseline_finish 3.100000e+01
+4   forecast_finish 4.100000e+01
+5    critical_count 1.200000e+01
+6      planned_cost 1.264770e+06
+7             spent 6.039510e+05
+8  active_high_risk 3.500000e+01
+9  coding_agreement 8.350000e-01
+10      cohen_kappa 7.998882e-01
+                       
+                        Implementation timing Language access
+  Implementation timing                    76               1
+  Language access                           5             100
+  Operational burden                        1               1
+  Policy intent                             8               3
+  Technical feasibility                     3               6
+  Transparency                              1               5
+                       
+                        Operational burden Policy intent Technical feasibility
+  Implementation timing                  7             2                     2
+  Language access                        3             7                     6
+  Operational burden                    63             2                     1
+  Policy intent                          4            69                     1
+  Technical feasibility                  2             3                   126
+  Transparency                           3             1                     2
+                       
+                        Transparency
+  Implementation timing            2
+  Language access                  8
+  Operational burden               3
+  Policy intent                    3
+  Technical feasibility            3
+  Transparency                    67
+PASS: DAG, critical slack, scenario budget and coding checks

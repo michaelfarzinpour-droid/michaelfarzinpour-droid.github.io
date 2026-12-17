@@ -1,0 +1,11 @@
+complete 111.0 111 MATCH
+late 199.0 199 MATCH
+baseline_finish 31.0 31 MATCH
+forecast_finish 41.0 41 MATCH
+critical_count 12.0 12 MATCH
+planned_cost 1264770.0 1264770 MATCH
+spent 603951.0 603951 MATCH
+active_high_risk 35.0 35 MATCH
+coding_agreement 0.835 0.835 MATCH
+cohen_kappa 0.79988815297439 0.7999 MATCH
+PASS: all ten independent R/Python summary metrics agree (kappa at four decimal places).

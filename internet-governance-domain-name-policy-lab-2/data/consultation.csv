@@ -1,0 +1,601 @@
+id,group,theme,coder_b,stance,text,review_required,disposition,language,rec_id
+C-001,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,French,P2-11
+C-002,Registrars,Operational burden,Operational burden,Concern,Request integration and staffing estimates.,Yes,Accepted for analysis,Chinese,P2-09
+C-003,Civil society / end users,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Accepted for analysis,Other,P2-11
+C-004,Technical community,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Included in analysis,Chinese,P2-18
+C-005,Government / public policy,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Referred for clarification,Chinese,P2-06
+C-006,Language community,Language access,Transparency,Support,Request accessible materials and script-community review.,No,Acknowledged,Arabic,P2-16
+C-007,Registries,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,Arabic,P2-05
+C-008,Registrars,Policy intent,Policy intent,Support,Request a trace to adopted authority.,No,Included in analysis,Arabic,P2-08
+C-009,Civil society / end users,Technical feasibility,Technical feasibility,Clarification,Request testable criteria before deployment.,Yes,Referred for clarification,Russian,P2-16
+C-010,Technical community,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,Chinese,P2-18
+C-011,Government / public policy,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Included in analysis,French,P2-16
+C-012,Language community,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Referred for clarification,Spanish,P1-7.5
+C-013,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Russian,P2-04
+C-014,Registrars,Policy intent,Policy intent,Support,Request a trace to adopted authority.,No,Included in analysis,Chinese,P2-13
+C-015,Civil society / end users,Language access,Implementation timing,Concern,Request accessible materials and script-community review.,Yes,Referred for clarification,Russian,P1-7.4
+C-016,Technical community,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,French,P2-20
+C-017,Government / public policy,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,Chinese,P2-10
+C-018,Language community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Chinese,P1-7.5
+C-019,Registries,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,English,P2-10
+C-020,Registrars,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,Russian,P2-14
+C-021,Civil society / end users,Transparency,Implementation timing,Concern,Request issue disposition and public progress updates.,Yes,Referred for clarification,Arabic,P2-01
+C-022,Technical community,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Included in analysis,Arabic,P2-04
+C-023,Government / public policy,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,Other,P2-06
+C-024,Language community,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Included in analysis,Chinese,P1-7.4
+C-025,Registries,Implementation timing,Implementation timing,Clarification,Request clear transition milestones.,Yes,Referred for clarification,Other,P2-20
+C-026,Registrars,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,Chinese,P2-16
+C-027,Civil society / end users,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Included in analysis,French,P2-08
+C-028,Technical community,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Referred for clarification,Arabic,P1-7.5
+C-029,Government / public policy,Policy intent,Policy intent,Clarification,Request a trace to adopted authority.,Yes,Referred for clarification,French,P2-04
+C-030,Language community,Transparency,Transparency,Clarification,Request issue disposition and public progress updates.,Yes,Pending review,Russian,P2-18
+C-031,Registries,Operational burden,Operational burden,Concern,Request integration and staffing estimates.,Yes,Referred for clarification,English,P2-16
+C-032,Registrars,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Pending review,Other,P2-14
+C-033,Civil society / end users,Language access,Policy intent,Concern,Request accessible materials and script-community review.,Yes,Pending review,Spanish,P2-08
+C-034,Technical community,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,Chinese,P2-09
+C-035,Government / public policy,Transparency,Operational burden,Support,Request issue disposition and public progress updates.,No,Acknowledged,English,P2-08
+C-036,Language community,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,French,P1-7.5
+C-037,Registries,Transparency,Transparency,Support,Request issue disposition and public progress updates.,No,Included in analysis,French,P2-11
+C-038,Registrars,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Acknowledged,Arabic,P2-10
+C-039,Civil society / end users,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,Other,P1-7.4
+C-040,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Arabic,P2-05
+C-041,Government / public policy,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Included in analysis,French,P2-08
+C-042,Language community,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Included in analysis,Other,P2-03
+C-043,Registries,Transparency,Transparency,Support,Request issue disposition and public progress updates.,No,Acknowledged,Arabic,P2-06
+C-044,Registrars,Operational burden,Transparency,Clarification,Request integration and staffing estimates.,Yes,Referred for clarification,Spanish,P2-08
+C-045,Civil society / end users,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Russian,P2-10
+C-046,Technical community,Technical feasibility,Operational burden,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Other,P2-04
+C-047,Government / public policy,Technical feasibility,Transparency,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Chinese,P2-03
+C-048,Language community,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,English,P2-05
+C-049,Registries,Implementation timing,Operational burden,Support with conditions,Request clear transition milestones.,No,Acknowledged,English,P2-16
+C-050,Registrars,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Accepted for analysis,Arabic,P2-09
+C-051,Civil society / end users,Policy intent,Policy intent,Support,Request a trace to adopted authority.,No,Included in analysis,Arabic,P2-14
+C-052,Technical community,Operational burden,Operational burden,Clarification,Request integration and staffing estimates.,Yes,Referred for clarification,Russian,P2-11
+C-053,Government / public policy,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Spanish,P2-06
+C-054,Language community,Technical feasibility,Technical feasibility,Clarification,Request testable criteria before deployment.,Yes,Pending review,Arabic,P1-7.5
+C-055,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,French,P2-13
+C-056,Registrars,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Included in analysis,French,P2-01
+C-057,Civil society / end users,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Accepted for analysis,Spanish,P2-04
+C-058,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,French,P2-20
+C-059,Government / public policy,Language access,Language access,Clarification,Request accessible materials and script-community review.,Yes,Referred for clarification,Russian,P2-04
+C-060,Language community,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,Arabic,P2-06
+C-061,Registries,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Included in analysis,Arabic,P2-10
+C-062,Registrars,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Included in analysis,Russian,P2-16
+C-063,Civil society / end users,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,English,P2-14
+C-064,Technical community,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Pending review,Other,P2-10
+C-065,Government / public policy,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,French,P2-04
+C-066,Language community,Policy intent,Implementation timing,Support,Request a trace to adopted authority.,No,Included in analysis,Other,P1-7.4
+C-067,Registries,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Acknowledged,Other,P2-16
+C-068,Registrars,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Referred for clarification,Chinese,P2-01
+C-069,Civil society / end users,Language access,Policy intent,Support,Request accessible materials and script-community review.,No,Included in analysis,English,P2-20
+C-070,Technical community,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,Russian,P2-18
+C-071,Government / public policy,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,Russian,P1-7.5
+C-072,Language community,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Accepted for analysis,Chinese,P1-7.4
+C-073,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Arabic,P1-7.4
+C-074,Registrars,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Arabic,P2-11
+C-075,Civil society / end users,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Other,P2-03
+C-076,Technical community,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Included in analysis,Arabic,P2-14
+C-077,Government / public policy,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Included in analysis,Spanish,P2-10
+C-078,Language community,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Included in analysis,Russian,P2-09
+C-079,Registries,Transparency,Transparency,Support,Request issue disposition and public progress updates.,No,Acknowledged,French,P1-7.4
+C-080,Registrars,Operational burden,Implementation timing,Support with conditions,Request integration and staffing estimates.,No,Acknowledged,English,P2-11
+C-081,Civil society / end users,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Russian,P2-09
+C-082,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Other,P2-10
+C-083,Government / public policy,Policy intent,Policy intent,Support,Request a trace to adopted authority.,No,Included in analysis,Spanish,P2-16
+C-084,Language community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Other,P2-03
+C-085,Registries,Technical feasibility,Implementation timing,Support,Request testable criteria before deployment.,No,Acknowledged,French,P2-20
+C-086,Registrars,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Acknowledged,English,P2-13
+C-087,Civil society / end users,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Included in analysis,Russian,P2-10
+C-088,Technical community,Implementation timing,Implementation timing,Clarification,Request clear transition milestones.,Yes,Pending review,French,P2-13
+C-089,Government / public policy,Technical feasibility,Technical feasibility,Clarification,Request testable criteria before deployment.,Yes,Accepted for analysis,French,P2-11
+C-090,Language community,Language access,Policy intent,Support,Request accessible materials and script-community review.,No,Included in analysis,Other,P2-18
+C-091,Registries,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,French,P2-04
+C-092,Registrars,Transparency,Transparency,Support,Request issue disposition and public progress updates.,No,Included in analysis,Russian,P2-11
+C-093,Civil society / end users,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Acknowledged,English,P2-16
+C-094,Technical community,Policy intent,Language access,Support,Request a trace to adopted authority.,No,Acknowledged,French,P2-14
+C-095,Government / public policy,Policy intent,Implementation timing,Concern,Request a trace to adopted authority.,Yes,Accepted for analysis,French,P2-03
+C-096,Language community,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,Russian,P2-11
+C-097,Registries,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Acknowledged,Arabic,P2-11
+C-098,Registrars,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Acknowledged,English,P2-04
+C-099,Civil society / end users,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,English,P2-09
+C-100,Technical community,Transparency,Language access,Support,Request issue disposition and public progress updates.,No,Acknowledged,Spanish,P2-13
+C-101,Government / public policy,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,French,P2-14
+C-102,Language community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Chinese,P1-7.4
+C-103,Registries,Operational burden,Technical feasibility,Concern,Request integration and staffing estimates.,Yes,Pending review,English,P2-08
+C-104,Registrars,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Acknowledged,Russian,P2-08
+C-105,Civil society / end users,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Russian,P1-7.4
+C-106,Technical community,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,Chinese,P2-04
+C-107,Government / public policy,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Included in analysis,French,P2-01
+C-108,Language community,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Accepted for analysis,Arabic,P2-13
+C-109,Registries,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Included in analysis,Russian,P2-18
+C-110,Registrars,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Arabic,P2-01
+C-111,Civil society / end users,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Included in analysis,Chinese,P2-06
+C-112,Technical community,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Included in analysis,English,P2-09
+C-113,Government / public policy,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Acknowledged,Other,P2-10
+C-114,Language community,Language access,Technical feasibility,Support with conditions,Request accessible materials and script-community review.,No,Included in analysis,English,P2-08
+C-115,Registries,Operational burden,Transparency,Support,Request integration and staffing estimates.,No,Included in analysis,Spanish,P1-7.5
+C-116,Registrars,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Referred for clarification,Chinese,P1-7.4
+C-117,Civil society / end users,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Chinese,P2-11
+C-118,Technical community,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Accepted for analysis,Chinese,P2-04
+C-119,Government / public policy,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,Arabic,P2-06
+C-120,Language community,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Arabic,P1-7.4
+C-121,Registries,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,Spanish,P2-04
+C-122,Registrars,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Acknowledged,Spanish,P2-05
+C-123,Civil society / end users,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Other,P2-04
+C-124,Technical community,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Pending review,Arabic,P2-16
+C-125,Government / public policy,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Acknowledged,Russian,P2-13
+C-126,Language community,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Acknowledged,Chinese,P2-18
+C-127,Registries,Operational burden,Operational burden,Concern,Request integration and staffing estimates.,Yes,Pending review,Chinese,P2-11
+C-128,Registrars,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Spanish,P2-11
+C-129,Civil society / end users,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,Chinese,P2-16
+C-130,Technical community,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Spanish,P2-20
+C-131,Government / public policy,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Acknowledged,English,P2-13
+C-132,Language community,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Included in analysis,Russian,P2-13
+C-133,Registries,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Included in analysis,Other,P2-10
+C-134,Registrars,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Pending review,Russian,P2-14
+C-135,Civil society / end users,Technical feasibility,Language access,Concern,Request testable criteria before deployment.,Yes,Accepted for analysis,Chinese,P2-13
+C-136,Technical community,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Pending review,Arabic,P2-14
+C-137,Government / public policy,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Russian,P2-18
+C-138,Language community,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Pending review,Russian,P2-16
+C-139,Registries,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Acknowledged,Other,P1-7.5
+C-140,Registrars,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Accepted for analysis,Russian,P1-7.4
+C-141,Civil society / end users,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Included in analysis,Other,P2-01
+C-142,Technical community,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Referred for clarification,Russian,P1-7.4
+C-143,Government / public policy,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Accepted for analysis,English,P2-20
+C-144,Language community,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Included in analysis,Other,P2-09
+C-145,Registries,Language access,Language access,Clarification,Request accessible materials and script-community review.,Yes,Pending review,English,P2-20
+C-146,Registrars,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,Arabic,P2-13
+C-147,Civil society / end users,Transparency,Transparency,Support,Request issue disposition and public progress updates.,No,Included in analysis,French,P2-09
+C-148,Technical community,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,Russian,P2-20
+C-149,Government / public policy,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Acknowledged,French,P2-01
+C-150,Language community,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Included in analysis,English,P2-09
+C-151,Registries,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Included in analysis,Spanish,P2-18
+C-152,Registrars,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Acknowledged,Other,P2-03
+C-153,Civil society / end users,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,Chinese,P2-01
+C-154,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Chinese,P2-13
+C-155,Government / public policy,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,Chinese,P2-13
+C-156,Language community,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Included in analysis,Chinese,P2-05
+C-157,Registries,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Included in analysis,Arabic,P2-16
+C-158,Registrars,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Acknowledged,English,P2-20
+C-159,Civil society / end users,Transparency,Transparency,Support,Request issue disposition and public progress updates.,No,Included in analysis,Arabic,P2-13
+C-160,Technical community,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Accepted for analysis,Other,P2-05
+C-161,Government / public policy,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Referred for clarification,French,P1-7.5
+C-162,Language community,Technical feasibility,Technical feasibility,Clarification,Request testable criteria before deployment.,Yes,Referred for clarification,Arabic,P2-10
+C-163,Registries,Technical feasibility,Policy intent,Concern,Request testable criteria before deployment.,Yes,Referred for clarification,Other,P2-04
+C-164,Registrars,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Pending review,English,P2-14
+C-165,Civil society / end users,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,Arabic,P2-06
+C-166,Technical community,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Included in analysis,English,P2-18
+C-167,Government / public policy,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Included in analysis,French,P2-05
+C-168,Language community,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Chinese,P2-20
+C-169,Registries,Transparency,Transparency,Clarification,Request issue disposition and public progress updates.,Yes,Pending review,French,P2-06
+C-170,Registrars,Technical feasibility,Technical feasibility,Clarification,Request testable criteria before deployment.,Yes,Pending review,English,P2-03
+C-171,Civil society / end users,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Referred for clarification,Arabic,P2-01
+C-172,Technical community,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Accepted for analysis,English,P2-13
+C-173,Government / public policy,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Acknowledged,Spanish,P2-20
+C-174,Language community,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,Arabic,P2-10
+C-175,Registries,Implementation timing,Technical feasibility,Clarification,Request clear transition milestones.,Yes,Referred for clarification,Arabic,P2-13
+C-176,Registrars,Implementation timing,Operational burden,Support,Request clear transition milestones.,No,Acknowledged,Russian,P2-03
+C-177,Civil society / end users,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Included in analysis,Spanish,P2-18
+C-178,Technical community,Language access,Policy intent,Concern,Request accessible materials and script-community review.,Yes,Accepted for analysis,Spanish,P2-01
+C-179,Government / public policy,Operational burden,Operational burden,Concern,Request integration and staffing estimates.,Yes,Accepted for analysis,French,P2-04
+C-180,Language community,Transparency,Transparency,Clarification,Request issue disposition and public progress updates.,Yes,Pending review,Spanish,P2-13
+C-181,Registries,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,Chinese,P1-7.5
+C-182,Registrars,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Acknowledged,French,P2-18
+C-183,Civil society / end users,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Pending review,English,P1-7.5
+C-184,Technical community,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,Chinese,P2-18
+C-185,Government / public policy,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Acknowledged,Arabic,P2-10
+C-186,Language community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Arabic,P1-7.5
+C-187,Registries,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,Chinese,P1-7.4
+C-188,Registrars,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,Arabic,P2-05
+C-189,Civil society / end users,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Acknowledged,Spanish,P2-11
+C-190,Technical community,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Included in analysis,Spanish,P1-7.4
+C-191,Government / public policy,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,Spanish,P2-11
+C-192,Language community,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,Arabic,P2-08
+C-193,Registries,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Included in analysis,Arabic,P2-05
+C-194,Registrars,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,English,P2-09
+C-195,Civil society / end users,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Acknowledged,Spanish,P2-20
+C-196,Technical community,Language access,Operational burden,Clarification,Request accessible materials and script-community review.,Yes,Accepted for analysis,Russian,P2-16
+C-197,Government / public policy,Policy intent,Operational burden,Concern,Request a trace to adopted authority.,Yes,Referred for clarification,Russian,P2-10
+C-198,Language community,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,Spanish,P2-01
+C-199,Registries,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Acknowledged,Spanish,P2-18
+C-200,Registrars,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Acknowledged,French,P2-08
+C-201,Civil society / end users,Transparency,Language access,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,Chinese,P2-03
+C-202,Technical community,Transparency,Transparency,Clarification,Request issue disposition and public progress updates.,Yes,Accepted for analysis,Arabic,P2-04
+C-203,Government / public policy,Language access,Implementation timing,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Spanish,P2-09
+C-204,Language community,Language access,Language access,Clarification,Request accessible materials and script-community review.,Yes,Accepted for analysis,Russian,P2-18
+C-205,Registries,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,Russian,P2-05
+C-206,Registrars,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Acknowledged,Chinese,P2-14
+C-207,Civil society / end users,Language access,Transparency,Clarification,Request accessible materials and script-community review.,Yes,Referred for clarification,French,P1-7.5
+C-208,Technical community,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,French,P2-11
+C-209,Government / public policy,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Pending review,Arabic,P2-18
+C-210,Language community,Policy intent,Policy intent,Support,Request a trace to adopted authority.,No,Included in analysis,English,P2-16
+C-211,Registries,Policy intent,Operational burden,Support,Request a trace to adopted authority.,No,Included in analysis,Chinese,P2-20
+C-212,Registrars,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Acknowledged,Chinese,P2-01
+C-213,Civil society / end users,Transparency,Transparency,Clarification,Request issue disposition and public progress updates.,Yes,Accepted for analysis,French,P1-7.4
+C-214,Technical community,Language access,Language access,Clarification,Request accessible materials and script-community review.,Yes,Referred for clarification,Russian,P2-10
+C-215,Government / public policy,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Referred for clarification,Other,P2-04
+C-216,Language community,Language access,Technical feasibility,Support,Request accessible materials and script-community review.,No,Included in analysis,Chinese,P1-7.4
+C-217,Registries,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Pending review,English,P1-7.5
+C-218,Registrars,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Other,P2-03
+C-219,Civil society / end users,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,Other,P2-08
+C-220,Technical community,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Acknowledged,Other,P2-18
+C-221,Government / public policy,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Acknowledged,English,P2-10
+C-222,Language community,Policy intent,Policy intent,Clarification,Request a trace to adopted authority.,Yes,Accepted for analysis,Arabic,P2-09
+C-223,Registries,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Pending review,Russian,P2-05
+C-224,Registrars,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Accepted for analysis,Russian,P2-08
+C-225,Civil society / end users,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Included in analysis,Arabic,P2-01
+C-226,Technical community,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Acknowledged,Arabic,P2-16
+C-227,Government / public policy,Policy intent,Policy intent,Clarification,Request a trace to adopted authority.,Yes,Pending review,French,P2-04
+C-228,Language community,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Spanish,P2-10
+C-229,Registries,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,French,P2-10
+C-230,Registrars,Operational burden,Operational burden,Concern,Request integration and staffing estimates.,Yes,Pending review,French,P2-01
+C-231,Civil society / end users,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Included in analysis,English,P1-7.5
+C-232,Technical community,Policy intent,Policy intent,Support,Request a trace to adopted authority.,No,Included in analysis,French,P1-7.5
+C-233,Government / public policy,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Accepted for analysis,Other,P2-03
+C-234,Language community,Policy intent,Technical feasibility,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,Arabic,P2-14
+C-235,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Arabic,P2-11
+C-236,Registrars,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Acknowledged,Spanish,P2-09
+C-237,Civil society / end users,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,Chinese,P2-11
+C-238,Technical community,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Accepted for analysis,Chinese,P2-03
+C-239,Government / public policy,Transparency,Language access,Concern,Request issue disposition and public progress updates.,Yes,Referred for clarification,Spanish,P2-04
+C-240,Language community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Russian,P2-14
+C-241,Registries,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Accepted for analysis,Chinese,P1-7.5
+C-242,Registrars,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Acknowledged,French,P2-05
+C-243,Civil society / end users,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Acknowledged,Russian,P2-03
+C-244,Technical community,Transparency,Language access,Concern,Request issue disposition and public progress updates.,Yes,Accepted for analysis,Chinese,P2-06
+C-245,Government / public policy,Policy intent,Policy intent,Support,Request a trace to adopted authority.,No,Included in analysis,Arabic,P2-01
+C-246,Language community,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Included in analysis,English,P2-14
+C-247,Registries,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,Russian,P1-7.5
+C-248,Registrars,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,Spanish,P2-09
+C-249,Civil society / end users,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Accepted for analysis,Spanish,P2-20
+C-250,Technical community,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Acknowledged,Russian,P2-06
+C-251,Government / public policy,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Russian,P1-7.4
+C-252,Language community,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Russian,P2-08
+C-253,Registries,Operational burden,Operational burden,Concern,Request integration and staffing estimates.,Yes,Referred for clarification,French,P2-04
+C-254,Registrars,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Referred for clarification,Other,P2-11
+C-255,Civil society / end users,Policy intent,Policy intent,Support,Request a trace to adopted authority.,No,Included in analysis,English,P1-7.4
+C-256,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Russian,P2-18
+C-257,Government / public policy,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Spanish,P2-13
+C-258,Language community,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Pending review,Spanish,P2-18
+C-259,Registries,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Accepted for analysis,Russian,P2-16
+C-260,Registrars,Policy intent,Implementation timing,Support with conditions,Request a trace to adopted authority.,No,Acknowledged,Chinese,P2-11
+C-261,Civil society / end users,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Included in analysis,Arabic,P2-18
+C-262,Technical community,Technical feasibility,Policy intent,Support,Request testable criteria before deployment.,No,Included in analysis,Russian,P1-7.5
+C-263,Government / public policy,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Included in analysis,French,P2-09
+C-264,Language community,Operational burden,Operational burden,Concern,Request integration and staffing estimates.,Yes,Accepted for analysis,Chinese,P2-03
+C-265,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Spanish,P2-01
+C-266,Registrars,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,Other,P2-05
+C-267,Civil society / end users,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Chinese,P1-7.4
+C-268,Technical community,Transparency,Transparency,Clarification,Request issue disposition and public progress updates.,Yes,Referred for clarification,French,P2-11
+C-269,Government / public policy,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Acknowledged,Russian,P2-09
+C-270,Language community,Implementation timing,Policy intent,Support,Request clear transition milestones.,No,Acknowledged,French,P2-03
+C-271,Registries,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Included in analysis,Spanish,P2-09
+C-272,Registrars,Operational burden,Operational burden,Clarification,Request integration and staffing estimates.,Yes,Accepted for analysis,English,P2-20
+C-273,Civil society / end users,Language access,Transparency,Clarification,Request accessible materials and script-community review.,Yes,Accepted for analysis,Russian,P2-05
+C-274,Technical community,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Acknowledged,Other,P2-09
+C-275,Government / public policy,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Included in analysis,Arabic,P1-7.5
+C-276,Language community,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,English,P2-18
+C-277,Registries,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Pending review,Russian,P2-11
+C-278,Registrars,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,French,P1-7.5
+C-279,Civil society / end users,Transparency,Transparency,Support,Request issue disposition and public progress updates.,No,Acknowledged,Other,P2-13
+C-280,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Chinese,P2-20
+C-281,Government / public policy,Operational burden,Transparency,Concern,Request integration and staffing estimates.,Yes,Accepted for analysis,Russian,P2-16
+C-282,Language community,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Pending review,Arabic,P2-01
+C-283,Registries,Operational burden,Operational burden,Concern,Request integration and staffing estimates.,Yes,Pending review,Chinese,P2-09
+C-284,Registrars,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Accepted for analysis,Chinese,P2-10
+C-285,Civil society / end users,Operational burden,Operational burden,Concern,Request integration and staffing estimates.,Yes,Pending review,English,P2-13
+C-286,Technical community,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Accepted for analysis,Russian,P2-06
+C-287,Government / public policy,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,English,P2-06
+C-288,Language community,Implementation timing,Operational burden,Support with conditions,Request clear transition milestones.,No,Acknowledged,Russian,P1-7.4
+C-289,Registries,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,Arabic,P2-18
+C-290,Registrars,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Other,P1-7.4
+C-291,Civil society / end users,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Accepted for analysis,Russian,P1-7.5
+C-292,Technical community,Technical feasibility,Language access,Concern,Request testable criteria before deployment.,Yes,Referred for clarification,French,P2-04
+C-293,Government / public policy,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Referred for clarification,Russian,P2-08
+C-294,Language community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,French,P2-09
+C-295,Registries,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Acknowledged,French,P1-7.5
+C-296,Registrars,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Acknowledged,Chinese,P2-04
+C-297,Civil society / end users,Language access,Transparency,Support,Request accessible materials and script-community review.,No,Acknowledged,Other,P2-04
+C-298,Technical community,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Referred for clarification,French,P2-09
+C-299,Government / public policy,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Pending review,Chinese,P2-06
+C-300,Language community,Implementation timing,Operational burden,Support with conditions,Request clear transition milestones.,No,Acknowledged,Arabic,P1-7.4
+C-301,Registries,Implementation timing,Technical feasibility,Support with conditions,Request clear transition milestones.,No,Included in analysis,Other,P2-16
+C-302,Registrars,Implementation timing,Implementation timing,Clarification,Request clear transition milestones.,Yes,Pending review,Spanish,P2-14
+C-303,Civil society / end users,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Other,P2-01
+C-304,Technical community,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,Russian,P2-14
+C-305,Government / public policy,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Referred for clarification,Other,P2-16
+C-306,Language community,Operational burden,Operational burden,Clarification,Request integration and staffing estimates.,Yes,Pending review,Chinese,P2-16
+C-307,Registries,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Referred for clarification,Arabic,P2-06
+C-308,Registrars,Operational burden,Operational burden,Concern,Request integration and staffing estimates.,Yes,Accepted for analysis,French,P2-08
+C-309,Civil society / end users,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Included in analysis,Spanish,P2-18
+C-310,Technical community,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Included in analysis,Chinese,P1-7.4
+C-311,Government / public policy,Implementation timing,Implementation timing,Clarification,Request clear transition milestones.,Yes,Referred for clarification,Arabic,P2-06
+C-312,Language community,Transparency,Transparency,Support,Request issue disposition and public progress updates.,No,Acknowledged,Spanish,P2-06
+C-313,Registries,Technical feasibility,Technical feasibility,Clarification,Request testable criteria before deployment.,Yes,Accepted for analysis,English,P2-14
+C-314,Registrars,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Accepted for analysis,Arabic,P2-10
+C-315,Civil society / end users,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Accepted for analysis,Arabic,P2-04
+C-316,Technical community,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Pending review,Russian,P1-7.4
+C-317,Government / public policy,Implementation timing,Transparency,Support with conditions,Request clear transition milestones.,No,Included in analysis,English,P1-7.4
+C-318,Language community,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,English,P1-7.4
+C-319,Registries,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,English,P2-11
+C-320,Registrars,Operational burden,Operational burden,Concern,Request integration and staffing estimates.,Yes,Accepted for analysis,French,P2-05
+C-321,Civil society / end users,Transparency,Transparency,Clarification,Request issue disposition and public progress updates.,Yes,Accepted for analysis,Chinese,P2-05
+C-322,Technical community,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Acknowledged,English,P1-7.4
+C-323,Government / public policy,Policy intent,Transparency,Support,Request a trace to adopted authority.,No,Included in analysis,Spanish,P2-11
+C-324,Language community,Language access,Language access,Clarification,Request accessible materials and script-community review.,Yes,Accepted for analysis,Other,P2-05
+C-325,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,French,P2-10
+C-326,Registrars,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Included in analysis,Spanish,P2-04
+C-327,Civil society / end users,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,Chinese,P1-7.5
+C-328,Technical community,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,Other,P2-03
+C-329,Government / public policy,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Included in analysis,Spanish,P2-11
+C-330,Language community,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,English,P2-01
+C-331,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Spanish,P2-20
+C-332,Registrars,Policy intent,Implementation timing,Support,Request a trace to adopted authority.,No,Included in analysis,Chinese,P2-20
+C-333,Civil society / end users,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Pending review,Spanish,P2-01
+C-334,Technical community,Technical feasibility,Implementation timing,Support,Request testable criteria before deployment.,No,Included in analysis,English,P1-7.5
+C-335,Government / public policy,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Russian,P2-18
+C-336,Language community,Policy intent,Policy intent,Support,Request a trace to adopted authority.,No,Included in analysis,Other,P2-10
+C-337,Registries,Policy intent,Transparency,Support,Request a trace to adopted authority.,No,Acknowledged,Chinese,P2-16
+C-338,Registrars,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Included in analysis,Arabic,P2-20
+C-339,Civil society / end users,Language access,Implementation timing,Support,Request accessible materials and script-community review.,No,Acknowledged,Other,P2-10
+C-340,Technical community,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Acknowledged,Chinese,P2-20
+C-341,Government / public policy,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Referred for clarification,Russian,P2-06
+C-342,Language community,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,Arabic,P2-05
+C-343,Registries,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Accepted for analysis,English,P1-7.5
+C-344,Registrars,Implementation timing,Implementation timing,Clarification,Request clear transition milestones.,Yes,Pending review,French,P2-10
+C-345,Civil society / end users,Language access,Operational burden,Clarification,Request accessible materials and script-community review.,Yes,Accepted for analysis,Other,P1-7.5
+C-346,Technical community,Technical feasibility,Language access,Support,Request testable criteria before deployment.,No,Included in analysis,Chinese,P2-08
+C-347,Government / public policy,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Referred for clarification,English,P2-04
+C-348,Language community,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,English,P2-14
+C-349,Registries,Operational burden,Policy intent,Support with conditions,Request integration and staffing estimates.,No,Acknowledged,Russian,P1-7.4
+C-350,Registrars,Technical feasibility,Language access,Concern,Request testable criteria before deployment.,Yes,Pending review,Other,P2-01
+C-351,Civil society / end users,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Acknowledged,English,P2-14
+C-352,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,English,P2-16
+C-353,Government / public policy,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Spanish,P2-11
+C-354,Language community,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Acknowledged,Arabic,P2-13
+C-355,Registries,Technical feasibility,Technical feasibility,Clarification,Request testable criteria before deployment.,Yes,Pending review,French,P2-01
+C-356,Registrars,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Included in analysis,English,P2-09
+C-357,Civil society / end users,Language access,Transparency,Support,Request accessible materials and script-community review.,No,Acknowledged,French,P1-7.4
+C-358,Technical community,Policy intent,Policy intent,Clarification,Request a trace to adopted authority.,Yes,Referred for clarification,French,P2-14
+C-359,Government / public policy,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,Chinese,P2-08
+C-360,Language community,Policy intent,Policy intent,Support,Request a trace to adopted authority.,No,Included in analysis,Other,P2-14
+C-361,Registries,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Pending review,Russian,P1-7.4
+C-362,Registrars,Operational burden,Operational burden,Clarification,Request integration and staffing estimates.,Yes,Referred for clarification,Spanish,P2-03
+C-363,Civil society / end users,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Accepted for analysis,French,P2-05
+C-364,Technical community,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Referred for clarification,Spanish,P2-13
+C-365,Government / public policy,Transparency,Transparency,Support,Request issue disposition and public progress updates.,No,Acknowledged,Arabic,P2-03
+C-366,Language community,Transparency,Transparency,Support,Request issue disposition and public progress updates.,No,Acknowledged,Chinese,P2-16
+C-367,Registries,Technical feasibility,Transparency,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Chinese,P2-13
+C-368,Registrars,Operational burden,Operational burden,Clarification,Request integration and staffing estimates.,Yes,Pending review,Chinese,P2-14
+C-369,Civil society / end users,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Included in analysis,Russian,P2-16
+C-370,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,French,P2-18
+C-371,Government / public policy,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Pending review,Spanish,P2-09
+C-372,Language community,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Included in analysis,Arabic,P2-04
+C-373,Registries,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Referred for clarification,Other,P2-11
+C-374,Registrars,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Included in analysis,English,P2-18
+C-375,Civil society / end users,Policy intent,Language access,Concern,Request a trace to adopted authority.,Yes,Referred for clarification,Russian,P1-7.5
+C-376,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Other,P2-14
+C-377,Government / public policy,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Pending review,English,P2-20
+C-378,Language community,Language access,Transparency,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Spanish,P2-06
+C-379,Registries,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,Arabic,P2-13
+C-380,Registrars,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,Spanish,P2-18
+C-381,Civil society / end users,Policy intent,Policy intent,Clarification,Request a trace to adopted authority.,Yes,Accepted for analysis,Chinese,P2-13
+C-382,Technical community,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Acknowledged,Other,P2-09
+C-383,Government / public policy,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Acknowledged,Russian,P2-14
+C-384,Language community,Implementation timing,Policy intent,Support with conditions,Request clear transition milestones.,No,Included in analysis,French,P1-7.4
+C-385,Registries,Policy intent,Policy intent,Support,Request a trace to adopted authority.,No,Included in analysis,French,P2-10
+C-386,Registrars,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Included in analysis,English,P2-06
+C-387,Civil society / end users,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Acknowledged,French,P2-09
+C-388,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Other,P2-18
+C-389,Government / public policy,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Russian,P2-14
+C-390,Language community,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Included in analysis,Russian,P2-14
+C-391,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Other,P2-16
+C-392,Registrars,Implementation timing,Transparency,Support with conditions,Request clear transition milestones.,No,Included in analysis,Other,P1-7.5
+C-393,Civil society / end users,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Accepted for analysis,Spanish,P2-18
+C-394,Technical community,Technical feasibility,Technical feasibility,Clarification,Request testable criteria before deployment.,Yes,Pending review,Russian,P2-11
+C-395,Government / public policy,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,Russian,P2-10
+C-396,Language community,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,Other,P2-05
+C-397,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,French,P1-7.5
+C-398,Registrars,Implementation timing,Operational burden,Concern,Request clear transition milestones.,Yes,Accepted for analysis,Other,P1-7.5
+C-399,Civil society / end users,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Accepted for analysis,Russian,P2-03
+C-400,Technical community,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Accepted for analysis,Spanish,P2-06
+C-401,Government / public policy,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Included in analysis,Spanish,P2-20
+C-402,Language community,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Referred for clarification,Other,P2-18
+C-403,Registries,Technical feasibility,Technical feasibility,Clarification,Request testable criteria before deployment.,Yes,Accepted for analysis,Russian,P1-7.4
+C-404,Registrars,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Acknowledged,Arabic,P2-03
+C-405,Civil society / end users,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Pending review,Other,P1-7.5
+C-406,Technical community,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Acknowledged,Arabic,P2-03
+C-407,Government / public policy,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,Arabic,P1-7.4
+C-408,Language community,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,English,P2-16
+C-409,Registries,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,French,P2-06
+C-410,Registrars,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,Chinese,P2-18
+C-411,Civil society / end users,Policy intent,Implementation timing,Concern,Request a trace to adopted authority.,Yes,Referred for clarification,Arabic,P2-04
+C-412,Technical community,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,Spanish,P1-7.5
+C-413,Government / public policy,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,Arabic,P2-06
+C-414,Language community,Transparency,Transparency,Support,Request issue disposition and public progress updates.,No,Included in analysis,Chinese,P2-16
+C-415,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Chinese,P1-7.4
+C-416,Registrars,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Referred for clarification,English,P1-7.5
+C-417,Civil society / end users,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Included in analysis,Spanish,P2-06
+C-418,Technical community,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,Russian,P2-09
+C-419,Government / public policy,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Referred for clarification,Chinese,P2-06
+C-420,Language community,Transparency,Operational burden,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,Russian,P2-11
+C-421,Registries,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Pending review,Other,P2-03
+C-422,Registrars,Policy intent,Operational burden,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,Spanish,P2-20
+C-423,Civil society / end users,Language access,Implementation timing,Support with conditions,Request accessible materials and script-community review.,No,Included in analysis,French,P2-18
+C-424,Technical community,Technical feasibility,Technical feasibility,Clarification,Request testable criteria before deployment.,Yes,Accepted for analysis,Russian,P2-04
+C-425,Government / public policy,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,Spanish,P2-06
+C-426,Language community,Implementation timing,Implementation timing,Clarification,Request clear transition milestones.,Yes,Pending review,Spanish,P2-20
+C-427,Registries,Technical feasibility,Language access,Concern,Request testable criteria before deployment.,Yes,Pending review,Chinese,P2-14
+C-428,Registrars,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Accepted for analysis,Arabic,P2-16
+C-429,Civil society / end users,Transparency,Language access,Clarification,Request issue disposition and public progress updates.,Yes,Pending review,Chinese,P1-7.4
+C-430,Technical community,Technical feasibility,Operational burden,Support,Request testable criteria before deployment.,No,Acknowledged,Russian,P2-10
+C-431,Government / public policy,Transparency,Transparency,Support,Request issue disposition and public progress updates.,No,Included in analysis,Other,P2-01
+C-432,Language community,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,Russian,P2-20
+C-433,Registries,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Accepted for analysis,Spanish,P2-05
+C-434,Registrars,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,French,P2-01
+C-435,Civil society / end users,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,French,P2-11
+C-436,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,English,P2-09
+C-437,Government / public policy,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,Chinese,P2-10
+C-438,Language community,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,Other,P2-13
+C-439,Registries,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Referred for clarification,English,P2-16
+C-440,Registrars,Operational burden,Language access,Support,Request integration and staffing estimates.,No,Included in analysis,Other,P2-13
+C-441,Civil society / end users,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Russian,P2-18
+C-442,Technical community,Operational burden,Policy intent,Support,Request integration and staffing estimates.,No,Acknowledged,French,P2-01
+C-443,Government / public policy,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Accepted for analysis,Chinese,P2-04
+C-444,Language community,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Accepted for analysis,Spanish,P2-04
+C-445,Registries,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Accepted for analysis,Arabic,P2-01
+C-446,Registrars,Operational burden,Operational burden,Concern,Request integration and staffing estimates.,Yes,Referred for clarification,Other,P2-04
+C-447,Civil society / end users,Language access,Language access,Clarification,Request accessible materials and script-community review.,Yes,Accepted for analysis,Russian,P2-09
+C-448,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,English,P2-05
+C-449,Government / public policy,Policy intent,Implementation timing,Concern,Request a trace to adopted authority.,Yes,Pending review,French,P2-01
+C-450,Language community,Language access,Transparency,Support,Request accessible materials and script-community review.,No,Included in analysis,English,P1-7.4
+C-451,Registries,Technical feasibility,Language access,Support,Request testable criteria before deployment.,No,Included in analysis,Russian,P2-05
+C-452,Registrars,Implementation timing,Language access,Clarification,Request clear transition milestones.,Yes,Referred for clarification,Chinese,P2-20
+C-453,Civil society / end users,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Russian,P2-09
+C-454,Technical community,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,English,P2-05
+C-455,Government / public policy,Policy intent,Language access,Clarification,Request a trace to adopted authority.,Yes,Accepted for analysis,Russian,P2-03
+C-456,Language community,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Chinese,P2-05
+C-457,Registries,Language access,Transparency,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,English,P2-13
+C-458,Registrars,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,Arabic,P2-06
+C-459,Civil society / end users,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Arabic,P2-20
+C-460,Technical community,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Pending review,English,P2-14
+C-461,Government / public policy,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,French,P2-03
+C-462,Language community,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,French,P2-13
+C-463,Registries,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Acknowledged,French,P1-7.4
+C-464,Registrars,Transparency,Operational burden,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,English,P2-20
+C-465,Civil society / end users,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Referred for clarification,French,P1-7.4
+C-466,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,French,P2-05
+C-467,Government / public policy,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Other,P1-7.4
+C-468,Language community,Language access,Policy intent,Support,Request accessible materials and script-community review.,No,Acknowledged,Other,P2-06
+C-469,Registries,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Referred for clarification,Russian,P2-08
+C-470,Registrars,Language access,Implementation timing,Support with conditions,Request accessible materials and script-community review.,No,Included in analysis,English,P2-18
+C-471,Civil society / end users,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Included in analysis,English,P2-13
+C-472,Technical community,Policy intent,Policy intent,Support,Request a trace to adopted authority.,No,Acknowledged,Spanish,P2-03
+C-473,Government / public policy,Technical feasibility,Implementation timing,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Other,P2-16
+C-474,Language community,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Referred for clarification,Other,P2-20
+C-475,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,English,P2-14
+C-476,Registrars,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Included in analysis,Arabic,P2-08
+C-477,Civil society / end users,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Referred for clarification,French,P2-18
+C-478,Technical community,Transparency,Transparency,Clarification,Request issue disposition and public progress updates.,Yes,Referred for clarification,Arabic,P2-06
+C-479,Government / public policy,Language access,Technical feasibility,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,French,P2-04
+C-480,Language community,Language access,Policy intent,Clarification,Request accessible materials and script-community review.,Yes,Pending review,Other,P2-06
+C-481,Registries,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Accepted for analysis,Chinese,P2-04
+C-482,Registrars,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Chinese,P2-10
+C-483,Civil society / end users,Language access,Language access,Clarification,Request accessible materials and script-community review.,Yes,Pending review,English,P2-14
+C-484,Technical community,Implementation timing,Implementation timing,Clarification,Request clear transition milestones.,Yes,Accepted for analysis,Chinese,P2-04
+C-485,Government / public policy,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,French,P1-7.5
+C-486,Language community,Language access,Technical feasibility,Concern,Request accessible materials and script-community review.,Yes,Accepted for analysis,Other,P2-06
+C-487,Registries,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Acknowledged,Spanish,P1-7.4
+C-488,Registrars,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Included in analysis,Russian,P2-18
+C-489,Civil society / end users,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Referred for clarification,Chinese,P2-20
+C-490,Technical community,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Acknowledged,Chinese,P2-06
+C-491,Government / public policy,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Acknowledged,French,P2-18
+C-492,Language community,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Pending review,Chinese,P2-04
+C-493,Registries,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Acknowledged,Arabic,P1-7.5
+C-494,Registrars,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Included in analysis,English,P2-09
+C-495,Civil society / end users,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Pending review,Chinese,P1-7.5
+C-496,Technical community,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,French,P1-7.5
+C-497,Government / public policy,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,Other,P2-05
+C-498,Language community,Language access,Language access,Clarification,Request accessible materials and script-community review.,Yes,Pending review,Russian,P2-04
+C-499,Registries,Operational burden,Operational burden,Concern,Request integration and staffing estimates.,Yes,Accepted for analysis,Other,P2-09
+C-500,Registrars,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Accepted for analysis,English,P1-7.5
+C-501,Civil society / end users,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Included in analysis,Russian,P2-06
+C-502,Technical community,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,Other,P1-7.4
+C-503,Government / public policy,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Included in analysis,Other,P2-13
+C-504,Language community,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Pending review,Arabic,P2-14
+C-505,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Arabic,P2-09
+C-506,Registrars,Language access,Technical feasibility,Clarification,Request accessible materials and script-community review.,Yes,Accepted for analysis,Other,P2-18
+C-507,Civil society / end users,Implementation timing,Operational burden,Support,Request clear transition milestones.,No,Included in analysis,English,P2-10
+C-508,Technical community,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Pending review,English,P2-06
+C-509,Government / public policy,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,French,P2-03
+C-510,Language community,Language access,Operational burden,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Arabic,P1-7.5
+C-511,Registries,Technical feasibility,Transparency,Clarification,Request testable criteria before deployment.,Yes,Pending review,English,P2-09
+C-512,Registrars,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Russian,P2-08
+C-513,Civil society / end users,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Included in analysis,Chinese,P2-10
+C-514,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Other,P2-13
+C-515,Government / public policy,Transparency,Transparency,Support,Request issue disposition and public progress updates.,No,Acknowledged,English,P2-14
+C-516,Language community,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Acknowledged,English,P2-01
+C-517,Registries,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Accepted for analysis,Other,P2-20
+C-518,Registrars,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Included in analysis,Chinese,P2-11
+C-519,Civil society / end users,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Pending review,Spanish,P2-14
+C-520,Technical community,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Included in analysis,Other,P2-08
+C-521,Government / public policy,Transparency,Transparency,Clarification,Request issue disposition and public progress updates.,Yes,Referred for clarification,French,P2-16
+C-522,Language community,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,Arabic,P2-05
+C-523,Registries,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,Spanish,P1-7.5
+C-524,Registrars,Implementation timing,Implementation timing,Clarification,Request clear transition milestones.,Yes,Pending review,Arabic,P2-11
+C-525,Civil society / end users,Transparency,Transparency,Concern,Request issue disposition and public progress updates.,Yes,Referred for clarification,English,P2-18
+C-526,Technical community,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Referred for clarification,Russian,P1-7.5
+C-527,Government / public policy,Transparency,Technical feasibility,Concern,Request issue disposition and public progress updates.,Yes,Accepted for analysis,Spanish,P2-03
+C-528,Language community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Russian,P2-11
+C-529,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Chinese,P2-16
+C-530,Registrars,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Referred for clarification,Spanish,P2-10
+C-531,Civil society / end users,Language access,Policy intent,Support,Request accessible materials and script-community review.,No,Acknowledged,Chinese,P2-06
+C-532,Technical community,Language access,Language access,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Spanish,P2-13
+C-533,Government / public policy,Implementation timing,Operational burden,Support with conditions,Request clear transition milestones.,No,Acknowledged,Arabic,P2-14
+C-534,Language community,Policy intent,Implementation timing,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,Other,P2-01
+C-535,Registries,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Included in analysis,French,P2-08
+C-536,Registrars,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Referred for clarification,Russian,P2-14
+C-537,Civil society / end users,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,French,P2-20
+C-538,Technical community,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Included in analysis,Chinese,P1-7.4
+C-539,Government / public policy,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Pending review,Russian,P2-10
+C-540,Language community,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Included in analysis,French,P2-01
+C-541,Registries,Language access,Language access,Support,Request accessible materials and script-community review.,No,Acknowledged,Russian,P2-06
+C-542,Registrars,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Included in analysis,Arabic,P2-04
+C-543,Civil society / end users,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Included in analysis,Spanish,P2-16
+C-544,Technical community,Technical feasibility,Technical feasibility,Clarification,Request testable criteria before deployment.,Yes,Referred for clarification,Other,P2-11
+C-545,Government / public policy,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Accepted for analysis,French,P2-06
+C-546,Language community,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,English,P2-08
+C-547,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Spanish,P2-04
+C-548,Registrars,Policy intent,Policy intent,Support,Request a trace to adopted authority.,No,Included in analysis,Spanish,P2-03
+C-549,Civil society / end users,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Pending review,Spanish,P2-13
+C-550,Technical community,Transparency,Technical feasibility,Support with conditions,Request issue disposition and public progress updates.,No,Included in analysis,Arabic,P2-01
+C-551,Government / public policy,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Acknowledged,English,P2-18
+C-552,Language community,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,English,P2-03
+C-553,Registries,Operational burden,Operational burden,Support with conditions,Request integration and staffing estimates.,No,Acknowledged,French,P2-14
+C-554,Registrars,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Arabic,P2-10
+C-555,Civil society / end users,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Accepted for analysis,Russian,P2-09
+C-556,Technical community,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Referred for clarification,English,P2-20
+C-557,Government / public policy,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Referred for clarification,Spanish,P2-16
+C-558,Language community,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Accepted for analysis,French,P2-11
+C-559,Registries,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,Spanish,P2-18
+C-560,Registrars,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,Other,P2-04
+C-561,Civil society / end users,Language access,Language access,Clarification,Request accessible materials and script-community review.,Yes,Referred for clarification,Chinese,P2-16
+C-562,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,Spanish,P2-20
+C-563,Government / public policy,Technical feasibility,Technical feasibility,Clarification,Request testable criteria before deployment.,Yes,Pending review,Arabic,P2-10
+C-564,Language community,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,English,P2-01
+C-565,Registries,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Acknowledged,French,P2-11
+C-566,Registrars,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Included in analysis,Arabic,P2-20
+C-567,Civil society / end users,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Acknowledged,French,P2-10
+C-568,Technical community,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Russian,P2-13
+C-569,Government / public policy,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Other,P2-08
+C-570,Language community,Transparency,Policy intent,Support with conditions,Request issue disposition and public progress updates.,No,Acknowledged,Spanish,P2-03
+C-571,Registries,Technical feasibility,Technical feasibility,Support with conditions,Request testable criteria before deployment.,No,Included in analysis,Spanish,P2-08
+C-572,Registrars,Policy intent,Implementation timing,Support with conditions,Request a trace to adopted authority.,No,Acknowledged,Chinese,P2-13
+C-573,Civil society / end users,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Included in analysis,Arabic,P2-09
+C-574,Technical community,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Pending review,Chinese,P2-11
+C-575,Government / public policy,Transparency,Transparency,Support with conditions,Request issue disposition and public progress updates.,No,Included in analysis,Russian,P1-7.5
+C-576,Language community,Language access,Language access,Concern,Request accessible materials and script-community review.,Yes,Pending review,Russian,P2-08
+C-577,Registries,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Accepted for analysis,French,P2-16
+C-578,Registrars,Technical feasibility,Policy intent,Support,Request testable criteria before deployment.,No,Included in analysis,French,P2-10
+C-579,Civil society / end users,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Referred for clarification,English,P2-20
+C-580,Technical community,Technical feasibility,Technical feasibility,Support,Request testable criteria before deployment.,No,Acknowledged,Spanish,P2-14
+C-581,Government / public policy,Policy intent,Policy intent,Concern,Request a trace to adopted authority.,Yes,Accepted for analysis,Russian,P2-08
+C-582,Language community,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Acknowledged,Chinese,P2-01
+C-583,Registries,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Pending review,Russian,P2-20
+C-584,Registrars,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Referred for clarification,Russian,P2-16
+C-585,Civil society / end users,Operational burden,Operational burden,Support,Request integration and staffing estimates.,No,Included in analysis,Spanish,P2-14
+C-586,Technical community,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Accepted for analysis,French,P2-08
+C-587,Government / public policy,Policy intent,Policy intent,Clarification,Request a trace to adopted authority.,Yes,Referred for clarification,Russian,P2-20
+C-588,Language community,Language access,Language access,Support,Request accessible materials and script-community review.,No,Included in analysis,Spanish,P1-7.4
+C-589,Registries,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Acknowledged,Russian,P2-01
+C-590,Registrars,Technical feasibility,Technical feasibility,Concern,Request testable criteria before deployment.,Yes,Referred for clarification,Other,P2-10
+C-591,Civil society / end users,Transparency,Transparency,Support,Request issue disposition and public progress updates.,No,Included in analysis,Chinese,P2-10
+C-592,Technical community,Policy intent,Policy intent,Clarification,Request a trace to adopted authority.,Yes,Pending review,Spanish,P2-14
+C-593,Government / public policy,Implementation timing,Implementation timing,Concern,Request clear transition milestones.,Yes,Pending review,English,P2-16
+C-594,Language community,Language access,Technical feasibility,Support with conditions,Request accessible materials and script-community review.,No,Acknowledged,Chinese,P2-05
+C-595,Registries,Operational burden,Operational burden,Concern,Request integration and staffing estimates.,Yes,Pending review,Other,P2-20
+C-596,Registrars,Policy intent,Transparency,Support,Request a trace to adopted authority.,No,Acknowledged,Other,P2-03
+C-597,Civil society / end users,Implementation timing,Implementation timing,Support with conditions,Request clear transition milestones.,No,Included in analysis,Other,P2-05
+C-598,Technical community,Policy intent,Policy intent,Support with conditions,Request a trace to adopted authority.,No,Acknowledged,English,P2-20
+C-599,Government / public policy,Implementation timing,Implementation timing,Support,Request clear transition milestones.,No,Acknowledged,Other,P2-06
+C-600,Language community,Policy intent,Operational burden,Concern,Request a trace to adopted authority.,Yes,Pending review,Chinese,P2-03

@@ -1,0 +1,11 @@
+"metric","value"
+"complete",111
+"late",199
+"baseline_finish",31
+"forecast_finish",41
+"critical_count",12
+"planned_cost",1264770
+"spent",603951
+"active_high_risk",35
+"coding_agreement",0.835
+"cohen_kappa",0.79988815297439

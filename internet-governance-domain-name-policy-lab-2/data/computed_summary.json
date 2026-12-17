@@ -1,0 +1,24 @@
+{
+  "complete": 111,
+  "late": 199,
+  "planned_cost": 1264770,
+  "spent": 603951,
+  "high_risk": 35,
+  "themes": {
+    "Technical feasibility": 143,
+    "Operational burden": 71,
+    "Language access": 129,
+    "Transparency": 79,
+    "Policy intent": 88,
+    "Implementation timing": 90
+  },
+  "review_required": 208,
+  "snapshot": 18,
+  "baseline_finish": 31,
+  "forecast_finish": 41,
+  "critical_count": 12,
+  "kappa": 0.7999,
+  "agreement": 0.835,
+  "source_count": 36,
+  "rec_count": 16
+}

@@ -1,0 +1,39 @@
+Chromium 158.0.8127.0
+PASS: all 18 navigation screens at 1440×960; no viewport overflow
+PASS: all 18 navigation screens at 768×1024; no viewport overflow
+PASS: all 18 navigation screens at 390×844; no viewport overflow
+PASS: all 18 navigation screens at 320×640; no viewport overflow
+PASS: overview KPIs and shortcut
+PASS: implementation filter combinations, reset and exact CSV row IDs
+PASS: consultation filter combinations, reset and CSV
+PASS: risk budget edge cases, sliders, zero weights and normalized ranking
+PASS: all 35 exercises, feedback, reload persistence and reset
+BRIEF BUTTONS ['Download briefing', 'Tasks CSV', 'Implementation charter', 'Decision memorandum', 'Methodology and data dictionary', 'Executive briefing', 'Reproducible Python script', 'R validation script', 'Escalation SOP', 'Community update', 'AI verification protocol', 'Consultation CSV', 'Export register']
+Testing download: Download briefing
+Testing download: Tasks CSV
+Testing download: Implementation charter
+Testing download: Decision memorandum
+Testing download: Methodology and data dictionary
+Testing download: Executive briefing
+Testing download: Reproducible Python script
+Testing download: R validation script
+Testing download: Escalation SOP
+Testing download: Community update
+Testing download: AI verification protocol
+Testing download: Consultation CSV
+Testing download: Export register
+PASS: all 13 briefing/source downloads and 36 HTTPS source links (destination availability not tested)
+PASS: traceability phase filters and downloads
+PASS: critical-only and all-task views with matching exports
+PASS: RACI matrix and CSV
+PASS: scenario filter, budget cap and export
+PASS: coding agreement and exact disagreement register
+PASS: issue disposition and export
+PASS: language filter and count
+PASS: all six AI review toggles, feedback and log
+PASS: all five gate toggles and caution state
+PASS: 90-day planning and byte-identical PowerPoint download
+PASS: keyboard navigation and zero uncaught JavaScript errors; offline local file
+PASS: mobile filtering, CSV download, accessible select labels and decision exercise
+PASS: standalone HTML: every module loads offline and embedded methodology downloads
+PASS: 23 regression groups
