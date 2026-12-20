@@ -1,0 +1,2 @@
+SourceID,Title,URL,Claim,EvidenceType,Owner,ReviewedDate,NextReview,VerificationStatus,DecisionImpact,Confidentiality,ApprovalStatus,Version
+EXAMPLE-01,Example public release,https://www.fda.gov/medical-devices/510k-clearances,Verify applicable clearance,Regulatory,Regulatory reviewer,2026-12-19,2027-01-19,Needs independent review,Potential product landscape update,Public,Pending,1

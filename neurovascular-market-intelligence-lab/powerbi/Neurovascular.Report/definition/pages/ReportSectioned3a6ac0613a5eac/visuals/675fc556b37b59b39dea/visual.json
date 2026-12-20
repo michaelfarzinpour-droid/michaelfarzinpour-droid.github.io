@@ -1,0 +1,105 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "675fc556b37b59b39dea",
+  "position": {
+    "x": 20,
+    "y": 300,
+    "z": 9000,
+    "width": 620,
+    "height": 400,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "Region"
+                }
+              },
+              "queryRef": "Market.Region",
+              "nativeQueryRef": "Region"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "Annual TAM USD"
+                }
+              },
+              "queryRef": "Market.Annual TAM USD",
+              "nativeQueryRef": "Annual TAM USD"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "Annual SAM USD"
+                }
+              },
+              "queryRef": "Market.Annual SAM USD",
+              "nativeQueryRef": "Annual SAM USD"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "Annual market USD"
+                }
+              },
+              "queryRef": "Market.Annual market USD",
+              "nativeQueryRef": "Annual market USD"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Market opportunity ladder – annual USD'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

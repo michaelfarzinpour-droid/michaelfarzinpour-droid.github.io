@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "150fa52c06965e358689",
+  "position": {
+    "x": 950,
+    "y": 150,
+    "z": 8000,
+    "width": 295,
+    "height": 130,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "Annual company proxy USD"
+                }
+              },
+              "queryRef": "Market.Annual company proxy USD",
+              "nativeQueryRef": "Annual company proxy USD"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Annual company proxy USD'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

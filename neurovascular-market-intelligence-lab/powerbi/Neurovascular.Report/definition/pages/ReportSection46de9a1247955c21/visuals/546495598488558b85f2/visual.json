@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "546495598488558b85f2",
+  "position": {
+    "x": 640,
+    "y": 150,
+    "z": 8000,
+    "width": 295,
+    "height": 130,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "Implied net unit price"
+                }
+              },
+              "queryRef": "Market.Implied net unit price",
+              "nativeQueryRef": "Implied net unit price"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Implied net unit price'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

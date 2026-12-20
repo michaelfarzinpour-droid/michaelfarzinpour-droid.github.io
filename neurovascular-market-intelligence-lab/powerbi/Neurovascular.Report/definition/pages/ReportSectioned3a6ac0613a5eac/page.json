@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "ReportSectioned3a6ac0613a5eac",
+  "displayName": "Market sizing | synthetic",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 720
+}

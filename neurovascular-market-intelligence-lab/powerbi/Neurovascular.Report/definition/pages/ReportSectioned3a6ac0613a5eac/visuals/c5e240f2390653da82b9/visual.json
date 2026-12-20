@@ -1,0 +1,157 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "c5e240f2390653da82b9",
+  "position": {
+    "x": 660,
+    "y": 300,
+    "z": 9000,
+    "width": 600,
+    "height": 400,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "Selection label"
+                }
+              },
+              "queryRef": "Market.Selection label",
+              "nativeQueryRef": "Selection label"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "Annual stroke anchor"
+                }
+              },
+              "queryRef": "Market.Annual stroke anchor",
+              "nativeQueryRef": "Annual stroke anchor"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "Annual ischemic proxy"
+                }
+              },
+              "queryRef": "Market.Annual ischemic proxy",
+              "nativeQueryRef": "Annual ischemic proxy"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "Annual LVO proxy"
+                }
+              },
+              "queryRef": "Market.Annual LVO proxy",
+              "nativeQueryRef": "Annual LVO proxy"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "Annual eligibility proxy"
+                }
+              },
+              "queryRef": "Market.Annual eligibility proxy",
+              "nativeQueryRef": "Annual eligibility proxy"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "Annual accessible proxy"
+                }
+              },
+              "queryRef": "Market.Annual accessible proxy",
+              "nativeQueryRef": "Annual accessible proxy"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "Annual procedures"
+                }
+              },
+              "queryRef": "Market.Annual procedures",
+              "nativeQueryRef": "Annual procedures"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "Annual company proxy USD"
+                }
+              },
+              "queryRef": "Market.Annual company proxy USD",
+              "nativeQueryRef": "Annual company proxy USD"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Selected scope and funnel'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

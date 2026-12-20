@@ -1,0 +1,68 @@
+// Market
+Annual stroke anchor = VAR S = SELECTEDVALUE(Market[Scenario], "Base") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[StrokeEvents]), Market[Scenario] = S, Market[Year] = Y)
+
+// Market
+Annual ischemic proxy = VAR S = SELECTEDVALUE(Market[Scenario], "Base") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[IschemicEvents]), Market[Scenario] = S, Market[Year] = Y)
+
+// Market
+Annual LVO proxy = VAR S = SELECTEDVALUE(Market[Scenario], "Base") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[LVOProxy]), Market[Scenario] = S, Market[Year] = Y)
+
+// Market
+Annual eligibility proxy = VAR S = SELECTEDVALUE(Market[Scenario], "Base") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[EligibilityProxy]), Market[Scenario] = S, Market[Year] = Y)
+
+// Market
+Annual accessible proxy = VAR S = SELECTEDVALUE(Market[Scenario], "Base") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[AccessibleProxy]), Market[Scenario] = S, Market[Year] = Y)
+
+// Market
+Annual procedures = VAR S = SELECTEDVALUE(Market[Scenario], "Base") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[Procedures]), Market[Scenario] = S, Market[Year] = Y)
+
+// Market
+Annual device units = VAR S = SELECTEDVALUE(Market[Scenario], "Base") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[DeviceUnits]), Market[Scenario] = S, Market[Year] = Y)
+
+// Market
+Annual TAM USD = VAR S = SELECTEDVALUE(Market[Scenario], "Base") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[TAMRevenue]), Market[Scenario] = S, Market[Year] = Y)
+
+// Market
+Annual SAM USD = VAR S = SELECTEDVALUE(Market[Scenario], "Base") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[SAMRevenue]), Market[Scenario] = S, Market[Year] = Y)
+
+// Market
+Annual market USD = VAR S = SELECTEDVALUE(Market[Scenario], "Base") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[MarketRevenue]), Market[Scenario] = S, Market[Year] = Y)
+
+// Market
+Annual company proxy USD = VAR S = SELECTEDVALUE(Market[Scenario], "Base") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[IllustrativeCompanyRevenue]), Market[Scenario] = S, Market[Year] = Y)
+
+// Market
+Selection label = SELECTEDVALUE(Market[Scenario], "Base") & " | " & FORMAT(SELECTEDVALUE(Market[Year], 2031), "0")
+
+// Market
+Implied company share = DIVIDE([Annual company proxy USD],[Annual market USD])
+
+// Market
+Implied net unit price = DIVIDE([Annual market USD],[Annual device units])
+
+// Market
+Market CAGR 2026 2031 = VAR S = SELECTEDVALUE(Market[Scenario], "Base") VAR A = CALCULATE(SUM(Market[MarketRevenue]), Market[Scenario] = S, REMOVEFILTERS(Market[Year]), Market[Year] = 2026) VAR B = CALCULATE(SUM(Market[MarketRevenue]), Market[Scenario] = S, REMOVEFILTERS(Market[Year]), Market[Year] = 2031) RETURN IF(A > 0, POWER(DIVIDE(B,A), 0.2)-1)
+
+// Accounts
+Fictional account count = DISTINCTCOUNT(Accounts[AccountID])
+
+// Accounts
+Investigate count = CALCULATE(DISTINCTCOUNT(Accounts[AccountID]), Accounts[Tier] = "Investigate")
+
+// Accounts
+Average priority score = AVERAGE(Accounts[PriorityScore])
+
+// Accounts
+Sample volume proxy = SUM(Accounts[IllustrativeAnnualVolume])
+
+// Reimbursement
+Payment proxy USD = IF(HASONEVALUE(Reimbursement[Case]), SUMX(Reimbursement, Reimbursement[BaseOperating]*Reimbursement[RelativeWeight]*(Reimbursement[LaborFraction]*Reimbursement[WageIndex]+1-Reimbursement[LaborFraction])))
+
+// Reimbursement
+Partial balance proxy USD = IF(HASONEVALUE(Reimbursement[Case]), [Payment proxy USD]-SUM(Reimbursement[DeviceAcquisition])-SUM(Reimbursement[OtherEpisodeCosts]))
+
+// Competitors
+Public product entries = COUNTROWS(Competitors)
+
+// Sources
+Public source count = DISTINCTCOUNT(Sources[SourceID])

@@ -1,0 +1,4 @@
+Case,BaseOperating,RelativeWeight,WageIndex,LaborFraction,DeviceAcquisition,OtherEpisodeCosts,ModeledOperatingPayment,ModeledPartialBalance
+Low,6600,3.0,0.95,0.66,9500,13200,19146.6,-3553.4
+Reference,6600,3.5,1.05,0.66,8500,13200,23862.3,2162.3
+High,6600,4.0,1.2,0.66,7500,13200,29884.8,9184.8

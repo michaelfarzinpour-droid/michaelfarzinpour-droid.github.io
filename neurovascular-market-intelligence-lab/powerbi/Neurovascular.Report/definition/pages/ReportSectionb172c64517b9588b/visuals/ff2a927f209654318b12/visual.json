@@ -1,0 +1,171 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "ff2a927f209654318b12",
+  "position": {
+    "x": 20,
+    "y": 300,
+    "z": 4000,
+    "width": 1240,
+    "height": 400,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reimbursement"
+                    }
+                  },
+                  "Property": "Case"
+                }
+              },
+              "queryRef": "Reimbursement.Case",
+              "nativeQueryRef": "Case"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reimbursement"
+                    }
+                  },
+                  "Property": "BaseOperating"
+                }
+              },
+              "queryRef": "Reimbursement.BaseOperating",
+              "nativeQueryRef": "BaseOperating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reimbursement"
+                    }
+                  },
+                  "Property": "RelativeWeight"
+                }
+              },
+              "queryRef": "Reimbursement.RelativeWeight",
+              "nativeQueryRef": "RelativeWeight"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reimbursement"
+                    }
+                  },
+                  "Property": "WageIndex"
+                }
+              },
+              "queryRef": "Reimbursement.WageIndex",
+              "nativeQueryRef": "WageIndex"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reimbursement"
+                    }
+                  },
+                  "Property": "LaborFraction"
+                }
+              },
+              "queryRef": "Reimbursement.LaborFraction",
+              "nativeQueryRef": "LaborFraction"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reimbursement"
+                    }
+                  },
+                  "Property": "DeviceAcquisition"
+                }
+              },
+              "queryRef": "Reimbursement.DeviceAcquisition",
+              "nativeQueryRef": "DeviceAcquisition"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reimbursement"
+                    }
+                  },
+                  "Property": "OtherEpisodeCosts"
+                }
+              },
+              "queryRef": "Reimbursement.OtherEpisodeCosts",
+              "nativeQueryRef": "OtherEpisodeCosts"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reimbursement"
+                    }
+                  },
+                  "Property": "ModeledOperatingPayment"
+                }
+              },
+              "queryRef": "Reimbursement.ModeledOperatingPayment",
+              "nativeQueryRef": "ModeledOperatingPayment"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reimbursement"
+                    }
+                  },
+                  "Property": "ModeledPartialBalance"
+                }
+              },
+              "queryRef": "Reimbursement.ModeledPartialBalance",
+              "nativeQueryRef": "ModeledPartialBalance"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Fictional operating payment and episode costs'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

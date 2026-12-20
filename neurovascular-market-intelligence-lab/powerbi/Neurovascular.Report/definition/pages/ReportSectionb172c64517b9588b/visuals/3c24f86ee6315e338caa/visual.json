@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "3c24f86ee6315e338caa",
+  "position": {
+    "x": 510,
+    "y": 150,
+    "z": 4000,
+    "width": 470,
+    "height": 120,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reimbursement"
+                    }
+                  },
+                  "Property": "Partial balance proxy USD"
+                }
+              },
+              "queryRef": "Reimbursement.Partial balance proxy USD",
+              "nativeQueryRef": "Partial balance proxy USD"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Select one case for partial balance'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

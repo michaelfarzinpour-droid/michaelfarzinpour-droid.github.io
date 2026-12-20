@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "1084b5f9e8035265aa75",
+  "position": {
+    "x": 20,
+    "y": 150,
+    "z": 9000,
+    "width": 295,
+    "height": 130,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Accounts"
+                    }
+                  },
+                  "Property": "Fictional account count"
+                }
+              },
+              "queryRef": "Accounts.Fictional account count",
+              "nativeQueryRef": "Fictional account count"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Fictional account count'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

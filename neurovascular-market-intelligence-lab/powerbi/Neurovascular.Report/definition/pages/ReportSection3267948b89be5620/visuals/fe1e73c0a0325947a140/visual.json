@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "fe1e73c0a0325947a140",
+  "position": {
+    "x": 950,
+    "y": 150,
+    "z": 9000,
+    "width": 295,
+    "height": 130,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Accounts"
+                    }
+                  },
+                  "Property": "Sample volume proxy"
+                }
+              },
+              "queryRef": "Accounts.Sample volume proxy",
+              "nativeQueryRef": "Sample volume proxy"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Sample volume proxy'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

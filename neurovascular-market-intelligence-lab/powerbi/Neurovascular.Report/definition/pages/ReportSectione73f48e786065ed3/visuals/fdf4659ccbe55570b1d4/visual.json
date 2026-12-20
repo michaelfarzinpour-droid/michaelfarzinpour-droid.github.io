@@ -1,0 +1,143 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "fdf4659ccbe55570b1d4",
+  "position": {
+    "x": 20,
+    "y": 150,
+    "z": 5000,
+    "width": 1240,
+    "height": 300,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Competitors"
+                    }
+                  },
+                  "Property": "Company"
+                }
+              },
+              "queryRef": "Competitors.Company",
+              "nativeQueryRef": "Company"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Competitors"
+                    }
+                  },
+                  "Property": "Product"
+                }
+              },
+              "queryRef": "Competitors.Product",
+              "nativeQueryRef": "Product"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Competitors"
+                    }
+                  },
+                  "Property": "Category"
+                }
+              },
+              "queryRef": "Competitors.Category",
+              "nativeQueryRef": "Category"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Competitors"
+                    }
+                  },
+                  "Property": "SourceID"
+                }
+              },
+              "queryRef": "Competitors.SourceID",
+              "nativeQueryRef": "SourceID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Competitors"
+                    }
+                  },
+                  "Property": "Positioning"
+                }
+              },
+              "queryRef": "Competitors.Positioning",
+              "nativeQueryRef": "Positioning"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Competitors"
+                    }
+                  },
+                  "Property": "ResearchQuestion"
+                }
+              },
+              "queryRef": "Competitors.ResearchQuestion",
+              "nativeQueryRef": "ResearchQuestion"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Competitors"
+                    }
+                  },
+                  "Property": "Limitation"
+                }
+              },
+              "queryRef": "Competitors.Limitation",
+              "nativeQueryRef": "Limitation"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Public positioning and research questions'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,854 @@
+{
+  "name": "Neurovascular",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Market",
+        "columns": [
+          {
+            "name": "Scenario",
+            "dataType": "string",
+            "sourceColumn": "Scenario",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Region",
+            "dataType": "string",
+            "sourceColumn": "Region",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "StrokeEvents",
+            "dataType": "double",
+            "sourceColumn": "StrokeEvents",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "IschemicEvents",
+            "dataType": "double",
+            "sourceColumn": "IschemicEvents",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "LVOProxy",
+            "dataType": "double",
+            "sourceColumn": "LVOProxy",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "EligibilityProxy",
+            "dataType": "double",
+            "sourceColumn": "EligibilityProxy",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "AccessibleProxy",
+            "dataType": "double",
+            "sourceColumn": "AccessibleProxy",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Procedures",
+            "dataType": "double",
+            "sourceColumn": "Procedures",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "DeviceUnits",
+            "dataType": "double",
+            "sourceColumn": "DeviceUnits",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "TAMRevenue",
+            "dataType": "double",
+            "sourceColumn": "TAMRevenue",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "SAMRevenue",
+            "dataType": "double",
+            "sourceColumn": "SAMRevenue",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "MarketRevenue",
+            "dataType": "double",
+            "sourceColumn": "MarketRevenue",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "IllustrativeCompanyRevenue",
+            "dataType": "double",
+            "sourceColumn": "IllustrativeCompanyRevenue",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "ASP",
+            "dataType": "double",
+            "sourceColumn": "ASP",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Share",
+            "dataType": "double",
+            "sourceColumn": "Share",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Access",
+            "dataType": "double",
+            "sourceColumn": "Access",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Adoption",
+            "dataType": "double",
+            "sourceColumn": "Adoption",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Market",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = #table({\"Scenario\", \"Year\", \"Region\", \"StrokeEvents\", \"IschemicEvents\", \"LVOProxy\", \"EligibilityProxy\", \"AccessibleProxy\", \"Procedures\", \"DeviceUnits\", \"TAMRevenue\", \"SAMRevenue\", \"MarketRevenue\", \"IllustrativeCompanyRevenue\", \"ASP\", \"Share\", \"Access\", \"Adoption\"}, {",
+                "    {\"Conservative\", 2026, \"Northeast\", 143100.0, 124497.0, 24899.4, 11951.712, 5736.82176, 3327.356621, 4824.6671, 79717919.04, 38264601.1392, 22193468.660736, 3107085.612503, 4600.0, 0.14, 0.48, 0.58},",
+                "    {\"Conservative\", 2026, \"Midwest\", 166950.0, 145246.5, 29049.3, 13943.664, 6692.95872, 3881.916058, 5628.778284, 93004238.88, 44642034.6624, 25892380.104192, 3624933.214587, 4600.0, 0.14, 0.48, 0.58},",
+                "    {\"Conservative\", 2026, \"South\", 302100.0, 262827.0, 52565.4, 25231.392, 12111.06816, 7024.419533, 10185.408323, 168293384.64, 80780824.6272, 46852878.283776, 6559402.959729, 4600.0, 0.14, 0.48, 0.58},",
+                "    {\"Conservative\", 2026, \"West\", 182850.0, 159079.5, 31815.9, 15271.632, 7330.38336, 4251.622349, 6164.852406, 101861785.44, 48893657.0112, 28358321.066496, 3970164.949309, 4600.0, 0.14, 0.48, 0.58},",
+                "    {\"Conservative\", 2027, \"Northeast\", 143815.5, 125119.485, 25023.897, 12011.47056, 5861.597633, 3446.619408, 4997.598142, 78113595.91932, 38119434.808628, 22414227.667473, 3160406.101114, 4485.0, 0.141, 0.488, 0.588},",
+                "    {\"Conservative\", 2027, \"Midwest\", 167784.75, 145972.7325, 29194.5465, 14013.38232, 6838.530572, 4021.055976, 5830.531166, 91132528.57254, 44472673.9434, 26149932.278719, 3687140.451299, 4485.0, 0.141, 0.488, 0.588},",
+                "    {\"Conservative\", 2027, \"South\", 303610.5, 264141.135, 52828.227, 25357.54896, 12374.483892, 7276.196529, 10550.484967, 164906480.27412, 80474362.373771, 47318925.075777, 6671968.435685, 4485.0, 0.141, 0.488, 0.588},",
+                "    {\"Conservative\", 2027, \"West\", 183764.25, 159874.8975, 31974.9795, 15347.99016, 7489.819198, 4404.013688, 6385.819848, 99811817.00802, 48708166.699914, 28640402.019549, 4038296.684756, 4485.0, 0.141, 0.488, 0.588},",
+                "    {\"Conservative\", 2028, \"Northeast\", 144534.5775, 125745.082425, 25149.016485, 12071.527913, 5987.477845, 3568.536795, 5174.378353, 76541559.801444, 37964613.661516, 22626909.742264, 3213021.183401, 4372.875, 0.142, 0.496, 0.596},",
+                "    {\"Conservative\", 2028, \"Midwest\", 168623.67375, 146702.596162, 29340.519232, 14083.449232, 6985.390819, 4163.292928, 6036.774746, 89298486.435018, 44292049.271769, 26398061.365974, 3748524.713968, 4372.875, 0.142, 0.496, 0.596},",
+                "    {\"Conservative\", 2028, \"South\", 305128.5525, 265461.840675, 53092.368135, 25484.336705, 12640.231006, 7533.577679, 10923.687635, 161587737.358603, 80147517.729867, 47767920.567001, 6783044.720514, 4372.875, 0.142, 0.496, 0.596},",
+                "    {\"Conservative\", 2028, \"West\", 184683.07125, 160674.271987, 32134.854397, 15424.730111, 7650.666135, 4559.797016, 6611.705674, 97803104.190734, 48510339.678604, 28912162.448448, 4105527.06768, 4372.875, 0.142, 0.496, 0.596},",
+                "    {\"Conservative\", 2029, \"Northeast\", 145257.250387, 126373.807837, 25274.761567, 12131.885552, 6114.470318, 3693.140072, 5355.053105, 75001160.91044, 37800585.098862, 22831553.399712, 3264912.136159, 4263.553125, 0.143, 0.504, 0.604},",
+                "    {\"Conservative\", 2029, \"Midwest\", 169466.792119, 147436.109143, 29487.221829, 14153.866478, 7133.548705, 4308.663418, 6247.561956, 87501354.395513, 44100682.615338, 26636812.299664, 3809064.158852, 4263.553125, 0.143, 0.504, 0.604},",
+                "    {\"Conservative\", 2029, \"South\", 306654.195262, 266789.149878, 53357.829976, 25611.758388, 12908.326228, 7796.629042, 11305.11211, 158335784.144261, 79801235.208708, 48199946.066059, 6892592.287447, 4263.553125, 0.143, 0.504, 0.604},",
+                "    {\"Conservative\", 2029, \"West\", 185606.486606, 161477.643347, 32295.528669, 15501.853761, 7812.934296, 4719.012315, 6842.567856, 95834816.718895, 48300747.626323, 29173651.566299, 4171832.173981, 4263.553125, 0.143, 0.504, 0.604},",
+                "    {\"Conservative\", 2030, \"Northeast\", 145983.536639, 127005.676876, 25401.135375, 12192.54498, 6242.58303, 3820.460814, 5539.668181, 73491762.547117, 37627782.424124, 23028202.843564, 3316061.209473, 4156.964297, 0.144, 0.512, 0.612},",
+                "    {\"Conservative\", 2030, \"Midwest\", 170314.126079, 148173.289689, 29634.657938, 14224.63581, 7283.013535, 4457.204283, 6462.946211, 85740389.638303, 43899079.494811, 26866236.650824, 3868738.077719, 4156.964297, 0.144, 0.512, 0.612},",
+                "    {\"Conservative\", 2030, \"South\", 308187.466239, 268123.095628, 53624.619126, 25739.81718, 13178.786396, 8065.417275, 11694.855048, 155149276.488358, 79436429.562039, 48615094.891968, 7000573.664443, 4156.964297, 0.144, 0.512, 0.612},",
+                "    {\"Conservative\", 2030, \"West\", 186534.519039, 162285.031564, 32457.006313, 15579.36303, 7976.633871, 4881.699929, 7078.464898, 93906141.032427, 48079944.208603, 29424925.855665, 4237189.323216, 4156.964297, 0.144, 0.512, 0.612},",
+                "    {\"Conservative\", 2031, \"Northeast\", 146713.454323, 127640.705261, 25528.141052, 12253.507705, 6371.824007, 3950.530884, 5728.269782, 72012740.825856, 37446625.229445, 23216907.642256, 3366451.608127, 4053.040189, 0.145, 0.52, 0.62},",
+                "    {\"Conservative\", 2031, \"Midwest\", 171165.69671, 148914.156137, 29782.831227, 14295.758989, 7433.794674, 4608.952698, 6682.981412, 84014864.296832, 43687729.434353, 27086392.249299, 3927526.876148, 4053.040189, 0.145, 0.52, 0.62},",
+                "    {\"Conservative\", 2031, \"South\", 309728.40357, 269463.711106, 53892.742221, 25868.516266, 13451.628458, 8340.009644, 12093.013984, 152026897.29903, 79053986.595496, 49013471.689207, 7106953.394935, 4053.040189, 0.145, 0.52, 0.62},",
+                "    {\"Conservative\", 2031, \"West\", 187467.191634, 163096.456722, 32619.291344, 15657.259845, 8141.77512, 5047.900574, 7319.455832, 92016279.94415, 47848465.570958, 29666048.653994, 4301577.054829, 4053.040189, 0.145, 0.52, 0.62},",
+                "    {\"Base\", 2026, \"Northeast\", 143100.0, 124497.0, 29879.28, 16433.604, 9860.1624, 6704.910432, 10727.856691, 131468832.0, 78881299.2, 53639283.456, 9655071.02208, 5000.0, 0.18, 0.6, 0.68},",
+                "    {\"Base\", 2026, \"Midwest\", 166950.0, 145246.5, 34859.16, 19172.538, 11503.5228, 7822.395504, 12515.832806, 153380304.0, 92028182.4, 62579164.032, 11264249.52576, 5000.0, 0.18, 0.6, 0.68},",
+                "    {\"Base\", 2026, \"South\", 302100.0, 262827.0, 63078.48, 34693.164, 20815.8984, 14154.810912, 22647.697459, 277545312.0, 166527187.2, 113238487.296, 20382927.71328, 5000.0, 0.18, 0.6, 0.68},",
+                "    {\"Base\", 2026, \"West\", 182850.0, 159079.5, 38179.08, 20998.494, 12599.0964, 8567.385552, 13707.816883, 167987952.0, 100792771.2, 68539084.416, 12337035.19488, 5000.0, 0.18, 0.6, 0.68},",
+                "    {\"Base\", 2027, \"Northeast\", 144817.2, 125990.964, 30237.83136, 16630.807248, 10344.362108, 7189.331665, 11502.930664, 131715993.40416, 81927347.897388, 56939506.788684, 10704627.276273, 4950.0, 0.188, 0.622, 0.695},",
+                "    {\"Base\", 2027, \"Midwest\", 168953.4, 146989.458, 35277.46992, 19402.608456, 12068.42246, 8387.553609, 13420.085775, 153668658.97152, 95581905.880285, 66429424.586798, 12488731.822318, 4950.0, 0.188, 0.622, 0.695},",
+                "    {\"Base\", 2027, \"South\", 305725.2, 265980.924, 63835.42176, 35109.481968, 21838.097784, 15177.47796, 24283.964736, 278067097.18656, 172957734.45004, 120205625.442778, 22598657.583242, 4950.0, 0.188, 0.622, 0.695},",
+                "    {\"Base\", 2027, \"West\", 185044.2, 160988.454, 38637.22896, 21250.475928, 13217.796027, 9186.368239, 14698.189182, 168303769.34976, 104684944.535551, 72756036.452208, 13678134.853015, 4950.0, 0.188, 0.622, 0.695},",
+                "    {\"Base\", 2028, \"Northeast\", 146555.0064, 127502.855568, 30600.685336, 16830.376935, 10838.762746, 7695.52155, 12312.83448, 131963619.47176, 84984570.939813, 60339045.367267, 11826452.891984, 4900.5, 0.196, 0.644, 0.71},",
+                "    {\"Base\", 2028, \"Midwest\", 170980.8408, 148753.331496, 35700.799559, 19635.439757, 12645.223204, 8978.108475, 14364.97356, 153957556.050386, 99148666.096449, 70395552.928479, 13797528.373982, 4900.5, 0.196, 0.644, 0.71},",
+                "    {\"Base\", 2028, \"South\", 309393.9024, 269172.695088, 64601.446821, 35530.795752, 22881.832464, 16246.101049, 25993.761679, 278589863.329271, 179411871.98405, 127382429.108676, 24966956.1053, 4900.5, 0.196, 0.644, 0.71},",
+                "    {\"Base\", 2028, \"West\", 187264.7304, 162920.315448, 39100.875708, 21505.481639, 13849.530176, 9833.166425, 15733.066279, 168620180.436138, 108591396.200873, 77099891.30262, 15111578.695313, 4900.5, 0.196, 0.644, 0.71},",
+                "    {\"Base\", 2029, \"Northeast\", 148313.666477, 129032.889835, 30967.89356, 17032.341458, 11343.539411, 8224.066073, 13158.505717, 132211711.076367, 88052999.57686, 63838424.693224, 13023038.637418, 4851.495, 0.204, 0.666, 0.725},",
+                "    {\"Base\", 2029, \"Midwest\", 173032.61089, 150538.371474, 36129.209154, 19871.065035, 13234.129313, 9594.743752, 15351.590003, 154246996.255761, 102728499.506337, 74478162.142094, 15193545.076987, 4851.495, 0.204, 0.666, 0.725},",
+                "    {\"Base\", 2029, \"South\", 313106.629229, 272402.767429, 65376.664183, 35957.165301, 23947.47209, 17361.917265, 27779.067625, 279113612.27233, 185889665.773372, 134770007.685694, 27493081.567882, 4851.495, 0.204, 0.666, 0.725},",
+                "    {\"Base\", 2029, \"West\", 189511.907165, 164875.359233, 39570.086216, 21763.547419, 14494.522581, 10508.528871, 16813.646194, 168937186.375357, 112512166.125988, 81571320.441341, 16640549.370034, 4851.495, 0.204, 0.666, 0.725},",
+                "    {\"Base\", 2030, \"Northeast\", 150093.430475, 130581.284513, 31339.508283, 17236.729556, 11858.869934, 8775.563751, 14040.902002, 132460269.09319, 91132665.136115, 67438172.200725, 14296892.506554, 4802.98005, 0.212, 0.688, 0.74},",
+                "    {\"Base\", 2030, \"Midwest\", 175109.00222, 152344.831932, 36562.759664, 20109.517815, 13835.348257, 10238.15771, 16381.052336, 154536980.608722, 106321442.658801, 78677867.567513, 16679707.924313, 4802.98005, 0.212, 0.688, 0.74},",
+                "    {\"Base\", 2030, \"South\", 316863.90878, 275671.600638, 66161.184153, 36388.651284, 25035.392084, 18526.190142, 29641.904227, 279638345.863402, 192391181.95402, 142369474.645975, 30182328.624947, 4802.98005, 0.212, 0.688, 0.74},",
+                "    {\"Base\", 2030, \"West\", 191786.050051, 166853.863544, 40044.927251, 22024.709988, 15153.000472, 11213.220349, 17941.152558, 169254788.285743, 116447294.340591, 86170997.812038, 18268251.536152, 4802.98005, 0.212, 0.688, 0.74},",
+                "    {\"Base\", 2031, \"Northeast\", 151894.55164, 132148.259927, 31715.582382, 17443.57031, 12384.93492, 9350.625865, 14961.001384, 132709294.399086, 94223599.023351, 71138817.26263, 15650539.797779, 4754.950249, 0.22, 0.71, 0.755},",
+                "    {\"Base\", 2031, \"Midwest\", 177210.310247, 154172.969915, 37001.51278, 20350.832029, 14449.09074, 10909.063509, 17454.501614, 154827510.132266, 109927532.193909, 82995286.806401, 18258963.097408, 4754.950249, 0.22, 0.71, 0.755},",
+                "    {\"Base\", 2031, \"South\", 320666.275685, 278979.659846, 66955.118363, 36825.3151, 26145.973721, 19740.210159, 31584.336255, 280164065.953625, 198916486.827074, 150181947.554441, 33040028.461977, 4754.950249, 0.22, 0.71, 0.755},",
+                "    {\"Base\", 2031, \"West\", 194087.482651, 168856.109907, 40525.466378, 22289.006508, 15825.19462, 11948.021938, 19116.835102, 169572987.28772, 120396820.974281, 90899599.835583, 19997911.963828, 4754.950249, 0.22, 0.71, 0.755},",
+                "    {\"Expansion\", 2026, \"Northeast\", 143100.0, 124497.0, 34859.16, 20915.496, 14222.53728, 10666.90296, 18667.08018, 197651437.2, 134402977.296, 100802232.972, 21168468.92412, 5400.0, 0.21, 0.68, 0.75},",
+                "    {\"Expansion\", 2026, \"Midwest\", 166950.0, 145246.5, 40669.02, 24401.412, 16592.96016, 12444.72012, 21778.26021, 230593343.4, 156803473.512, 117602605.134, 24696547.07814, 5400.0, 0.21, 0.68, 0.75},",
+                "    {\"Expansion\", 2026, \"South\", 302100.0, 262827.0, 73591.56, 44154.936, 30025.35648, 22519.01736, 39408.28038, 417264145.2, 283739618.736, 212804714.052, 44688989.95092, 5400.0, 0.21, 0.68, 0.75},",
+                "    {\"Expansion\", 2026, \"West\", 182850.0, 159079.5, 44542.26, 26725.356, 18173.24208, 13629.93156, 23852.38023, 252554614.2, 171737137.656, 128802853.242, 27048599.18082, 5400.0, 0.21, 0.68, 0.75},",
+                "    {\"Expansion\", 2027, \"Northeast\", 145675.8, 126737.946, 35486.62488, 21291.974928, 15117.302199, 11610.088089, 20317.654155, 202215208.884948, 143572798.308313, 110263909.100784, 24478587.820374, 5427.0, 0.222, 0.71, 0.768},",
+                "    {\"Expansion\", 2027, \"Midwest\", 169955.1, 147860.937, 41401.06236, 24840.637416, 17636.852565, 13545.10277, 23703.929848, 235917743.699106, 167501598.026365, 128641227.284249, 28558352.457103, 5427.0, 0.222, 0.71, 0.768},",
+                "    {\"Expansion\", 2027, \"South\", 307537.8, 267557.886, 74916.20808, 44949.724848, 31914.304642, 24510.185965, 42892.825439, 426898774.312668, 303098129.761994, 232779363.657212, 51677018.731901, 5427.0, 0.222, 0.71, 0.768},",
+                "    {\"Expansion\", 2027, \"West\", 186141.3, 161942.931, 45344.02068, 27206.412408, 19316.55281, 14835.112558, 25961.446976, 258386100.241878, 183454131.171733, 140892772.739891, 31278195.548256, 5427.0, 0.222, 0.71, 0.768},",
+                "    {\"Expansion\", 2028, \"Northeast\", 148297.9644, 129019.229028, 36125.384128, 21675.230477, 16039.670553, 12607.181054, 22062.566845, 206884358.058101, 153094424.962995, 120332218.020914, 28157739.016894, 5454.135, 0.234, 0.74, 0.786},",
+                "    {\"Expansion\", 2028, \"Midwest\", 173014.2918, 150522.433866, 42146.281482, 25287.768889, 18712.948978, 14708.377897, 25739.66132, 241365084.401118, 178610162.456828, 140387587.691066, 32850695.51971, 5454.135, 0.234, 0.74, 0.786},",
+                "    {\"Expansion\", 2028, \"South\", 313073.4804, 272373.927948, 76264.699825, 45758.819895, 33861.526722, 26615.160004, 46576.530007, 436755867.011547, 323199341.588545, 254034682.488596, 59444115.702332, 5454.135, 0.234, 0.74, 0.786},",
+                "    {\"Expansion\", 2028, \"West\", 189491.8434, 164857.903758, 46160.213052, 27696.127831, 20495.134595, 16109.175792, 28191.057636, 264352235.296463, 195620654.119383, 153757834.137835, 35979333.188253, 5454.135, 0.234, 0.74, 0.786},",
+                "    {\"Expansion\", 2029, \"Northeast\", 150967.327759, 131341.575151, 36775.641042, 22065.384625, 16990.346161, 13660.238314, 23905.417049, 211661317.885663, 162979214.77196, 131035288.676656, 32234681.014457, 5481.405675, 0.246, 0.77, 0.804},",
+                "    {\"Expansion\", 2029, \"Midwest\", 176128.549052, 153231.837676, 42904.914549, 25742.948729, 19822.070522, 15936.944699, 27889.653224, 246938204.19994, 190142417.233954, 152874503.456099, 37607127.8502, 5481.405675, 0.246, 0.77, 0.804},",
+                "    {\"Expansion\", 2029, \"South\", 318708.803047, 277276.658651, 77637.464422, 46582.478653, 35868.508563, 28838.280885, 50466.991548, 446840559.980844, 344067231.18525, 276630053.872941, 68050993.252743, 5481.405675, 0.246, 0.77, 0.804},",
+                "    {\"Expansion\", 2029, \"West\", 192902.696581, 167825.346026, 46991.096887, 28194.658132, 21709.886762, 17454.748957, 30545.810674, 270456128.409458, 208251218.875283, 167433979.975727, 41188759.074029, 5481.405675, 0.246, 0.77, 0.804},",
+                "    {\"Expansion\", 2030, \"Northeast\", 153684.739659, 133705.723503, 37437.602581, 22462.561549, 17970.049239, 14771.380474, 25849.91583, 216548577.715643, 173238862.172514, 142402344.705807, 36739804.934098, 5508.812703, 0.258, 0.8, 0.822},",
+                "    {\"Expansion\", 2030, \"Midwest\", 179298.862935, 155990.010754, 43677.203011, 26206.321807, 20965.057445, 17233.27722, 30158.235135, 252640007.334917, 202112005.867933, 166136068.823441, 42863105.756448, 5508.812703, 0.258, 0.8, 0.822},",
+                "    {\"Expansion\", 2030, \"South\", 324445.561502, 282267.638507, 79034.938782, 47420.963269, 37936.770615, 31184.025446, 54572.04453, 457158108.510802, 365726486.808641, 300627172.156703, 77561810.416429, 5508.812703, 0.258, 0.8, 0.822},",
+                "    {\"Expansion\", 2030, \"West\", 196374.94512, 170846.202254, 47836.936631, 28702.161979, 22961.729583, 18874.541717, 33030.448005, 276700960.414433, 221360768.331546, 181958551.568531, 46945306.304681, 5508.812703, 0.258, 0.8, 0.822},",
+                "    {\"Expansion\", 2031, \"Northeast\", 156451.064973, 136112.426526, 38111.479427, 22866.887656, 18979.516755, 15942.794074, 27899.88963, 221548684.375097, 183885408.03133, 154463742.746318, 41705210.541506, 5536.356767, 0.27, 0.83, 0.84},",
+                "    {\"Expansion\", 2031, \"Midwest\", 182526.242468, 158797.830947, 44463.392665, 26678.035599, 22142.769547, 18599.92642, 32549.871235, 258473465.10428, 214532976.036552, 180207699.870704, 48656078.96509, 5536.356767, 0.27, 0.83, 0.84},",
+                "    {\"Expansion\", 2031, \"South\", 330285.581609, 287348.456, 80457.56768, 48274.540608, 40067.868705, 33657.009712, 58899.766996, 467713889.236316, 388202528.066142, 326090123.57556, 88044333.365401, 5536.356767, 0.27, 0.83, 0.84},",
+                "    {\"Expansion\", 2031, \"West\", 199909.694132, 173921.433895, 48698.001491, 29218.800894, 24251.604742, 20371.347984, 35649.858971, 283089985.590402, 234964688.040033, 197370337.953628, 53289991.24748, 5536.356767, 0.27, 0.83, 0.84}",
+                "  }),",
+                "  Typed = Table.TransformColumnTypes(Source, {{\"Scenario\", type text}, {\"Year\", Int64.Type}, {\"Region\", type text}, {\"StrokeEvents\", type number}, {\"IschemicEvents\", type number}, {\"LVOProxy\", type number}, {\"EligibilityProxy\", type number}, {\"AccessibleProxy\", type number}, {\"Procedures\", type number}, {\"DeviceUnits\", type number}, {\"TAMRevenue\", type number}, {\"SAMRevenue\", type number}, {\"MarketRevenue\", type number}, {\"IllustrativeCompanyRevenue\", type number}, {\"ASP\", type number}, {\"Share\", type number}, {\"Access\", type number}, {\"Adoption\", type number}})",
+                "in",
+                "  Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Annual stroke anchor",
+            "expression": "VAR S = SELECTEDVALUE(Market[Scenario], \"Base\") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[StrokeEvents]), Market[Scenario] = S, Market[Year] = Y)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Annual ischemic proxy",
+            "expression": "VAR S = SELECTEDVALUE(Market[Scenario], \"Base\") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[IschemicEvents]), Market[Scenario] = S, Market[Year] = Y)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Annual LVO proxy",
+            "expression": "VAR S = SELECTEDVALUE(Market[Scenario], \"Base\") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[LVOProxy]), Market[Scenario] = S, Market[Year] = Y)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Annual eligibility proxy",
+            "expression": "VAR S = SELECTEDVALUE(Market[Scenario], \"Base\") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[EligibilityProxy]), Market[Scenario] = S, Market[Year] = Y)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Annual accessible proxy",
+            "expression": "VAR S = SELECTEDVALUE(Market[Scenario], \"Base\") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[AccessibleProxy]), Market[Scenario] = S, Market[Year] = Y)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Annual procedures",
+            "expression": "VAR S = SELECTEDVALUE(Market[Scenario], \"Base\") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[Procedures]), Market[Scenario] = S, Market[Year] = Y)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Annual device units",
+            "expression": "VAR S = SELECTEDVALUE(Market[Scenario], \"Base\") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[DeviceUnits]), Market[Scenario] = S, Market[Year] = Y)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Annual TAM USD",
+            "expression": "VAR S = SELECTEDVALUE(Market[Scenario], \"Base\") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[TAMRevenue]), Market[Scenario] = S, Market[Year] = Y)",
+            "formatString": "$#,0"
+          },
+          {
+            "name": "Annual SAM USD",
+            "expression": "VAR S = SELECTEDVALUE(Market[Scenario], \"Base\") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[SAMRevenue]), Market[Scenario] = S, Market[Year] = Y)",
+            "formatString": "$#,0"
+          },
+          {
+            "name": "Annual market USD",
+            "expression": "VAR S = SELECTEDVALUE(Market[Scenario], \"Base\") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[MarketRevenue]), Market[Scenario] = S, Market[Year] = Y)",
+            "formatString": "$#,0"
+          },
+          {
+            "name": "Annual company proxy USD",
+            "expression": "VAR S = SELECTEDVALUE(Market[Scenario], \"Base\") VAR Y = SELECTEDVALUE(Market[Year], 2031) RETURN CALCULATE(SUM(Market[IllustrativeCompanyRevenue]), Market[Scenario] = S, Market[Year] = Y)",
+            "formatString": "$#,0"
+          },
+          {
+            "name": "Selection label",
+            "expression": "SELECTEDVALUE(Market[Scenario], \"Base\") & \" | \" & FORMAT(SELECTEDVALUE(Market[Year], 2031), \"0\")",
+            "formatString": ""
+          },
+          {
+            "name": "Implied company share",
+            "expression": "DIVIDE([Annual company proxy USD],[Annual market USD])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Implied net unit price",
+            "expression": "DIVIDE([Annual market USD],[Annual device units])",
+            "formatString": "$#,0"
+          },
+          {
+            "name": "Market CAGR 2026 2031",
+            "expression": "VAR S = SELECTEDVALUE(Market[Scenario], \"Base\") VAR A = CALCULATE(SUM(Market[MarketRevenue]), Market[Scenario] = S, REMOVEFILTERS(Market[Year]), Market[Year] = 2026) VAR B = CALCULATE(SUM(Market[MarketRevenue]), Market[Scenario] = S, REMOVEFILTERS(Market[Year]), Market[Year] = 2031) RETURN IF(A > 0, POWER(DIVIDE(B,A), 0.2)-1)",
+            "formatString": "0.0%"
+          }
+        ]
+      },
+      {
+        "name": "Accounts",
+        "columns": [
+          {
+            "name": "AccountID",
+            "dataType": "string",
+            "sourceColumn": "AccountID",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "Region",
+            "dataType": "string",
+            "sourceColumn": "Region",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "Segment",
+            "dataType": "string",
+            "sourceColumn": "Segment",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "IllustrativeAnnualVolume",
+            "dataType": "int64",
+            "sourceColumn": "IllustrativeAnnualVolume",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Need",
+            "dataType": "int64",
+            "sourceColumn": "Need",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Readiness",
+            "dataType": "int64",
+            "sourceColumn": "Readiness",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Barrier",
+            "dataType": "int64",
+            "sourceColumn": "Barrier",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Evidence",
+            "dataType": "int64",
+            "sourceColumn": "Evidence",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "PriorityScore",
+            "dataType": "double",
+            "sourceColumn": "PriorityScore",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Tier",
+            "dataType": "string",
+            "sourceColumn": "Tier",
+            "summarizeBy": "none",
+            "formatString": ""
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Accounts",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = #table({\"AccountID\", \"Region\", \"Segment\", \"IllustrativeAnnualVolume\", \"Need\", \"Readiness\", \"Barrier\", \"Evidence\", \"PriorityScore\", \"Tier\"}, {",
+                "    {\"FIC-001\", \"Northeast\", \"Comprehensive center proxy\", 89, 4, 4, 1, 5, 69.5, \"Investigate\"},",
+                "    {\"FIC-002\", \"Midwest\", \"Comprehensive center proxy\", 112, 2, 2, 1, 4, 53.0, \"Monitor\"},",
+                "    {\"FIC-003\", \"South\", \"Comprehensive center proxy\", 186, 2, 5, 1, 4, 76.3, \"Investigate\"},",
+                "    {\"FIC-004\", \"West\", \"Comprehensive center proxy\", 162, 1, 1, 4, 2, 41.7, \"Defer\"},",
+                "    {\"FIC-005\", \"Northeast\", \"Thrombectomy-capable proxy\", 96, 2, 2, 5, 5, 44.6, \"Defer\"},",
+                "    {\"FIC-006\", \"Midwest\", \"Thrombectomy-capable proxy\", 68, 4, 3, 1, 4, 60.3, \"Monitor\"},",
+                "    {\"FIC-007\", \"South\", \"Thrombectomy-capable proxy\", 52, 5, 3, 5, 4, 54.9, \"Monitor\"},",
+                "    {\"FIC-008\", \"West\", \"Thrombectomy-capable proxy\", 62, 4, 2, 5, 4, 47.4, \"Monitor\"},",
+                "    {\"FIC-009\", \"Northeast\", \"Referral network proxy\", 27, 4, 1, 5, 4, 38.1, \"Defer\"},",
+                "    {\"FIC-010\", \"Midwest\", \"Referral network proxy\", 33, 1, 1, 1, 5, 34.0, \"Defer\"},",
+                "    {\"FIC-011\", \"South\", \"Referral network proxy\", 11, 5, 4, 2, 3, 56.7, \"Monitor\"},",
+                "    {\"FIC-012\", \"West\", \"Referral network proxy\", 10, 1, 4, 1, 5, 42.5, \"Defer\"},",
+                "    {\"FIC-013\", \"Northeast\", \"Comprehensive center proxy\", 121, 4, 1, 2, 3, 56.4, \"Monitor\"},",
+                "    {\"FIC-014\", \"Midwest\", \"Comprehensive center proxy\", 112, 3, 1, 1, 4, 54.0, \"Monitor\"},",
+                "    {\"FIC-015\", \"South\", \"Comprehensive center proxy\", 139, 3, 4, 1, 5, 72.2, \"Investigate\"},",
+                "    {\"FIC-016\", \"West\", \"Comprehensive center proxy\", 149, 4, 2, 5, 1, 54.7, \"Monitor\"},",
+                "    {\"FIC-017\", \"Northeast\", \"Thrombectomy-capable proxy\", 53, 4, 3, 5, 2, 46.1, \"Monitor\"},",
+                "    {\"FIC-018\", \"Midwest\", \"Thrombectomy-capable proxy\", 73, 2, 5, 5, 4, 51.1, \"Monitor\"},",
+                "    {\"FIC-019\", \"South\", \"Thrombectomy-capable proxy\", 65, 3, 1, 2, 4, 44.9, \"Defer\"},",
+                "    {\"FIC-020\", \"West\", \"Thrombectomy-capable proxy\", 83, 5, 5, 3, 2, 67.6, \"Investigate\"},",
+                "    {\"FIC-021\", \"Northeast\", \"Referral network proxy\", 34, 5, 2, 4, 5, 52.2, \"Monitor\"},",
+                "    {\"FIC-022\", \"Midwest\", \"Referral network proxy\", 30, 1, 3, 4, 2, 29.6, \"Defer\"},",
+                "    {\"FIC-023\", \"South\", \"Referral network proxy\", 33, 3, 1, 5, 1, 28.0, \"Defer\"},",
+                "    {\"FIC-024\", \"West\", \"Referral network proxy\", 13, 1, 5, 5, 1, 31.0, \"Defer\"},",
+                "    {\"FIC-025\", \"Northeast\", \"Comprehensive center proxy\", 127, 4, 3, 5, 4, 61.3, \"Monitor\"},",
+                "    {\"FIC-026\", \"Midwest\", \"Comprehensive center proxy\", 204, 3, 3, 2, 3, 72.0, \"Investigate\"},",
+                "    {\"FIC-027\", \"South\", \"Comprehensive center proxy\", 170, 5, 5, 2, 2, 82.9, \"Investigate\"},",
+                "    {\"FIC-028\", \"West\", \"Comprehensive center proxy\", 101, 1, 4, 2, 2, 48.4, \"Monitor\"},",
+                "    {\"FIC-029\", \"Northeast\", \"Thrombectomy-capable proxy\", 47, 1, 3, 3, 4, 38.2, \"Defer\"},",
+                "    {\"FIC-030\", \"Midwest\", \"Thrombectomy-capable proxy\", 83, 5, 1, 2, 5, 59.6, \"Monitor\"},",
+                "    {\"FIC-031\", \"South\", \"Thrombectomy-capable proxy\", 64, 4, 2, 2, 3, 51.7, \"Monitor\"},",
+                "    {\"FIC-032\", \"West\", \"Thrombectomy-capable proxy\", 56, 4, 2, 2, 2, 48.5, \"Monitor\"},",
+                "    {\"FIC-033\", \"Northeast\", \"Referral network proxy\", 25, 5, 4, 4, 1, 50.8, \"Monitor\"},",
+                "    {\"FIC-034\", \"Midwest\", \"Referral network proxy\", 9, 3, 5, 3, 4, 50.4, \"Monitor\"},",
+                "    {\"FIC-035\", \"South\", \"Referral network proxy\", 18, 1, 2, 2, 3, 29.7, \"Defer\"},",
+                "    {\"FIC-036\", \"West\", \"Referral network proxy\", 26, 5, 4, 4, 5, 59.0, \"Monitor\"},",
+                "    {\"FIC-037\", \"Northeast\", \"Comprehensive center proxy\", 98, 4, 2, 5, 1, 46.9, \"Monitor\"},",
+                "    {\"FIC-038\", \"Midwest\", \"Comprehensive center proxy\", 224, 2, 2, 4, 1, 58.1, \"Monitor\"},",
+                "    {\"FIC-039\", \"South\", \"Comprehensive center proxy\", 135, 4, 5, 4, 4, 72.5, \"Investigate\"},",
+                "    {\"FIC-040\", \"West\", \"Comprehensive center proxy\", 115, 3, 5, 3, 2, 62.5, \"Monitor\"},",
+                "    {\"FIC-041\", \"Northeast\", \"Thrombectomy-capable proxy\", 42, 2, 4, 1, 3, 48.4, \"Monitor\"},",
+                "    {\"FIC-042\", \"Midwest\", \"Thrombectomy-capable proxy\", 56, 3, 2, 5, 1, 35.5, \"Defer\"},",
+                "    {\"FIC-043\", \"South\", \"Thrombectomy-capable proxy\", 44, 5, 2, 4, 2, 47.7, \"Monitor\"},",
+                "    {\"FIC-044\", \"West\", \"Thrombectomy-capable proxy\", 59, 4, 4, 1, 3, 61.0, \"Monitor\"},",
+                "    {\"FIC-045\", \"Northeast\", \"Referral network proxy\", 30, 3, 2, 2, 4, 43.6, \"Defer\"},",
+                "    {\"FIC-046\", \"Midwest\", \"Referral network proxy\", 33, 1, 5, 1, 4, 48.0, \"Monitor\"},",
+                "    {\"FIC-047\", \"South\", \"Referral network proxy\", 31, 1, 1, 3, 3, 25.7, \"Defer\"},",
+                "    {\"FIC-048\", \"West\", \"Referral network proxy\", 9, 4, 2, 2, 1, 39.4, \"Defer\"},",
+                "    {\"FIC-049\", \"Northeast\", \"Comprehensive center proxy\", 123, 2, 1, 3, 4, 46.7, \"Monitor\"},",
+                "    {\"FIC-050\", \"Midwest\", \"Comprehensive center proxy\", 164, 1, 2, 3, 3, 50.0, \"Monitor\"},",
+                "    {\"FIC-051\", \"South\", \"Comprehensive center proxy\", 149, 5, 3, 3, 4, 73.7, \"Investigate\"},",
+                "    {\"FIC-052\", \"West\", \"Comprehensive center proxy\", 99, 5, 1, 4, 3, 54.1, \"Monitor\"},",
+                "    {\"FIC-053\", \"Northeast\", \"Thrombectomy-capable proxy\", 70, 2, 4, 3, 4, 50.7, \"Monitor\"},",
+                "    {\"FIC-054\", \"Midwest\", \"Thrombectomy-capable proxy\", 89, 2, 2, 5, 3, 39.5, \"Defer\"},",
+                "    {\"FIC-055\", \"South\", \"Thrombectomy-capable proxy\", 60, 5, 5, 2, 2, 66.1, \"Investigate\"},",
+                "    {\"FIC-056\", \"West\", \"Thrombectomy-capable proxy\", 65, 2, 2, 3, 5, 43.9, \"Defer\"},",
+                "    {\"FIC-057\", \"Northeast\", \"Referral network proxy\", 12, 2, 4, 3, 5, 43.8, \"Defer\"},",
+                "    {\"FIC-058\", \"Midwest\", \"Referral network proxy\", 32, 3, 5, 1, 4, 57.9, \"Monitor\"},",
+                "    {\"FIC-059\", \"South\", \"Referral network proxy\", 17, 1, 2, 5, 5, 27.6, \"Defer\"},",
+                "    {\"FIC-060\", \"West\", \"Referral network proxy\", 29, 2, 3, 1, 2, 40.4, \"Defer\"},",
+                "    {\"FIC-061\", \"Northeast\", \"Comprehensive center proxy\", 143, 4, 2, 2, 1, 59.8, \"Monitor\"},",
+                "    {\"FIC-062\", \"Midwest\", \"Comprehensive center proxy\", 217, 1, 1, 1, 2, 56.0, \"Monitor\"},",
+                "    {\"FIC-063\", \"South\", \"Comprehensive center proxy\", 186, 3, 3, 3, 5, 71.3, \"Investigate\"},",
+                "    {\"FIC-064\", \"West\", \"Comprehensive center proxy\", 114, 1, 5, 1, 1, 54.3, \"Monitor\"},",
+                "    {\"FIC-065\", \"Northeast\", \"Thrombectomy-capable proxy\", 86, 2, 2, 1, 5, 51.1, \"Monitor\"},",
+                "    {\"FIC-066\", \"Midwest\", \"Thrombectomy-capable proxy\", 34, 5, 2, 4, 1, 44.2, \"Defer\"},",
+                "    {\"FIC-067\", \"South\", \"Thrombectomy-capable proxy\", 51, 5, 4, 5, 5, 60.8, \"Monitor\"},",
+                "    {\"FIC-068\", \"West\", \"Thrombectomy-capable proxy\", 58, 1, 2, 4, 4, 33.8, \"Defer\"},",
+                "    {\"FIC-069\", \"Northeast\", \"Referral network proxy\", 18, 2, 5, 4, 2, 40.7, \"Defer\"},",
+                "    {\"FIC-070\", \"Midwest\", \"Referral network proxy\", 31, 3, 4, 3, 3, 47.7, \"Monitor\"},",
+                "    {\"FIC-071\", \"South\", \"Referral network proxy\", 11, 3, 2, 3, 3, 36.7, \"Defer\"},",
+                "    {\"FIC-072\", \"West\", \"Referral network proxy\", 33, 4, 5, 5, 2, 51.0, \"Monitor\"}",
+                "  }),",
+                "  Typed = Table.TransformColumnTypes(Source, {{\"AccountID\", type text}, {\"Region\", type text}, {\"Segment\", type text}, {\"IllustrativeAnnualVolume\", Int64.Type}, {\"Need\", Int64.Type}, {\"Readiness\", Int64.Type}, {\"Barrier\", Int64.Type}, {\"Evidence\", Int64.Type}, {\"PriorityScore\", type number}, {\"Tier\", type text}})",
+                "in",
+                "  Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Fictional account count",
+            "expression": "DISTINCTCOUNT(Accounts[AccountID])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Investigate count",
+            "expression": "CALCULATE(DISTINCTCOUNT(Accounts[AccountID]), Accounts[Tier] = \"Investigate\")",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Average priority score",
+            "expression": "AVERAGE(Accounts[PriorityScore])",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Sample volume proxy",
+            "expression": "SUM(Accounts[IllustrativeAnnualVolume])",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "Reimbursement",
+        "columns": [
+          {
+            "name": "Case",
+            "dataType": "string",
+            "sourceColumn": "Case",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "BaseOperating",
+            "dataType": "double",
+            "sourceColumn": "BaseOperating",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "RelativeWeight",
+            "dataType": "double",
+            "sourceColumn": "RelativeWeight",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "WageIndex",
+            "dataType": "double",
+            "sourceColumn": "WageIndex",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "LaborFraction",
+            "dataType": "double",
+            "sourceColumn": "LaborFraction",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "DeviceAcquisition",
+            "dataType": "double",
+            "sourceColumn": "DeviceAcquisition",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "OtherEpisodeCosts",
+            "dataType": "double",
+            "sourceColumn": "OtherEpisodeCosts",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "ModeledOperatingPayment",
+            "dataType": "double",
+            "sourceColumn": "ModeledOperatingPayment",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "ModeledPartialBalance",
+            "dataType": "double",
+            "sourceColumn": "ModeledPartialBalance",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Reimbursement",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = #table({\"Case\", \"BaseOperating\", \"RelativeWeight\", \"WageIndex\", \"LaborFraction\", \"DeviceAcquisition\", \"OtherEpisodeCosts\", \"ModeledOperatingPayment\", \"ModeledPartialBalance\"}, {",
+                "    {\"Low\", 6600, 3.0, 0.95, 0.66, 9500, 13200, 19146.6, -3553.4},",
+                "    {\"Reference\", 6600, 3.5, 1.05, 0.66, 8500, 13200, 23862.3, 2162.3},",
+                "    {\"High\", 6600, 4.0, 1.2, 0.66, 7500, 13200, 29884.8, 9184.8}",
+                "  }),",
+                "  Typed = Table.TransformColumnTypes(Source, {{\"Case\", type text}, {\"BaseOperating\", type number}, {\"RelativeWeight\", type number}, {\"WageIndex\", type number}, {\"LaborFraction\", type number}, {\"DeviceAcquisition\", type number}, {\"OtherEpisodeCosts\", type number}, {\"ModeledOperatingPayment\", type number}, {\"ModeledPartialBalance\", type number}})",
+                "in",
+                "  Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Payment proxy USD",
+            "expression": "IF(HASONEVALUE(Reimbursement[Case]), SUMX(Reimbursement, Reimbursement[BaseOperating]*Reimbursement[RelativeWeight]*(Reimbursement[LaborFraction]*Reimbursement[WageIndex]+1-Reimbursement[LaborFraction])))",
+            "formatString": "$#,0"
+          },
+          {
+            "name": "Partial balance proxy USD",
+            "expression": "IF(HASONEVALUE(Reimbursement[Case]), [Payment proxy USD]-SUM(Reimbursement[DeviceAcquisition])-SUM(Reimbursement[OtherEpisodeCosts]))",
+            "formatString": "$#,0"
+          }
+        ]
+      },
+      {
+        "name": "Competitors",
+        "columns": [
+          {
+            "name": "Company",
+            "dataType": "string",
+            "sourceColumn": "Company",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "Product",
+            "dataType": "string",
+            "sourceColumn": "Product",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "Category",
+            "dataType": "string",
+            "sourceColumn": "Category",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "SourceID",
+            "dataType": "string",
+            "sourceColumn": "SourceID",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "Positioning",
+            "dataType": "string",
+            "sourceColumn": "Positioning",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "ResearchQuestion",
+            "dataType": "string",
+            "sourceColumn": "ResearchQuestion",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "Limitation",
+            "dataType": "string",
+            "sourceColumn": "Limitation",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "Reviewed",
+            "dataType": "string",
+            "sourceColumn": "Reviewed",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "Status",
+            "dataType": "string",
+            "sourceColumn": "Status",
+            "summarizeBy": "none",
+            "formatString": ""
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Competitors",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = #table({\"Company\", \"Product\", \"Category\", \"SourceID\", \"Positioning\", \"ResearchQuestion\", \"Limitation\", \"Reviewed\", \"Status\"}, {",
+                "    {\"Stryker\", \"Trevo NXT ProVue Retriever\", \"Stent retriever\", \"STR02\", \"Public product positioning: combination technique with aspiration\", \"Verify workflow preference and training requirements\", \"No clinical superiority, price or share claim\", \"2026-12-19\", \"Public positioning; labeling check required\"},",
+                "    {\"Stryker\", \"AXS Universal Aspiration Set\", \"Aspiration accessories\", \"STR01\", \"Listed in AIS portfolio\", \"Assess system compatibility and purchasing workflow\", \"No price, share or clinical outcome claim\", \"2026-12-19\", \"Public positioning; labeling check required\"},",
+                "    {\"Medtronic\", \"Solitaire X\", \"Stent retriever\", \"MED01\", \"Public product page describes clot retrieval in AIS\", \"Compare customer evaluation criteria, not performance\", \"No head-to-head evidence reviewed\", \"2026-12-19\", \"Public positioning; labeling check required\"},",
+                "    {\"Penumbra\", \"RED reperfusion catheter family\", \"Aspiration catheter\", \"PEN01\", \"Integrated aspiration portfolio\", \"Investigate hospital procurement and inventory preferences\", \"No net price or share claim\", \"2026-12-19\", \"Public positioning; labeling check required\"},",
+                "    {\"Penumbra\", \"3D Revascularization Device\", \"Clot retrieval device\", \"PEN01\", \"Component of neuro thrombectomy portfolio\", \"Monitor product portfolio and combination positioning\", \"No comparative efficacy claim\", \"2026-12-19\", \"Public positioning; labeling check required\"},",
+                "    {\"Penumbra\", \"Penumbra ENGINE\", \"Aspiration source\", \"PEN01\", \"Component of integrated thrombectomy system\", \"Explore capital equipment and service decision factors\", \"No cost or performance superiority claim\", \"2026-12-19\", \"Public positioning; labeling check required\"}",
+                "  }),",
+                "  Typed = Table.TransformColumnTypes(Source, {{\"Company\", type text}, {\"Product\", type text}, {\"Category\", type text}, {\"SourceID\", type text}, {\"Positioning\", type text}, {\"ResearchQuestion\", type text}, {\"Limitation\", type text}, {\"Reviewed\", type text}, {\"Status\", type text}})",
+                "in",
+                "  Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Public product entries",
+            "expression": "COUNTROWS(Competitors)",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "Sources",
+        "columns": [
+          {
+            "name": "SourceID",
+            "dataType": "string",
+            "sourceColumn": "SourceID",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "Title",
+            "dataType": "string",
+            "sourceColumn": "Title",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "URL",
+            "dataType": "string",
+            "sourceColumn": "URL",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "Type",
+            "dataType": "string",
+            "sourceColumn": "Type",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "Interpretation",
+            "dataType": "string",
+            "sourceColumn": "Interpretation",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "Reviewed",
+            "dataType": "string",
+            "sourceColumn": "Reviewed",
+            "summarizeBy": "none",
+            "formatString": ""
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Sources",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = #table({\"SourceID\", \"Title\", \"URL\", \"Type\", \"Interpretation\", \"Reviewed\"}, {",
+                "    {\"CDC01\", \"CDC Stroke Facts\", \"https://www.cdc.gov/stroke/data-research/facts-stats/\", \"Public epidemiology\", \"795,000+ annual U.S. strokes; approximately 87% ischemic. 795,000 is modeled as a conservative anchor, not a 2026 observed count.\", \"2026-12-19\"},",
+                "    {\"STR01\", \"Stryker acute ischemic stroke portfolio\", \"https://www.stryker.com/us/en/portfolios/neurotechnology-spine/neurovascular/acute-ischemic-stroke.html\", \"Manufacturer portfolio\", \"Lists ischemic stroke thrombectomy products, including aspiration accessories. No comparative efficacy or market share inferred.\", \"2026-12-19\"},",
+                "    {\"STR02\", \"Stryker Trevo NXT\", \"https://www.stryker.com/us/en/neurovascular/products/trevo-nxt.html\", \"Manufacturer product page\", \"Trevo NXT ProVue Retriever; manufacturer describes combination technique with aspiration catheters.\", \"2026-12-19\"},",
+                "    {\"MED01\", \"Medtronic Solitaire X\", \"https://www.medtronic.com/en-us/healthcare-professionals/products/neurological/neurovascular/stent-retrievers/solitaire-x-revascularization-device.html\", \"Manufacturer product page\", \"Stent retriever for acute ischemic stroke; consult applicable labeling; no head-to-head conclusion.\", \"2026-12-19\"},",
+                "    {\"PEN01\", \"Penumbra neuro thrombectomy\", \"https://www.penumbrainc.com/products/neuro-thrombectomy/\", \"Manufacturer portfolio\", \"RED reperfusion catheters, 3D revascularization device, aspiration source and accessories.\", \"2026-12-19\"},",
+                "    {\"CMS01\", \"CMS inpatient prospective payment system\", \"https://www.cms.gov/cms-guide-medical-technology-companies-and-other-interested-parties/payment/ipps\", \"Government payment framework\", \"Hospital discharge-based payment; not a device-level reimbursement guarantee.\", \"2026-12-19\"},",
+                "    {\"CMS02\", \"CMS Medicare payment systems\", \"https://www.cms.gov/Outreach-and-Education/Medicare-Learning-Network-MLN/MLNProducts/html/medicare-payment-systems.html\", \"Government methodology\", \"MS-DRG weights reflect relative resources; wage adjustments and other payment factors apply.\", \"2026-12-19\"},",
+                "    {\"CMS03\", \"FY 2027 IPPS final rule and correction\", \"https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/fy-2027-ipps-final-rule-home-page\", \"Government final rule\", \"Current reference for FY 2027 rates and supplemental data; verify discharge date and applicable correction.\", \"2026-12-19\"},",
+                "    {\"CMS04\", \"FY 2026 v43.0 MS-DRG definitions\", \"https://www.cms.gov/icd10m/FY2026-fr-v43-fullcode-cms/fullcode_cms/P0004.html\", \"Historical coding reference\", \"025–027 family craniotomy and endovascular intracranial procedures; historical example only; verify current grouper with coding specialist.\", \"2026-12-19\"},",
+                "    {\"FDA01\", \"FDA 510(k) database\", \"https://www.fda.gov/medical-devices/510k-clearances/search-releasable-510k-database\", \"Regulatory verification\", \"Check device-specific clearance record, labeling and decision date before publishing a claim.\", \"2026-12-19\"},",
+                "    {\"FDA02\", \"FDA MAUDE limitations\", \"https://www.fda.gov/medical-devices/mandatory-reporting-requirements-manufacturers-importers-and-device-user-facilities/about-manufacturer-and-user-facility-device-experience-maude-database\", \"Regulatory methodology\", \"Reports cannot establish device incidence, relative safety or causal attribution.\", \"2026-12-19\"},",
+                "    {\"MS01\", \"Microsoft PBIR documentation\", \"https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-report\", \"Technical documentation\", \"PBIR report points to semantic model via relative path.\", \"2026-12-19\"},",
+                "    {\"MS02\", \"Microsoft semantic model documentation\", \"https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-dataset\", \"Technical documentation\", \"PBIP semantic model may use model.bim (TMSL).\", \"2026-12-19\"}",
+                "  }),",
+                "  Typed = Table.TransformColumnTypes(Source, {{\"SourceID\", type text}, {\"Title\", type text}, {\"URL\", type text}, {\"Type\", type text}, {\"Interpretation\", type text}, {\"Reviewed\", type text}})",
+                "in",
+                "  Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Public source count",
+            "expression": "DISTINCTCOUNT(Sources[SourceID])",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "Sensitivity",
+        "columns": [
+          {
+            "name": "Driver",
+            "dataType": "string",
+            "sourceColumn": "Driver",
+            "summarizeBy": "none",
+            "formatString": ""
+          },
+          {
+            "name": "Change",
+            "dataType": "double",
+            "sourceColumn": "Change",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Revenue",
+            "dataType": "double",
+            "sourceColumn": "Revenue",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "DeltaRevenue",
+            "dataType": "double",
+            "sourceColumn": "DeltaRevenue",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Sensitivity",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = #table({\"Driver\", \"Change\", \"Revenue\", \"DeltaRevenue\"}, {",
+                "    {\"lvo\", -0.03, 345813695.0266726, -49401956.43238181},",
+                "    {\"lvo\", 0.03, 444617607.89143634, 49401956.43238193},",
+                "    {\"eligible\", -0.05, 359286955.8718676, -35928695.58718681},",
+                "    {\"eligible\", 0.05, 431144347.04624116, 35928695.587186754},",
+                "    {\"access\", -0.05, 367383563.3281351, -27832088.130919337},",
+                "    {\"access\", 0.05, 423047739.5899737, 27832088.130919278},",
+                "    {\"adoption\", -0.05, 369042429.5081237, -26173221.950930715},",
+                "    {\"adoption\", 0.05, 421388873.40998524, 26173221.950930834},",
+                "    {\"devices\", -0.2, 345813695.02667266, -49401956.43238175},",
+                "    {\"devices\", 0.2, 444617607.8914363, 49401956.43238187},",
+                "    {\"asp\", -500, 355694086.313149, -39521565.145905435},",
+                "    {\"asp\", 500, 434737216.60495985, 39521565.145905435}",
+                "  }),",
+                "  Typed = Table.TransformColumnTypes(Source, {{\"Driver\", type text}, {\"Change\", type number}, {\"Revenue\", type number}, {\"DeltaRevenue\", type number}})",
+                "in",
+                "  Typed"
+              ]
+            }
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "relationships": [
+      {
+        "name": "975c82a5-443e-510c-a0d8-f09a4a5e7c56",
+        "fromTable": "Competitors",
+        "fromColumn": "SourceID",
+        "toTable": "Sources",
+        "toColumn": "SourceID",
+        "crossFilteringBehavior": "oneDirection"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Market\", \"Accounts\", \"Reimbursement\", \"Competitors\", \"Sources\", \"Sensitivity\"]"
+      }
+    ]
+  }
+}

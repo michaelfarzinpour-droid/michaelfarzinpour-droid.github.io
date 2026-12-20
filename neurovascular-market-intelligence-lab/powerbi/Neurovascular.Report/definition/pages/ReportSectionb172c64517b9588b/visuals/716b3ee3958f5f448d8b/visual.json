@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "716b3ee3958f5f448d8b",
+  "position": {
+    "x": 20,
+    "y": 150,
+    "z": 4000,
+    "width": 470,
+    "height": 120,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reimbursement"
+                    }
+                  },
+                  "Property": "Payment proxy USD"
+                }
+              },
+              "queryRef": "Reimbursement.Payment proxy USD",
+              "nativeQueryRef": "Payment proxy USD"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Select one case for payment card'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
