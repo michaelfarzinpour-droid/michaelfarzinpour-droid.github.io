@@ -3,6 +3,9 @@
 
 A U.S. acute ischemic stroke (AIS) mechanical-thrombectomy market-intelligence simulation, tailored to the responsibilities of a Lead Analyst, Market Insights in a neurovascular business. This is independently AI-assisted; not a Stryker project, commissioned research, clinical guidance, or a claim of actual market size, market share, product superiority, coverage, actual contracts or reimbursement. No real patients or hospital accounts are represented.
 
+## December 20, 2026 — public-evidence volume benchmark
+Start with the [public-evidence decision brief](docs/Public_Evidence_Brief.md) for market sizing and forecast scenarios anchored to published U.S. thrombectomy estimates. [Reproducible Python model](analysis/public_volume_model.py), [historical estimates](data/public_volume_history.csv), and [scenario outputs](data/public_volume_scenarios.csv) are available. The original interactive dashboard below remains a separate synthetic training simulation; its market and revenue figures should not be substituted for the evidence-based benchmark. The update identifies CMS reimbursement data sources, but does not extract CMS claims or validate manufacturer revenue.
+
 ## Run
 Unzip the folder, then open `index.html` in a modern browser. No server or network access is required for the dashboard itself; public evidence links require internet. Explore ten modules: Executive Overview, Market Sizing, Volume Forecast, Competitive Intelligence, Customer Segmentation, Reimbursement, Research & Brand Insights, Intelligence Repository, Strategic Planning and Power BI Dashboards.
 
