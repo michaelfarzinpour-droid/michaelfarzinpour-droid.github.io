@@ -24,6 +24,17 @@ Starting with the 2022 estimate, project the same hospitalization proxy as 43,01
 
 The 2031 range supports evaluating capacity and customer research before committing to a single market-volume target. The publicly reported 2022 counts for South Atlantic (9,770), Pacific (6,175), and East North Central (6,035) together comprise approximately 51.1% of the reported national estimate. This concentration motivates regional research, not a claim about addressable accounts or market share.
 
+## Competitive positioning and research implication
+Scope: comparison of public manufacturer messaging for three acute ischemic stroke thrombectomy offerings; reviewed December 20, 2026. This is an AI-assisted secondary research comparison, not a head-to-head trial, clinical recommendation or verified market-share analysis.
+
+| Offering | Manufacturer-described positioning | Source |
+|---|---|---|
+| Stryker Trevo NXT ProVue Retriever | Stent retriever optimized for combined use with aspiration catheters. | [Stryker Trevo NXT](https://www.stryker.com/us/en/neurovascular/products/trevo-nxt.html) |
+| Medtronic Solitaire X Revascularization Device | Stent retriever positioned for clot retrieval; Medtronic also lists a kit with Solitaire X, a React catheter and a Phenom microcatheter. | [Solitaire X device](https://www.medtronic.com/en-us/healthcare-professionals/products/neurological/neurovascular/stent-retrievers/solitaire-x-revascularization-device.html); [XPACK330](https://www.medtronic.com/en-us/products/product.XPACK330.html) |
+| Penumbra RED reperfusion catheter family | Aspiration catheters within the integrated Penumbra System, which also includes the 3D Revascularization Device and ENGINE aspiration source. | [Penumbra neuro thrombectomy system](https://www.penumbrainc.com/products/neuro-thrombectomy/); [Penumbra ENGINE](https://www.penumbrainc.com/products/penumbra-engine/) |
+
+**Finding and implication:** The three public pages emphasize different aspects of overlapping workflows: Stryker foregrounds combined retrieval and aspiration, Medtronic foregrounds clot retrieval, and Penumbra presents RED within an integrated system. These are differences in messaging, not exclusive treatment capabilities; the accessory offerings demonstrate overlap. Accordingly, research should test workflow compatibility and purchasing criteria rather than infer product preference, comparative safety or efficacy, actual utilization, or market share. No customer interviews or procurement results were collected for this comparison.
+
 ## Reimbursement and market access
 CMS Medicare Inpatient Hospitals by Provider and Service and Geography and Service datasets provide information on Original Medicare fee-for-service inpatient discharges, charges and payments by MS-DRG. These are appropriate next-step sources for hospital-level reimbursement research. Validate the fiscal-year code definitions with coding specialists; an MS-DRG may cover multiple procedures and is not an MT-specific device count. Use discharge-weighted averages and document coverage and suppression; never add provider- and geography-level totals. Medicare payments are hospital episode economics, not manufacturer device revenue. No CMS claims rows or dollar estimates were extracted in this update. A defensible device revenue model needs independently verified units per procedure and net selling price, and remains out of scope for the evidence-based forecast.
 
